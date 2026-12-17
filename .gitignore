@@ -1,0 +1,7 @@
+target/
+*.class
+download_out/
+download_log/
+.github/
+.vscode/
+.idea/
