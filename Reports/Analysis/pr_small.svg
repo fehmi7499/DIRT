@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='500' height='380'>
+<rect width='100%' height='100%' fill='white'/>
+<line x1='60' y1='330.0' x2='480' y2='330.0' stroke='#ddd'/>
+<line x1='60.0' y1='30' x2='60.0' y2='330' stroke='#ddd'/>
+<text x='52' y='334.0' font-size='10' text-anchor='end'>0.0</text>
+<text x='60.0' y='345' font-size='10' text-anchor='middle'>0.0</text>
+<line x1='60' y1='255.0' x2='480' y2='255.0' stroke='#ddd'/>
+<line x1='165.0' y1='30' x2='165.0' y2='330' stroke='#ddd'/>
+<text x='52' y='259.0' font-size='10' text-anchor='end'>0.25</text>
+<text x='165.0' y='345' font-size='10' text-anchor='middle'>0.25</text>
+<line x1='60' y1='180.0' x2='480' y2='180.0' stroke='#ddd'/>
+<line x1='270.0' y1='30' x2='270.0' y2='330' stroke='#ddd'/>
+<text x='52' y='184.0' font-size='10' text-anchor='end'>0.5</text>
+<text x='270.0' y='345' font-size='10' text-anchor='middle'>0.5</text>
+<line x1='60' y1='105.0' x2='480' y2='105.0' stroke='#ddd'/>
+<line x1='375.0' y1='30' x2='375.0' y2='330' stroke='#ddd'/>
+<text x='52' y='109.0' font-size='10' text-anchor='end'>0.75</text>
+<text x='375.0' y='345' font-size='10' text-anchor='middle'>0.75</text>
+<line x1='60' y1='30.0' x2='480' y2='30.0' stroke='#ddd'/>
+<line x1='480.0' y1='30' x2='480.0' y2='330' stroke='#ddd'/>
+<text x='52' y='34.0' font-size='10' text-anchor='end'>1.0</text>
+<text x='480.0' y='345' font-size='10' text-anchor='middle'>1.0</text>
+<line x1='60' y1='330' x2='60' y2='30' stroke='#333'/>
+<line x1='60' y1='330' x2='480' y2='330' stroke='#333'/>
+<text x='250' y='372' font-size='12' text-anchor='middle'>Recall</text>
+<text x='15' y='190' font-size='12' text-anchor='middle' transform='rotate(-90 15 190)'>Precision</text>
+<text x='250' y='18' font-size='13' text-anchor='middle'>Precision-Recall (small)</text>
+<polyline points='60.2,30.0 60.3,30.0 60.7,30.0 60.8,30.0 61.2,30.0 61.5,30.0 61.9,30.0 62.2,30.0 62.5,30.0 62.9,30.0 63.0,30.0 63.4,30.0 63.7,30.0 64.1,30.0 64.4,30.0 64.7,30.0 65.1,30.0 65.4,30.0 65.8,30.0 66.1,30.0 66.4,30.0 66.8,30.0 67.1,30.0 67.4,30.0 67.8,30.0 68.1,30.0 68.5,30.0 68.8,30.0 69.1,30.0 69.5,30.0 69.8,30.0 70.2,30.0 70.3,30.0 70.7,30.0 71.0,30.0 71.3,30.0 71.7,30.0 72.0,30.0 72.4,30.0 72.7,30.0' fill='none' stroke='#1f77b4' stroke-width='2'/>
+</svg>

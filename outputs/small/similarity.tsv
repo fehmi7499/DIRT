@@ -1,0 +1,2580 @@
+X accompani Y	Y accompani X	0.20935372945768266	1
+X accompani by Y	Y accompani X	0.2683769481106583	1
+X accompani Y	Y accompani by X	0.2683769481106583	1
+X accompani Y	X accompani by Y	0.2112093221936247	1
+X accompani by Y	X accompani Y	0.2112093221936247	1
+X accompani with Y	Y accompani X	0.15398727250480493	1
+X accompani Y	Y accompani with X	0.15398727250480493	1
+X accompani Y	Y associ with X	0.14363548809912793	1
+X associ with Y	Y accompani X	0.14363548809912793	1
+X accompani Y	X associ with Y	0.14849900754725517	1
+X associ with Y	X accompani Y	0.14849900754725517	1
+X accompani by Y	Y accompani by X	0.3681112991507741	1
+X accompani with Y	X accompani by Y	0.2168078878745741	1
+X accompani by Y	X accompani with Y	0.2168078878745741	1
+X associ with Y	Y accompani by X	0.2427160369151159	1
+X accompani by Y	Y associ with X	0.2427160369151159	1
+X accompani by Y	X associ with Y	0.2546347297129596	1
+X associ with Y	X accompani by Y	0.2546347297129596	1
+X accompani by Y	X attend with Y	0.22088035266383205	1
+X attend with Y	X accompani by Y	0.22088035266383205	1
+X associ with Y	Y accompani with X	0.07186589231407664	1
+X accompani with Y	Y associ with X	0.07186589231407664	1
+X associ with Y	X accompani with Y	0.07304479314535768	1
+X accompani with Y	X associ with Y	0.07304479314535768	1
+X afford Y	Y achiev with X	0.06968520209029841	1
+X achiev with Y	Y afford X	0.06968520209029841	1
+X be for Y	Y achiev with X	0.072330829968604	1
+X achiev with Y	Y be for X	0.072330829968604	1
+X achiev with Y	Y be in X	0.034381685979990924	1
+X be in Y	Y achiev with X	0.034381685979990924	1
+X administ for Y	X be for Y	0.0537529063616473	1
+X be for Y	X administ for Y	0.0537529063616473	1
+X be in Y	X administ for Y	0.017040761815306237	1
+X administ for Y	X be in Y	0.017040761815306237	1
+X be in Y	X administ to Y	0.027899591392040603	1
+X administ to Y	X be in Y	0.027899591392040603	1
+X affect by Y	Y affect X	0.29880756769271005	1
+X affect Y	Y affect by X	0.29880756769271005	1
+X affect in Y	Y affect X	0.13122570049357934	1
+X affect Y	Y affect in X	0.13122570049357934	1
+X affect with Y	Y affect X	0.12489102337502939	1
+X affect Y	Y affect with X	0.12489102337502939	1
+X attack Y	X affect Y	0.059942264064506146	1
+X affect Y	X be in Y	0.06456377486661813	1
+X be in Y	X affect Y	0.06456377486661813	1
+X affect Y	Y be with X	0.08536488364833167	1
+X be with Y	Y affect X	0.08536488364833167	1
+X attack Y	Y affect by X	0.05691829841573716	1
+X affect by Y	Y attack X	0.05691829841573716	1
+X be against Y	Y affect by X	0.06919195648326633	1
+X affect by Y	Y be against X	0.06919195648326633	1
+X be in Y	Y affect by X	0.07207349011975347	1
+X affect by Y	Y be in X	0.07207349011975347	1
+X afford Y	X be for Y	0.09804889891459471	1
+X be for Y	X afford Y	0.09804889891459471	1
+X be in Y	X allevi Y	0.021580972611150995	1
+X allevi Y	X be in Y	0.021580972611150995	1
+X altern with Y	Y altern with X	0.2840942220692156	1
+X associ with Y	Y associ with X	0.44208610618972805	1
+X associ with Y	X attend with Y	0.08876419042792526	1
+X attend with Y	X associ with Y	0.08876419042792526	1
+X attribut to Y	Y associ with X	0.12400637217166845	1
+X associ with Y	Y attribut to X	0.12400637217166845	1
+X associ with Y	X attribut to Y	0.1270166640311794	1
+X attribut to Y	X associ with Y	0.1270166640311794	1
+X attribut to Y	X be in Y	0.04042355827284816	1
+X be in Y	X attribut to Y	0.04042355827284816	1
+X be for Y	X be against Y	0.0735001457416219	1
+X be against Y	X be for Y	0.0735001457416219	1
+X be during Y	X be in Y	0.07121640946892469	1
+X be in Y	X be during Y	0.07121640946892469	1
+X be with Y	Y be for X	0.10749969997392642	1
+X be for Y	Y be with X	0.10749969997392642	1
+X be with Y	Y be in X	0.12925509661174175	1
+X be in Y	Y be with X	0.12925509661174175	1
+X result in Y	X produc Y	0.0	1
+X produc Y	X result in Y	0.0	1
+X us for Y	X recommend for Y	0.0	1
+X recommend for Y	X us for Y	0.0	1
+X treat with Y	Y decreas X	0.0	1
+X decreas Y	Y treat with X	0.0	1
+X requir for Y	Y manag with X	0.0	1
+X manag with Y	Y requir for X	0.0	1
+X follow Y	Y follow X	0.0	1
+X follow Y	X be in Y	0.0	1
+X be in Y	X follow Y	0.0	1
+X cure by Y	X requir Y	0.0	1
+X requir Y	X cure by Y	0.0	1
+X combin with Y	X join with Y	0.0	1
+X join with Y	X combin with Y	0.0	1
+X provid Y	X recommend for Y	0.0	1
+X recommend for Y	X provid Y	0.0	1
+X caus Y	X involv Y	0.0	1
+X involv Y	X caus Y	0.0	1
+X accompani by Y	X develop with Y	0.0	1
+X develop with Y	X accompani by Y	0.0	1
+X associ with Y	X indic Y	0.0	1
+X indic Y	X associ with Y	0.0	1
+X control with Y	Y reliev X	0.0	1
+X reliev Y	Y control with X	0.0	1
+X us in Y	X recommend for Y	0.0	1
+X recommend for Y	X us in Y	0.0	1
+X need for Y	X reliev Y	0.0	1
+X reliev Y	X need for Y	0.0	1
+X combin with Y	Y join with X	0.0	1
+X join with Y	Y combin with X	0.0	1
+X occur in Y	Y present as X	0.0	1
+X present as Y	Y occur in X	0.0	1
+X involv Y	X associ with Y	0.0	1
+X associ with Y	X involv Y	0.0	1
+X induc by Y	Y caus X	0.0	1
+X caus Y	Y induc by X	0.0	1
+X occur after Y	Y caus X	0.0	1
+X caus Y	Y occur after X	0.0	1
+X prescrib for Y	X bring Y	0.0	1
+X bring Y	X prescrib for Y	0.0	1
+X invent Y	X discov Y	0.0	1
+X discov Y	X invent Y	0.0	1
+X control Y	Y control by X	0.0	1
+X control by Y	Y control X	0.0	1
+X administ for Y	X help Y	0.0	1
+X help Y	X administ for Y	0.0	1
+X attribut to Y	X follow Y	0.0	1
+X follow Y	X attribut to Y	0.0	1
+X help Y	X reduc Y	0.0	1
+X reduc Y	X help Y	0.0	1
+X involv Y	Y associ with X	0.0	1
+X associ with Y	Y involv X	0.0	1
+X reduc Y	X prescrib for Y	0.0	1
+X prescrib for Y	X reduc Y	0.0	1
+X die from Y	X get Y	0.0	1
+X get Y	X die from Y	0.0	0
+X refer to Y	X involv Y	0.0	1
+X involv Y	X refer to Y	0.0	1
+X be after Y	X follow Y	0.0	1
+X follow Y	X be after Y	0.0	1
+X contain Y	X consist of Y	0.0	1
+X consist of Y	X contain Y	0.0	1
+X produc Y	X bring Y	0.0	1
+X bring Y	X produc Y	0.0	1
+X follow Y	X develop from Y	0.0	1
+X develop from Y	X follow Y	0.0	1
+X preced Y	Y character by X	0.0	1
+X character by Y	Y preced X	0.0	1
+X erad Y	X kill Y	0.0	1
+X kill Y	X erad Y	0.0	1
+X follow by Y	X associ with Y	0.0	1
+X associ with Y	X follow by Y	0.0	1
+X result from Y	X follow Y	0.0	1
+X follow Y	X result from Y	0.0	1
+X us for Y	X reserv for Y	0.0	1
+X reserv for Y	X us for Y	0.0	1
+X take for Y	X reliev Y	0.0	1
+X reliev Y	X take for Y	0.0	1
+X be in Y	X caus by Y	0.0	1
+X caus by Y	X be in Y	0.0	1
+X lead to Y	Y result from X	0.0	1
+X result from Y	Y lead to X	0.0	1
+X decreas Y	X control Y	0.0	1
+X control Y	X decreas Y	0.0	1
+X requir Y	Y cure X	0.0	1
+X cure Y	Y requir X	0.0	1
+X need for Y	X give for Y	0.0	1
+X give for Y	X need for Y	0.0	1
+X follow by Y	Y associ with X	0.0	1
+X manifest as Y	X caus Y	0.0	1
+X caus Y	X manifest as Y	0.0	1
+X treat by Y	Y erad X	0.0	1
+X erad Y	Y treat by X	0.0	1
+X give for Y	Y requir X	0.0	1
+X requir Y	Y give for X	0.0	1
+X confound with Y	X differ from Y	0.0	1
+X differ from Y	X confound with Y	0.0	0
+X reliev with Y	Y us for X	0.0	1
+X us for Y	Y reliev with X	0.0	1
+X combin with Y	X us with Y	0.0	1
+X us with Y	X combin with Y	0.0	1
+X convert Y	X digest Y	0.0	1
+X digest Y	X convert Y	0.0	1
+X develop from Y	X caus by Y	0.0	1
+X caus by Y	X develop from Y	0.0	1
+X give for Y	X us in Y	0.0	1
+X us in Y	X give for Y	0.0	1
+X develop Y	X transmit Y	0.0	1
+X transmit Y	X develop Y	0.0	1
+X reliev with Y	Y be for X	0.0	1
+X be for Y	Y reliev with X	0.0	1
+X follow Y	X complic by Y	0.0	1
+X complic by Y	X follow Y	0.0	1
+X provid by Y	Y be for X	0.0	1
+X be for Y	Y provid by X	0.0	1
+X mistak for Y	X distinguish from Y	0.0	1
+X character by Y	Y relat to X	0.0	1
+X relat to Y	Y character by X	0.0	1
+X suggest Y	Y manifest by X	0.0	1
+X manifest by Y	Y suggest X	0.0	1
+X elimin Y	X prevent Y	0.0	1
+X prevent Y	X elimin Y	0.0	1
+X be in Y	Y find in X	0.0	0
+X find in Y	Y be in X	0.0	0
+X infect with Y	Y infect X	0.0	1
+X infect Y	Y infect with X	0.0	1
+X prevent Y	X treat Y	0.0	1
+X treat Y	X prevent Y	0.0	1
+X be against Y	X us in Y	0.0	1
+X us in Y	X be against Y	0.0	1
+X combin with Y	Y us with X	0.0	1
+X us with Y	Y combin with X	0.0	1
+X treat by Y	X correct by Y	0.0	1
+X correct by Y	X treat by Y	0.0	1
+X associ with Y	X develop from Y	0.0	1
+X develop from Y	X associ with Y	0.0	1
+X transmit by Y	X be in Y	0.0	1
+X be in Y	X transmit by Y	0.0	1
+X respond to Y	X reliev with Y	0.0	1
+X reliev with Y	X respond to Y	0.0	1
+X mistak for Y	Y distinguish from X	0.0	1
+X find in Y	X be in Y	0.0	1
+X be in Y	X find in Y	0.0	1
+X us for Y	X give with Y	0.0	1
+X give with Y	X us for Y	0.0	1
+X develop for Y	X be for Y	0.0	1
+X be for Y	X develop for Y	0.0	1
+X occur from Y	Y caus X	0.0	1
+X caus Y	Y occur from X	0.0	1
+X encount Y	Y join with X	0.0	1
+X join with Y	Y encount X	0.0	1
+X indic Y	Y occur with X	0.0	1
+X occur with Y	Y indic X	0.0	1
+X associ with Y	X develop Y	0.0	1
+X develop Y	X associ with Y	0.0	1
+X provid from Y	Y control with X	0.0	1
+X control with Y	Y provid from X	0.0	1
+X caus Y	X begin as Y	0.0	1
+X begin as Y	X caus Y	0.0	1
+X infect with Y	Y transmit by X	0.0	1
+X transmit by Y	Y infect with X	0.0	1
+X indic for Y	Y provid by X	0.0	1
+X provid by Y	Y indic for X	0.0	1
+X prevent Y	Y correct by X	0.0	1
+X correct by Y	Y prevent X	0.0	1
+X follow Y	Y complic by X	0.0	1
+X complic by Y	Y follow X	0.0	1
+X develop for Y	X recommend for Y	0.0	1
+X recommend for Y	X develop for Y	0.0	1
+X unit with Y	X encount Y	0.0	1
+X encount Y	X unit with Y	0.0	1
+X produc Y	Y relat to X	0.0	1
+X relat to Y	Y produc X	0.0	1
+X be in Y	Y present with X	0.0	1
+X present with Y	Y be in X	0.0	1
+X reliev Y	X allevi Y	0.0	1
+X allevi Y	X reliev Y	0.0	1
+X need for Y	X administ for Y	0.0	1
+X administ for Y	X need for Y	0.0	1
+X occur in Y	Y contain X	0.0	1
+X contain Y	Y occur in X	0.0	1
+X reliev Y	Y treat with X	0.0	1
+X treat with Y	Y reliev X	0.0	1
+X transmit Y	Y spread by X	0.0	1
+X spread by Y	Y transmit X	0.0	1
+X occur during Y	X be during Y	0.0	1
+X be during Y	X occur during Y	0.0	1
+X control with Y	Y cure X	0.0	1
+X cure Y	Y control with X	0.0	1
+X follow by Y	Y develop after X	0.0	1
+X develop after Y	Y follow by X	0.0	1
+X kill Y	X us against Y	0.0	1
+X us against Y	X kill Y	0.0	1
+X obtain with Y	Y give X	0.0	1
+X give Y	Y obtain with X	0.0	1
+X caus Y	X impli Y	0.0	1
+X impli Y	X caus Y	0.0	1
+X treat with Y	Y take for X	0.0	1
+X take for Y	Y treat with X	0.0	1
+X wipe Y	X be against Y	0.0	1
+X be against Y	X wipe Y	0.0	1
+X respond to Y	Y allevi X	0.0	1
+X allevi Y	Y respond to X	0.0	1
+X develop from Y	X result from Y	0.0	1
+X result from Y	X develop from Y	0.0	1
+X produc Y	X ejacul Y	0.0	1
+X ejacul Y	X produc Y	0.0	1
+X produc Y	X find Y	0.0	1
+X find Y	X produc Y	0.0	1
+X reliev by Y	Y help X	0.0	1
+X help Y	Y reliev by X	0.0	1
+X be with Y	Y character by X	0.0	1
+X character by Y	Y be with X	0.0	1
+X be in Y	X contain Y	0.0	0
+X contain Y	X be in Y	0.0	0
+X result from Y	Y associ with X	0.0	1
+X associ with Y	Y result from X	0.0	1
+X accompani Y	X complic Y	0.0	1
+X complic Y	X accompani Y	0.0	1
+X reliev Y	Y correct by X	0.0	1
+X correct by Y	Y reliev X	0.0	1
+X contract Y	X develop Y	0.0	1
+X develop Y	X contract Y	0.0	1
+X correct by Y	X treat with Y	0.0	1
+X treat with Y	X correct by Y	0.0	1
+X give to Y	X us for Y	0.0	1
+X us for Y	X give to Y	0.0	1
+X produc Y	Y see in X	0.0	1
+X see in Y	Y produc X	0.0	1
+X respond to Y	X requir Y	0.0	1
+X requir Y	X respond to Y	0.0	1
+X lead to Y	X develop into Y	0.0	1
+X develop into Y	X lead to Y	0.0	1
+X contain Y	Y be in X	0.0	1
+X be in Y	Y contain X	0.0	1
+X occur in Y	Y suffer from X	0.0	1
+X suffer from Y	Y occur in X	0.0	1
+X take for Y	X prescrib for Y	0.0	1
+X prescrib for Y	X take for Y	0.0	1
+X treat Y	X control Y	0.0	1
+X control Y	X treat Y	0.0	1
+X administ to Y	X us in Y	0.0	1
+X us in Y	X administ to Y	0.0	1
+X prevent by Y	Y protect against X	0.0	1
+X protect against Y	Y prevent by X	0.0	1
+X manag with Y	X treat with Y	0.0	1
+X treat with Y	X manag with Y	0.0	1
+X occur with Y	Y follow X	0.0	1
+X follow Y	Y occur with X	0.0	1
+X indic Y	Y associ with X	0.0	1
+X result from Y	X mean Y	0.0	1
+X mean Y	X result from Y	0.0	1
+X follow by Y	X altern with Y	0.0	1
+X altern with Y	X follow by Y	0.0	1
+X reduc Y	X allevi Y	0.0	1
+X allevi Y	X reduc Y	0.0	1
+X caus Y	X attend with Y	0.0	1
+X unit with Y	Y encount X	0.0	1
+X encount Y	Y unit with X	0.0	1
+X help Y	X decreas Y	0.0	1
+X decreas Y	X help Y	0.0	1
+X associ with Y	Y caus by X	0.0	1
+X caus by Y	Y associ with X	0.0	1
+X hydrolyz Y	X digest Y	0.0	1
+X digest Y	X hydrolyz Y	0.0	1
+X be in Y	X recommend for Y	0.0	1
+X recommend for Y	X be in Y	0.0	1
+X contribut to Y	X result in Y	0.0	1
+X result in Y	X contribut to Y	0.0	1
+X produc Y	X induc Y	0.0	1
+X induc Y	X produc Y	0.0	1
+X treat with Y	X take Y	0.0	1
+X take Y	X treat with Y	0.0	1
+X character by Y	X be with Y	0.0	1
+X be with Y	X character by Y	0.0	1
+X obtain with Y	Y offer X	0.0	1
+X offer Y	Y obtain with X	0.0	1
+X result in Y	Y occur from X	0.0	1
+X occur from Y	Y result in X	0.0	1
+X altern with Y	Y follow by X	0.0	1
+X follow by Y	Y altern with X	0.0	1
+X produc by Y	X kill Y	0.0	0
+X kill Y	X produc by Y	0.0	0
+X indic Y	X caus by Y	0.0	1
+X caus by Y	X indic Y	0.0	1
+X confin to Y	X affect Y	0.0	1
+X occur during Y	X be in Y	0.0	1
+X be in Y	X occur during Y	0.0	1
+X caus by Y	X defin as Y	0.0	1
+X defin as Y	X caus by Y	0.0	1
+X need for Y	X be in Y	0.0	1
+X be in Y	X need for Y	0.0	1
+X be with Y	Y indic for X	0.0	1
+X indic for Y	Y be with X	0.0	1
+X indic Y	X suggest Y	0.0	1
+X suggest Y	X indic Y	0.0	1
+X bring Y	X provid Y	0.0	1
+X provid Y	X bring Y	0.0	1
+X help Y	X prescrib for Y	0.0	1
+X prescrib for Y	X help Y	0.0	1
+X simul Y	Y distinguish from X	0.0	0
+X us in Y	Y requir X	0.0	1
+X requir Y	Y us in X	0.0	1
+X refer to Y	X caus by Y	0.0	1
+X caus by Y	X refer to Y	0.0	1
+X give Y	X expos to Y	0.0	1
+X expos to Y	X give Y	0.0	1
+X affect by Y	X respond to Y	0.0	1
+X respond to Y	X affect by Y	0.0	1
+X character by Y	Y includ X	0.0	0
+X be in Y	X describ as Y	0.0	1
+X describ as Y	X be in Y	0.0	1
+X give to Y	Y give X	0.0	1
+X give Y	Y give to X	0.0	1
+X reliev Y	X be in Y	0.0	1
+X be in Y	X reliev Y	0.0	1
+X occur from Y	X follow Y	0.0	1
+X follow Y	X occur from Y	0.0	1
+X distinguish from Y	Y distinguish from X	0.0	1
+X fertil Y	X inject into Y	0.0	1
+X inject into Y	X fertil Y	0.0	1
+X reduc Y	X prevent Y	0.0	1
+X prevent Y	X reduc Y	0.0	1
+X develop from Y	Y produc X	0.0	1
+X produc Y	Y develop from X	0.0	1
+X wipe Y	X prevent Y	0.0	1
+X prevent Y	X wipe Y	0.0	1
+X obtain with Y	Y us for X	0.0	1
+X us for Y	Y obtain with X	0.0	1
+X mean Y	X defin as Y	0.0	1
+X defin as Y	X mean Y	0.0	1
+X transmit Y	Y be in X	0.0	1
+X be in Y	Y transmit X	0.0	1
+X us as Y	Y deriv from X	0.0	1
+X deriv from Y	Y us as X	0.0	1
+X offer Y	X give Y	0.0	1
+X give Y	X offer Y	0.0	1
+X reliev Y	X prevent Y	0.0	1
+X prevent Y	X reliev Y	0.0	1
+X give Y	X recommend for Y	0.0	1
+X recommend for Y	X give Y	0.0	1
+X allevi Y	X give for Y	0.0	1
+X give for Y	X allevi Y	0.0	1
+X resembl Y	X distinguish from Y	0.0	0
+X distinguish from Y	X resembl Y	0.0	0
+X transmit through Y	X spread by Y	0.0	1
+X spread by Y	X transmit through Y	0.0	1
+X have Y	X carri Y	0.0	1
+X carri Y	X have Y	0.0	1
+X have Y	X provid Y	0.0	1
+X provid Y	X have Y	0.0	1
+X find in Y	Y infect with X	0.0	1
+X infect with Y	Y find in X	0.0	1
+X follow by Y	X produc Y	0.0	1
+X produc Y	X follow by Y	0.0	1
+X occur with Y	X caus Y	0.0	1
+X caus Y	X occur with Y	0.0	1
+X recommend for Y	Y achiev with X	0.0	1
+X achiev with Y	Y recommend for X	0.0	1
+X relat to Y	Y contribut to X	0.0	1
+X contribut to Y	Y relat to X	0.0	1
+X differ from Y	Y distinguish from X	0.0	1
+X distinguish from Y	Y differ from X	0.0	1
+X kill Y	Y kill by X	0.0	1
+X kill by Y	Y kill X	0.0	1
+X expos to Y	X develop Y	0.0	1
+X develop Y	X expos to Y	0.0	1
+X complic Y	X occur with Y	0.0	1
+X occur with Y	X complic Y	0.0	1
+X kill by Y	Y destroi X	0.0	1
+X destroi Y	Y kill by X	0.0	1
+X need for Y	Y treat with X	0.0	1
+X treat with Y	Y need for X	0.0	1
+X metabol in Y	X metabol by Y	0.0	1
+X metabol by Y	X metabol in Y	0.0	1
+X produc Y	X introduc Y	0.0	1
+X introduc Y	X produc Y	0.0	1
+X occur with Y	Y caus X	0.0	1
+X caus Y	Y occur with X	0.0	1
+X contain Y	Y find in X	0.0	1
+X find in Y	Y contain X	0.0	1
+X prevent Y	Y respond to X	0.0	1
+X respond to Y	Y prevent X	0.0	1
+X convert to Y	Y form from X	0.0	1
+X form from Y	Y convert to X	0.0	1
+X differ from Y	X distinguish from Y	0.0	1
+X distinguish from Y	X differ from Y	0.0	1
+X treat with Y	Y be against X	0.0	1
+X be against Y	Y treat with X	0.0	1
+X begin with Y	Y caus by X	0.0	1
+X caus by Y	Y begin with X	0.0	1
+X requir for Y	X need for Y	0.0	1
+X need for Y	X requir for Y	0.0	1
+X contain Y	X combin with Y	0.0	1
+X combin with Y	X contain Y	0.0	1
+X reduc Y	Y reliev with X	0.0	1
+X reliev with Y	Y reduc X	0.0	1
+X obtain from Y	X isol from Y	0.0	1
+X isol from Y	X obtain from Y	0.0	1
+X us as Y	X us for Y	0.0	1
+X us for Y	X us as Y	0.0	1
+X character by Y	Y result from X	0.0	1
+X result from Y	Y character by X	0.0	1
+X control Y	X reduc Y	0.0	1
+X reduc Y	X control Y	0.0	1
+X combin with Y	Y unit with X	0.0	1
+X unit with Y	Y combin with X	0.0	1
+X respond to Y	Y help X	0.0	1
+X help Y	Y respond to X	0.0	1
+X accompani by Y	Y follow by X	0.0	1
+X follow by Y	Y accompani by X	0.0	1
+X control with Y	Y kill X	0.0	1
+X kill Y	Y control with X	0.0	1
+X produc Y	Y isol from X	0.0	1
+X isol from Y	Y produc X	0.0	1
+X mask Y	Y control by X	0.0	1
+X control by Y	Y mask X	0.0	1
+X manag with Y	Y reduc X	0.0	1
+X reduc Y	Y manag with X	0.0	1
+X reliev Y	Y control by X	0.0	1
+X control by Y	Y reliev X	0.0	1
+X mask Y	Y respond to X	0.0	1
+X respond to Y	Y mask X	0.0	1
+X treat Y	X us for Y	0.0	1
+X us for Y	X treat Y	0.0	1
+X produc Y	Y make by X	0.0	1
+X make by Y	Y produc X	0.0	1
+X provid Y	X produc Y	0.0	1
+X produc Y	X provid Y	0.0	1
+X carri by Y	Y transmit X	0.0	1
+X transmit Y	Y carri by X	0.0	1
+X affect Y	X transmit to Y	0.0	1
+X transmit to Y	X affect Y	0.0	1
+X transmit through Y	X transmit by Y	0.0	1
+X transmit by Y	X transmit through Y	0.0	1
+X control by Y	Y cure X	0.0	1
+X cure Y	Y control by X	0.0	1
+X develop into Y	X progress to Y	0.0	1
+X progress to Y	X develop into Y	0.0	1
+X result from Y	Y result in X	0.0	1
+X result in Y	Y result from X	0.0	1
+X replac Y	X substitut for Y	0.0	1
+X substitut for Y	X replac Y	0.0	1
+X enter Y	X inject into Y	0.0	1
+X inject into Y	X enter Y	0.0	1
+X result in Y	X present as Y	0.0	1
+X present as Y	X result in Y	0.0	1
+X caus Y	X accompani with Y	0.0	1
+X produc by Y	Y secret X	0.0	1
+X secret Y	Y produc by X	0.0	1
+X need for Y	X order for Y	0.0	1
+X order for Y	X need for Y	0.0	1
+X manifest by Y	Y associ with X	0.0	1
+X associ with Y	Y manifest by X	0.0	1
+X result from Y	Y complic by X	0.0	1
+X complic by Y	Y result from X	0.0	1
+X control Y	Y treat with X	0.0	1
+X treat with Y	Y control X	0.0	1
+X follow by Y	Y complic X	0.0	1
+X complic Y	Y follow by X	0.0	1
+X transmit by Y	X find in Y	0.0	1
+X find in Y	X transmit by Y	0.0	1
+X character by Y	X result from Y	0.0	1
+X result from Y	X character by Y	0.0	1
+X be against Y	X elimin Y	0.0	1
+X elimin Y	X be against Y	0.0	1
+X associ with Y	Y impli X	0.0	1
+X impli Y	Y associ with X	0.0	1
+X character by Y	X includ Y	0.0	1
+X includ Y	X character by Y	0.0	1
+X follow Y	Y follow by X	0.0	1
+X follow by Y	Y follow X	0.0	1
+X accompani by Y	X follow by Y	0.0	1
+X follow by Y	X accompani by Y	0.0	1
+X associ with Y	X manifest by Y	0.0	1
+X manifest by Y	X associ with Y	0.0	1
+X affect Y	X involv Y	0.0	1
+X involv Y	X affect Y	0.0	1
+X occur with Y	X present with Y	0.0	1
+X present with Y	X occur with Y	0.0	1
+X us Y	X have Y	0.0	1
+X develop in Y	Y affect with X	0.0	1
+X affect with Y	Y develop in X	0.0	1
+X allevi Y	X decreas Y	0.0	1
+X decreas Y	X allevi Y	0.0	1
+X control Y	X reliev Y	0.0	1
+X reliev Y	X control Y	0.0	1
+X transmit through Y	X transmit via Y	0.0	1
+X transmit via Y	X transmit through Y	0.0	1
+X caus by Y	Y give X	0.0	1
+X give Y	Y caus by X	0.0	1
+X indic Y	X be in Y	0.0	1
+X be in Y	X indic Y	0.0	1
+X produc Y	Y occur after X	0.0	1
+X occur after Y	Y produc X	0.0	1
+X convert to Y	Y convert to X	0.0	0
+X respond to Y	Y us in X	0.0	1
+X us in Y	Y respond to X	0.0	1
+X control Y	Y requir X	0.0	1
+X requir Y	Y control X	0.0	1
+X administ with Y	X combin with Y	0.0	1
+X combin with Y	X administ with Y	0.0	1
+X start with Y	X character by Y	0.0	1
+X character by Y	X start with Y	0.0	1
+X develop Y	Y be in X	0.0	1
+X be in Y	Y develop X	0.0	1
+X deriv from Y	X kill Y	0.0	0
+X kill Y	X deriv from Y	0.0	0
+X caus by Y	Y develop X	0.0	1
+X develop Y	Y caus by X	0.0	1
+X prescrib for Y	X us for Y	0.0	1
+X us for Y	X prescrib for Y	0.0	1
+X provid Y	Y achiev with X	0.0	1
+X achiev with Y	Y provid X	0.0	1
+X accompani by Y	Y occur with X	0.0	1
+X occur with Y	Y accompani by X	0.0	1
+X occur in Y	Y affect with X	0.0	1
+X affect with Y	Y occur in X	0.0	1
+X base on Y	X make from Y	0.0	1
+X make from Y	X base on Y	0.0	1
+X lead to Y	Y indic X	0.0	1
+X indic Y	Y lead to X	0.0	1
+X caus Y	X precipit Y	0.0	1
+X precipit Y	X caus Y	0.0	1
+X find in Y	X see in Y	0.0	1
+X see in Y	X find in Y	0.0	1
+X be for Y	X take for Y	0.0	1
+X take for Y	X be for Y	0.0	1
+X lead to Y	Y prevent by X	0.0	1
+X prevent by Y	Y lead to X	0.0	1
+X present with Y	Y occur with X	0.0	1
+X occur with Y	Y present with X	0.0	1
+X indic for Y	X afford Y	0.0	1
+X afford Y	X indic for Y	0.0	1
+X preced by Y	X complic Y	0.0	1
+X complic Y	X preced by Y	0.0	1
+X reliev Y	X mask Y	0.0	1
+X mask Y	X reliev Y	0.0	1
+X complic Y	Y follow X	0.0	1
+X follow Y	Y complic X	0.0	1
+X deriv from Y	X produc by Y	0.0	1
+X produc by Y	X deriv from Y	0.0	1
+X prescrib for Y	Y reliev with X	0.0	1
+X reliev with Y	Y prescrib for X	0.0	1
+X combin with Y	X unit with Y	0.0	1
+X unit with Y	X combin with Y	0.0	1
+X be for Y	X prescrib for Y	0.0	1
+X prescrib for Y	X be for Y	0.0	1
+X contain Y	Y us in X	0.0	1
+X us in Y	Y contain X	0.0	1
+X us for Y	X be for Y	0.0	1
+X be for Y	X us for Y	0.0	1
+X indic for Y	X licens for Y	0.0	1
+X licens for Y	X indic for Y	0.0	1
+X destroi Y	X be against Y	0.0	1
+X be against Y	X destroi Y	0.0	1
+X elimin Y	Y treat with X	0.0	1
+X treat with Y	Y elimin X	0.0	1
+X elimin Y	X us against Y	0.0	1
+X us against Y	X elimin Y	0.0	1
+X break Y	X hydrolyz Y	0.0	1
+X hydrolyz Y	X break Y	0.0	1
+X suggest Y	Y result from X	0.0	1
+X result from Y	Y suggest X	0.0	1
+X caus by Y	X occur with Y	0.0	1
+X occur with Y	X caus by Y	0.0	1
+X requir for Y	X recommend for Y	0.0	1
+X recommend for Y	X requir for Y	0.0	1
+X mean Y	X refer to Y	0.0	1
+X refer to Y	X mean Y	0.0	1
+X complic with Y	X associ with Y	0.0	1
+X associ with Y	X complic with Y	0.0	1
+X follow Y	X character by Y	0.0	1
+X reliev Y	Y requir X	0.0	1
+X requir Y	Y reliev X	0.0	1
+X suggest Y	X caus by Y	0.0	1
+X caus by Y	X suggest Y	0.0	1
+X kill by Y	Y be against X	0.0	1
+X be against Y	Y kill by X	0.0	1
+X accompani by Y	X occur with Y	0.0	1
+X occur with Y	X accompani by Y	0.0	1
+X includ Y	Y produc by X	0.0	1
+X produc by Y	Y includ X	0.0	1
+X decreas Y	X us for Y	0.0	1
+X us for Y	X decreas Y	0.0	1
+X suggest Y	X result from Y	0.0	1
+X result from Y	X suggest Y	0.0	1
+X control with Y	X reliev by Y	0.0	1
+X reliev by Y	X control with Y	0.0	1
+X character by Y	Y caus by X	0.0	1
+X caus by Y	Y character by X	0.0	1
+X suggest Y	Y caus by X	0.0	1
+X caus by Y	Y suggest X	0.0	1
+X indic for Y	Y achiev with X	0.0	1
+X achiev with Y	Y indic for X	0.0	1
+X character by Y	X occur in Y	0.0	1
+X occur in Y	X character by Y	0.0	1
+X produc Y	X secret Y	0.0	1
+X secret Y	X produc Y	0.0	1
+X mistak for Y	X differ from Y	0.0	1
+X impli Y	X defin as Y	0.0	1
+X defin as Y	X impli Y	0.0	1
+X see in Y	X indic Y	0.0	1
+X indic Y	X see in Y	0.0	1
+X be against Y	Y control by X	0.0	1
+X control by Y	Y be against X	0.0	1
+X reliev with Y	X manag with Y	0.0	1
+X manag with Y	X reliev with Y	0.0	1
+X us for Y	X requir for Y	0.0	1
+X requir for Y	X us for Y	0.0	1
+X resembl Y	Y distinguish from X	0.0	0
+X caus by Y	X character by Y	0.0	1
+X character by Y	X caus by Y	0.0	1
+X lead to Y	Y caus by X	0.0	1
+X caus by Y	Y lead to X	0.0	1
+X reliev Y	X help Y	0.0	1
+X help Y	X reliev Y	0.0	1
+X character by Y	Y occur in X	0.0	1
+X occur in Y	Y character by X	0.0	1
+X requir Y	Y prevent X	0.0	1
+X prevent Y	Y requir X	0.0	1
+X combin with Y	X us as Y	0.0	1
+X us as Y	X combin with Y	0.0	1
+X requir Y	Y administ for X	0.0	1
+X administ for Y	Y requir X	0.0	1
+X destroi Y	X deriv from Y	0.0	0
+X deriv from Y	X destroi Y	0.0	0
+X associ with Y	Y complic with X	0.0	1
+X complic with Y	Y associ with X	0.0	1
+X bring Y	X afford Y	0.0	1
+X afford Y	X bring Y	0.0	1
+X produc by Y	Y manufactur X	0.0	1
+X manufactur Y	Y produc by X	0.0	1
+X carri by Y	X spread by Y	0.0	1
+X spread by Y	X carri by Y	0.0	1
+X obtain with Y	Y bring X	0.0	1
+X bring Y	Y obtain with X	0.0	1
+X accompani Y	X caus by Y	0.0	1
+X caus by Y	X accompani Y	0.0	1
+X afford Y	X us for Y	0.0	1
+X us for Y	X afford Y	0.0	1
+X carri by Y	Y infect with X	0.0	1
+X infect with Y	Y carri by X	0.0	1
+X elimin Y	Y prevent by X	0.0	1
+X prevent by Y	Y elimin X	0.0	1
+X caus by Y	X mean Y	0.0	1
+X mean Y	X caus by Y	0.0	1
+X produc Y	X contribut to Y	0.0	1
+X contribut to Y	X produc Y	0.0	1
+X present with Y	X result in Y	0.0	1
+X result in Y	X present with Y	0.0	1
+X control by Y	X control with Y	0.0	1
+X control with Y	X control by Y	0.0	1
+X control with Y	X treat by Y	0.0	1
+X treat by Y	X control with Y	0.0	1
+X contain Y	X receiv Y	0.0	1
+X receiv Y	X contain Y	0.0	1
+X be with Y	X begin with Y	0.0	1
+X begin with Y	X be with Y	0.0	1
+X reserv for Y	Y treat by X	0.0	1
+X treat by Y	Y reserv for X	0.0	1
+X distinguish from Y	X confound with Y	0.0	0
+X give Y	Y occur in X	0.0	1
+X occur in Y	Y give X	0.0	1
+X develop Y	Y affect X	0.0	1
+X affect Y	Y develop X	0.0	1
+X have Y	X develop Y	0.0	1
+X develop Y	X have Y	0.0	1
+X occur from Y	X associ with Y	0.0	1
+X associ with Y	X occur from Y	0.0	1
+X obtain from Y	Y have X	0.0	1
+X have Y	Y obtain from X	0.0	1
+X manag with Y	X reliev by Y	0.0	1
+X reliev by Y	X manag with Y	0.0	1
+X be for Y	X give Y	0.0	1
+X give Y	X be for Y	0.0	1
+X us for Y	X give Y	0.0	1
+X give Y	X us for Y	0.0	1
+X destroi Y	Y affect by X	0.0	1
+X respond to Y	Y reliev X	0.0	1
+X reliev Y	Y respond to X	0.0	1
+X suggest Y	Y present as X	0.0	1
+X reliev by Y	Y take for X	0.0	1
+X take for Y	Y reliev by X	0.0	1
+X caus by Y	Y manifest as X	0.0	1
+X manifest as Y	Y caus by X	0.0	1
+X achiev with Y	Y bring X	0.0	1
+X bring Y	Y achiev with X	0.0	1
+X correct by Y	Y correct X	0.0	1
+X correct Y	Y correct by X	0.0	1
+X respond to Y	Y be against X	0.0	1
+X be against Y	Y respond to X	0.0	1
+X prevent Y	X us against Y	0.0	1
+X us against Y	X prevent Y	0.0	1
+X treat by Y	Y requir for X	0.0	1
+X requir for Y	Y treat by X	0.0	1
+X relat to Y	Y result in X	0.0	1
+X result in Y	Y relat to X	0.0	1
+X provid from Y	Y treat with X	0.0	1
+X treat with Y	Y provid from X	0.0	1
+X produc by Y	X caus by Y	0.0	1
+X caus by Y	X produc by Y	0.0	1
+X accompani Y	Y follow by X	0.0	1
+X follow by Y	Y accompani X	0.0	1
+X reliev by Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y reliev by X	0.0	1
+X find Y	X invent Y	0.0	1
+X invent Y	X find Y	0.0	1
+X give before Y	X administ before Y	0.0	1
+X administ before Y	X give before Y	0.0	1
+X attack Y	X involv Y	0.0	1
+X involv Y	X attack Y	0.0	1
+X afford Y	X prescrib for Y	0.0	1
+X prescrib for Y	X afford Y	0.0	1
+X have Y	X us for Y	0.0	1
+X us for Y	X have Y	0.0	1
+X occur after Y	Y result in X	0.0	1
+X result in Y	Y occur after X	0.0	1
+X infect with Y	X have Y	0.0	1
+X have Y	X infect with Y	0.0	1
+X stimul Y	X promot Y	0.0	1
+X promot Y	X stimul Y	0.0	1
+X order for Y	X administ for Y	0.0	1
+X administ for Y	X order for Y	0.0	1
+X result from Y	X occur from Y	0.0	1
+X occur from Y	X result from Y	0.0	1
+X provid by Y	Y offer X	0.0	1
+X offer Y	Y provid by X	0.0	1
+X lead to Y	Y occur from X	0.0	1
+X occur from Y	Y lead to X	0.0	1
+X treat with Y	X cure with Y	0.0	1
+X cure with Y	X treat with Y	0.0	1
+X make Y	Y produc by X	0.0	1
+X produc by Y	Y make X	0.0	1
+X occur with Y	Y follow by X	0.0	1
+X follow by Y	Y occur with X	0.0	1
+X decreas Y	X reliev Y	0.0	1
+X reliev Y	X decreas Y	0.0	1
+X be in Y	Y control by X	0.0	1
+X control by Y	Y be in X	0.0	1
+X correct Y	X indic for Y	0.0	0
+X indic for Y	X correct Y	0.0	0
+X inject into Y	Y penetr by X	0.0	1
+X penetr by Y	Y inject into X	0.0	1
+X us in Y	X need for Y	0.0	1
+X need for Y	X us in Y	0.0	1
+X control with Y	Y allevi X	0.0	1
+X allevi Y	Y control with X	0.0	1
+X destroi Y	X kill Y	0.0	1
+X kill Y	X destroi Y	0.0	1
+X manag with Y	X treat by Y	0.0	1
+X treat by Y	X manag with Y	0.0	1
+X be for Y	X reliev Y	0.0	1
+X reliev Y	X be for Y	0.0	1
+X afford Y	X produc Y	0.0	1
+X produc Y	X afford Y	0.0	1
+X distinguish from Y	Y have X	0.0	0
+X have Y	Y distinguish from X	0.0	0
+X control by Y	Y allevi X	0.0	1
+X allevi Y	Y control by X	0.0	1
+X achiev with Y	Y offer X	0.0	1
+X offer Y	Y achiev with X	0.0	1
+X produc Y	Y achiev with X	0.0	1
+X achiev with Y	Y produc X	0.0	1
+X contain Y	X have Y	0.0	1
+X have Y	X contain Y	0.0	1
+X result from Y	X attribut to Y	0.0	1
+X attribut to Y	X result from Y	0.0	1
+X involv Y	X confin to Y	0.0	1
+X confin to Y	X involv Y	0.0	1
+X unit with Y	X meet Y	0.0	1
+X meet Y	X unit with Y	0.0	1
+X us Y	Y recommend for X	0.0	1
+X recommend for Y	Y us X	0.0	1
+X give to Y	Y take X	0.0	1
+X take Y	Y give to X	0.0	1
+X transmit from Y	Y have X	0.0	1
+X control with Y	Y take for X	0.0	1
+X take for Y	Y control with X	0.0	1
+X develop from Y	Y caus X	0.0	1
+X caus Y	Y develop from X	0.0	1
+X treat with Y	X overcom by Y	0.0	1
+X overcom by Y	X treat with Y	0.0	1
+X die of Y	X get Y	0.0	1
+X get Y	X die of Y	0.0	0
+X caus Y	X accompani by Y	0.0	1
+X cure Y	Y cure by X	0.0	1
+X cure by Y	Y cure X	0.0	1
+X obtain with Y	X achiev with Y	0.0	1
+X achiev with Y	X obtain with Y	0.0	1
+X present as Y	Y follow X	0.0	1
+X follow Y	Y present as X	0.0	1
+X occur in Y	Y show X	0.0	1
+X show Y	Y occur in X	0.0	1
+X unit with Y	Y meet X	0.0	1
+X meet Y	Y unit with X	0.0	1
+X convert into Y	X metabol to Y	0.0	1
+X metabol to Y	X convert into Y	0.0	1
+X reduc Y	Y control by X	0.0	1
+X control by Y	Y reduc X	0.0	1
+X provid from Y	X reduc Y	0.0	1
+X reduc Y	X provid from Y	0.0	1
+X includ Y	X confus with Y	0.0	0
+X confus with Y	X includ Y	0.0	0
+X accompani Y	Y mean X	0.0	1
+X mean Y	Y accompani X	0.0	1
+X penetr Y	Y penetr by X	0.0	1
+X penetr by Y	Y penetr X	0.0	1
+X releas Y	X make Y	0.0	1
+X make Y	X releas Y	0.0	1
+X order for Y	Y reliev by X	0.0	1
+X reliev by Y	Y order for X	0.0	1
+X treat Y	Y treat by X	0.0	1
+X treat by Y	Y treat X	0.0	1
+X occur in Y	X obtain from Y	0.0	1
+X obtain from Y	X occur in Y	0.0	1
+X complic by Y	Y caus by X	0.0	1
+X caus by Y	Y complic by X	0.0	1
+X digest Y	X break Y	0.0	1
+X break Y	X digest Y	0.0	1
+X caus Y	X trigger Y	0.0	1
+X trigger Y	X caus Y	0.0	1
+X respond to Y	Y decreas X	0.0	1
+X decreas Y	Y respond to X	0.0	1
+X precipit Y	X lead to Y	0.0	1
+X lead to Y	X precipit Y	0.0	1
+X impli Y	X mean Y	0.0	1
+X mean Y	X impli Y	0.0	1
+X caus by Y	X follow Y	0.0	1
+X follow Y	X caus by Y	0.0	1
+X associ Y	X caus Y	0.0	1
+X caus Y	X associ Y	0.0	1
+X altern with Y	X give to Y	0.0	1
+X give to Y	X altern with Y	0.0	1
+X occur in Y	Y caus X	0.0	1
+X caus Y	Y occur in X	0.0	1
+X produc by Y	Y caus X	0.0	1
+X caus Y	Y produc by X	0.0	1
+X correct Y	X us for Y	0.0	1
+X us for Y	X correct Y	0.0	1
+X develop Y	Y occur in X	0.0	1
+X occur in Y	Y develop X	0.0	1
+X occur with Y	X accompani Y	0.0	1
+X accompani Y	X occur with Y	0.0	1
+X caus Y	Y develop after X	0.0	1
+X develop after Y	Y caus X	0.0	1
+X order for Y	X be in Y	0.0	1
+X be in Y	X order for Y	0.0	1
+X altern with Y	Y give to X	0.0	1
+X give to Y	Y altern with X	0.0	1
+X associ with Y	Y occur from X	0.0	1
+X occur from Y	Y associ with X	0.0	1
+X decreas Y	Y control with X	0.0	1
+X control with Y	Y decreas X	0.0	1
+X accompani Y	Y occur with X	0.0	1
+X occur with Y	Y accompani X	0.0	1
+X control by Y	X prevent by Y	0.0	1
+X prevent by Y	X control by Y	0.0	1
+X reduc Y	X mask Y	0.0	1
+X mask Y	X reduc Y	0.0	1
+X control with Y	Y elimin X	0.0	1
+X elimin Y	Y control with X	0.0	1
+X accompani by Y	X present with Y	0.0	1
+X present with Y	X accompani by Y	0.0	1
+X correct Y	Y treat by X	0.0	1
+X treat by Y	Y correct X	0.0	1
+X administ for Y	X give for Y	0.0	1
+X give for Y	X administ for Y	0.0	1
+X reliev Y	X improv Y	0.0	1
+X improv Y	X reliev Y	0.0	1
+X suggest Y	X associ with Y	0.0	1
+X associ with Y	X suggest Y	0.0	1
+X us for Y	X allevi Y	0.0	1
+X allevi Y	X us for Y	0.0	1
+X base on Y	X prepar from Y	0.0	1
+X prepar from Y	X base on Y	0.0	1
+X be in Y	Y carri X	0.0	1
+X carri Y	Y be in X	0.0	1
+X treat by Y	X cure with Y	0.0	1
+X cure with Y	X treat by Y	0.0	1
+X cure Y	Y cure with X	0.0	1
+X cure with Y	Y cure X	0.0	1
+X give Y	X indic for Y	0.0	1
+X indic for Y	X give Y	0.0	1
+X enter Y	X penetr Y	0.0	1
+X penetr Y	X enter Y	0.0	1
+X produc Y	Y follow X	0.0	1
+X follow Y	Y produc X	0.0	1
+X suggest Y	Y associ with X	0.0	1
+X convert into Y	X reduc to Y	0.0	1
+X reduc to Y	X convert into Y	0.0	1
+X isol from Y	X deriv from Y	0.0	1
+X deriv from Y	X isol from Y	0.0	1
+X die of Y	X have Y	0.0	1
+X have Y	X die of Y	0.0	0
+X manag with Y	Y mask X	0.0	1
+X mask Y	Y manag with X	0.0	1
+X reliev by Y	X treat with Y	0.0	1
+X treat with Y	X reliev by Y	0.0	1
+X us as Y	Y compos of X	0.0	1
+X compos of Y	Y us as X	0.0	1
+X prescrib for Y	X order for Y	0.0	1
+X order for Y	X prescrib for Y	0.0	1
+X us for Y	X us during Y	0.0	1
+X us during Y	X us for Y	0.0	1
+X prepar from Y	Y us as X	0.0	1
+X us as Y	Y prepar from X	0.0	1
+X associ with Y	Y refer to X	0.0	1
+X refer to Y	Y associ with X	0.0	1
+X see in Y	X be in Y	0.0	1
+X be in Y	X see in Y	0.0	1
+X complic Y	X result from Y	0.0	1
+X result from Y	X complic Y	0.0	1
+X inhibit Y	X prevent Y	0.0	1
+X prevent Y	X inhibit Y	0.0	1
+X penetr by Y	Y fertil X	0.0	1
+X fertil Y	Y penetr by X	0.0	1
+X us Y	Y us for X	0.0	1
+X us for Y	Y us X	0.0	1
+X indic Y	Y manifest by X	0.0	1
+X manifest by Y	Y indic X	0.0	1
+X fertil Y	X enter Y	0.0	1
+X enter Y	X fertil Y	0.0	1
+X us in Y	X administ for Y	0.0	1
+X administ for Y	X us in Y	0.0	1
+X prescrib for Y	X provid from Y	0.0	1
+X provid from Y	X prescrib for Y	0.0	1
+X result in Y	X follow by Y	0.0	1
+X follow by Y	X result in Y	0.0	1
+X see in Y	X occur in Y	0.0	1
+X occur in Y	X see in Y	0.0	1
+X us during Y	X us in Y	0.0	1
+X us in Y	X us during Y	0.0	1
+X order for Y	X reliev Y	0.0	1
+X reliev Y	X order for Y	0.0	1
+X treat with Y	Y reduc X	0.0	1
+X reduc Y	Y treat with X	0.0	1
+X includ Y	Y substitut for X	0.0	0
+X substitut for Y	Y includ X	0.0	0
+X reliev Y	Y cure by X	0.0	1
+X cure by Y	Y reliev X	0.0	1
+X transmit Y	Y transmit by X	0.0	1
+X transmit by Y	Y transmit X	0.0	1
+X complic Y	Y lead to X	0.0	1
+X lead to Y	Y complic X	0.0	1
+X prevent Y	X fight Y	0.0	1
+X fight Y	X prevent Y	0.0	1
+X treat with Y	Y give to X	0.0	1
+X give to Y	Y treat with X	0.0	1
+X produc in Y	X produc by Y	0.0	1
+X produc by Y	X produc in Y	0.0	1
+X character by Y	Y caus X	0.0	1
+X caus Y	Y character by X	0.0	1
+X result from Y	Y manifest as X	0.0	1
+X manifest as Y	Y result from X	0.0	1
+X result from Y	X be in Y	0.0	1
+X be in Y	X result from Y	0.0	1
+X releas into Y	X secret into Y	0.0	1
+X secret into Y	X releas into Y	0.0	1
+X transmit Y	X carri Y	0.0	1
+X carri Y	X transmit Y	0.0	1
+X carri Y	Y transmit by X	0.0	1
+X transmit by Y	Y carri X	0.0	1
+X indic for Y	X develop for Y	0.0	1
+X develop for Y	X indic for Y	0.0	1
+X form from Y	X deriv from Y	0.0	1
+X deriv from Y	X form from Y	0.0	1
+X control with Y	Y prevent X	0.0	1
+X prevent Y	Y control with X	0.0	1
+X confus with Y	Y confound with X	0.0	1
+X confound with Y	Y confus with X	0.0	1
+X reduc Y	Y reliev by X	0.0	1
+X reliev by Y	Y reduc X	0.0	1
+X infect with Y	X carri Y	0.0	1
+X carri Y	X infect with Y	0.0	1
+X produc Y	X releas Y	0.0	1
+X releas Y	X produc Y	0.0	1
+X obtain with Y	Y be for X	0.0	1
+X be for Y	Y obtain with X	0.0	1
+X occur from Y	X caus by Y	0.0	1
+X caus by Y	X occur from Y	0.0	1
+X treat with Y	Y suppress X	0.0	1
+X suppress Y	Y treat with X	0.0	1
+X provid Y	Y afford by X	0.0	1
+X afford by Y	Y provid X	0.0	1
+X relat to Y	Y caus X	0.0	1
+X caus Y	Y relat to X	0.0	1
+X give to Y	Y follow X	0.0	1
+X follow Y	Y give to X	0.0	1
+X mimic Y	Y differenti from X	0.0	0
+X differenti from Y	Y mimic X	0.0	0
+X result in Y	Y suggest X	0.0	1
+X suggest Y	Y result in X	0.0	1
+X obtain from Y	Y produc X	0.0	1
+X produc Y	Y obtain from X	0.0	1
+X reliev Y	X prescrib for Y	0.0	1
+X prescrib for Y	X reliev Y	0.0	1
+X associ with Y	X produc by Y	0.0	1
+X produc by Y	X associ with Y	0.0	1
+X follow by Y	X caus Y	0.0	1
+X caus Y	X follow by Y	0.0	1
+X erad Y	Y control by X	0.0	1
+X control by Y	Y erad X	0.0	1
+X present with Y	X caus Y	0.0	1
+X caus Y	X present with Y	0.0	1
+X reliev by Y	Y reliev X	0.0	1
+X reliev Y	Y reliev by X	0.0	1
+X fertil by Y	Y enter X	0.0	1
+X enter Y	Y fertil by X	0.0	1
+X reduc Y	X need for Y	0.0	1
+X need for Y	X reduc Y	0.0	1
+X suggest Y	X result in Y	0.0	1
+X result in Y	X suggest Y	0.0	1
+X suggest Y	Y have X	0.0	1
+X control Y	X be in Y	0.0	1
+X be in Y	X control Y	0.0	1
+X prevent by Y	Y prevent X	0.0	1
+X prevent Y	Y prevent by X	0.0	1
+X treat with Y	X reliev with Y	0.0	1
+X reliev with Y	X treat with Y	0.0	1
+X find in Y	Y includ X	0.0	1
+X includ Y	Y find in X	0.0	1
+X make Y	Y introduc by X	0.0	1
+X introduc by Y	Y make X	0.0	1
+X be in Y	X develop in Y	0.0	1
+X develop in Y	X be in Y	0.0	1
+X control with Y	Y control X	0.0	1
+X control Y	Y control with X	0.0	1
+X mask Y	Y control with X	0.0	1
+X control with Y	Y mask X	0.0	1
+X kill Y	Y get X	0.0	1
+X get Y	Y kill X	0.0	0
+X creat Y	X produc Y	0.0	1
+X produc Y	X creat Y	0.0	1
+X predispos to Y	Y caus by X	0.0	1
+X caus by Y	Y predispos to X	0.0	1
+X licens for Y	X recommend for Y	0.0	1
+X recommend for Y	X licens for Y	0.0	1
+X carri Y	Y occur in X	0.0	1
+X occur in Y	Y carri X	0.0	1
+X confound with Y	X confus with Y	0.0	1
+X confus with Y	X confound with Y	0.0	1
+X offer Y	X be for Y	0.0	1
+X be for Y	X offer Y	0.0	1
+X reduc Y	X reliev Y	0.0	1
+X reliev Y	X reduc Y	0.0	1
+X caus Y	Y follow X	0.0	1
+X follow Y	Y caus X	0.0	1
+X be against Y	Y produc X	0.0	0
+X produc Y	Y be against X	0.0	0
+X preced by Y	X caus Y	0.0	1
+X caus Y	X preced by Y	0.0	1
+X begin as Y	X associ with Y	0.0	1
+X associ with Y	X begin as Y	0.0	1
+X affect Y	X infect Y	0.0	1
+X infect Y	X affect Y	0.0	1
+X occur after Y	Y lead to X	0.0	1
+X lead to Y	Y occur after X	0.0	1
+X find in Y	X appear in Y	0.0	1
+X appear in Y	X find in Y	0.0	1
+X caus by Y	Y progress to X	0.0	1
+X progress to Y	Y caus by X	0.0	1
+X give for Y	X order for Y	0.0	1
+X order for Y	X give for Y	0.0	1
+X suggest Y	Y accompani by X	0.0	1
+X requir Y	Y correct X	0.0	1
+X correct Y	Y requir X	0.0	1
+X manifest by Y	Y caus by X	0.0	1
+X caus by Y	Y manifest by X	0.0	1
+X contain Y	X compos of Y	0.0	1
+X compos of Y	X contain Y	0.0	1
+X affect in Y	Y involv X	0.0	1
+X involv Y	Y affect in X	0.0	1
+X reliev by Y	X correct by Y	0.0	1
+X correct by Y	X reliev by Y	0.0	1
+X reliev with Y	Y mask X	0.0	1
+X mask Y	Y reliev with X	0.0	1
+X licens for Y	X be for Y	0.0	1
+X be for Y	X licens for Y	0.0	1
+X affect by Y	Y erad X	0.0	1
+X erad Y	Y affect by X	0.0	1
+X associ with Y	Y begin as X	0.0	1
+X begin as Y	Y associ with X	0.0	1
+X reduc Y	X suppress Y	0.0	1
+X suppress Y	X reduc Y	0.0	1
+X prevent by Y	X treat by Y	0.0	1
+X treat by Y	X prevent by Y	0.0	1
+X lead to Y	Y develop from X	0.0	1
+X develop from Y	Y lead to X	0.0	1
+X complic Y	Y complic by X	0.0	1
+X complic by Y	Y complic X	0.0	1
+X lead to Y	Y preced by X	0.0	1
+X preced by Y	Y lead to X	0.0	1
+X produc Y	Y us in X	0.0	0
+X us in Y	Y produc X	0.0	0
+X mask Y	X help Y	0.0	1
+X help Y	X mask Y	0.0	1
+X convert Y	X break Y	0.0	1
+X break Y	X convert Y	0.0	1
+X isol from Y	X produc by Y	0.0	1
+X produc by Y	X isol from Y	0.0	1
+X reserv for Y	Y treat with X	0.0	1
+X treat with Y	Y reserv for X	0.0	1
+X indic for Y	X provid Y	0.0	1
+X provid Y	X indic for Y	0.0	1
+X mean Y	X associ with Y	0.0	1
+X associ with Y	X mean Y	0.0	1
+X us for Y	X provid from Y	0.0	1
+X provid from Y	X us for Y	0.0	1
+X character by Y	X begin with Y	0.0	1
+X begin with Y	X character by Y	0.0	1
+X character by Y	X mean Y	0.0	1
+X mean Y	X character by Y	0.0	1
+X contract Y	Y kill X	0.0	0
+X fertil by Y	X penetr by Y	0.0	1
+X penetr by Y	X fertil by Y	0.0	1
+X infect with Y	Y be in X	0.0	1
+X be in Y	Y infect with X	0.0	1
+X us for Y	X administ to Y	0.0	1
+X administ to Y	X us for Y	0.0	1
+X prevent Y	X protect from Y	0.0	1
+X protect from Y	X prevent Y	0.0	1
+X treat with Y	Y help X	0.0	1
+X help Y	Y treat with X	0.0	1
+X die from Y	X die of Y	0.0	1
+X die of Y	X die from Y	0.0	1
+X correct Y	Y reliev by X	0.0	1
+X reliev by Y	Y correct X	0.0	1
+X manifest by Y	X result in Y	0.0	1
+X result in Y	X manifest by Y	0.0	1
+X bring Y	X be for Y	0.0	1
+X be for Y	X bring Y	0.0	1
+X know as Y	X includ Y	0.0	1
+X includ Y	X know as Y	0.0	1
+X mean Y	Y associ with X	0.0	1
+X associ with Y	Y mean X	0.0	1
+X respond to Y	Y give for X	0.0	1
+X give for Y	Y respond to X	0.0	1
+X treat by Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y treat by X	0.0	1
+X introduc by Y	Y introduc X	0.0	1
+X introduc Y	Y introduc by X	0.0	1
+X lead to Y	X contribut to Y	0.0	1
+X contribut to Y	X lead to Y	0.0	1
+X administ during Y	X us for Y	0.0	1
+X us for Y	X administ during Y	0.0	1
+X contribut to Y	X character by Y	0.0	1
+X character by Y	X contribut to Y	0.0	1
+X substitut for Y	Y substitut for X	0.0	1
+X respond to Y	Y be for X	0.0	1
+X be for Y	Y respond to X	0.0	1
+X be of Y	X have Y	0.0	1
+X have Y	X be of Y	0.0	1
+X promot Y	X produc Y	0.0	1
+X produc Y	X promot Y	0.0	1
+X caus Y	X suggest Y	0.0	1
+X suggest Y	X caus Y	0.0	1
+X introduc Y	X make Y	0.0	1
+X make Y	X introduc Y	0.0	1
+X reliev by Y	X treat by Y	0.0	1
+X treat by Y	X reliev by Y	0.0	1
+X help Y	X give for Y	0.0	1
+X give for Y	X help Y	0.0	1
+X receiv Y	Y be in X	0.0	1
+X be in Y	Y receiv X	0.0	1
+X reserv for Y	Y requir X	0.0	1
+X requir Y	Y reserv for X	0.0	1
+X lead to Y	Y follow X	0.0	1
+X follow Y	Y lead to X	0.0	1
+X destroi Y	X attack Y	0.0	1
+X treat by Y	Y control X	0.0	1
+X control Y	Y treat by X	0.0	1
+X erad Y	X be against Y	0.0	1
+X be against Y	X erad Y	0.0	1
+X suggest Y	Y caus X	0.0	1
+X treat by Y	X control by Y	0.0	1
+X control by Y	X treat by Y	0.0	1
+X predispos to Y	X lead to Y	0.0	1
+X lead to Y	X predispos to Y	0.0	1
+X caus by Y	X attribut to Y	0.0	1
+X attribut to Y	X caus by Y	0.0	1
+X administ during Y	X us in Y	0.0	1
+X us in Y	X administ during Y	0.0	1
+X treat Y	Y treat with X	0.0	1
+X treat with Y	Y treat X	0.0	1
+X reduc Y	X be for Y	0.0	1
+X be for Y	X reduc Y	0.0	1
+X help Y	X be in Y	0.0	1
+X be in Y	X help Y	0.0	1
+X induc by Y	Y lead to X	0.0	1
+X lead to Y	Y induc by X	0.0	1
+X find in Y	Y develop X	0.0	1
+X develop Y	Y find in X	0.0	1
+X develop into Y	Y associ with X	0.0	1
+X help Y	Y control by X	0.0	1
+X control by Y	Y help X	0.0	1
+X occur in Y	Y preced by X	0.0	1
+X preced by Y	Y occur in X	0.0	1
+X confound with Y	Y distinguish from X	0.0	1
+X distinguish from Y	Y confound with X	0.0	0
+X prevent by Y	X treat with Y	0.0	1
+X treat with Y	X prevent by Y	0.0	1
+X give as Y	X us as Y	0.0	1
+X us as Y	X give as Y	0.0	1
+X releas Y	Y produc by X	0.0	1
+X produc by Y	Y releas X	0.0	1
+X develop into Y	X associ with Y	0.0	1
+X associ with Y	X develop into Y	0.0	1
+X develop Y	X caus Y	0.0	1
+X caus Y	X develop Y	0.0	1
+X result from Y	X see in Y	0.0	1
+X see in Y	X result from Y	0.0	1
+X elimin Y	Y cure by X	0.0	1
+X cure by Y	Y elimin X	0.0	1
+X give Y	Y obtain from X	0.0	1
+X obtain from Y	Y give X	0.0	1
+X requir for Y	X administ for Y	0.0	1
+X administ for Y	X requir for Y	0.0	1
+X begin with Y	X present with Y	0.0	1
+X present with Y	X begin with Y	0.0	1
+X contain Y	Y obtain from X	0.0	1
+X obtain from Y	Y contain X	0.0	1
+X complic Y	X caus Y	0.0	1
+X caus Y	X complic Y	0.0	1
+X reliev with Y	Y give for X	0.0	1
+X give for Y	Y reliev with X	0.0	1
+X resembl Y	X confus with Y	0.0	0
+X present with Y	X produc Y	0.0	1
+X produc Y	X present with Y	0.0	1
+X have Y	X us as Y	0.0	1
+X us as Y	X have Y	0.0	1
+X join with Y	X unit with Y	0.0	1
+X unit with Y	X join with Y	0.0	1
+X produc Y	X make Y	0.0	1
+X make Y	X produc Y	0.0	1
+X caus by Y	X occur in Y	0.0	1
+X occur in Y	X caus by Y	0.0	1
+X obtain from Y	X produc by Y	0.0	1
+X produc by Y	X obtain from Y	0.0	1
+X secret by Y	Y secret X	0.0	1
+X secret Y	Y secret by X	0.0	1
+X mask Y	X us for Y	0.0	1
+X us for Y	X mask Y	0.0	1
+X progress to Y	X associ with Y	0.0	1
+X associ with Y	X progress to Y	0.0	1
+X contract Y	X get Y	0.0	1
+X combin with Y	Y combin with X	0.0	1
+X reliev Y	Y treat by X	0.0	1
+X treat by Y	Y reliev X	0.0	1
+X improv Y	Y reliev by X	0.0	1
+X reliev by Y	Y improv X	0.0	1
+X confus with Y	Y resembl X	0.0	1
+X resembl Y	Y confus with X	0.0	0
+X manifest by Y	X produc Y	0.0	1
+X produc Y	X manifest by Y	0.0	1
+X produc in Y	Y make X	0.0	1
+X make Y	Y produc in X	0.0	1
+X present Y	Y find in X	0.0	1
+X find in Y	Y present X	0.0	1
+X consist of Y	Y us as X	0.0	1
+X us as Y	Y consist of X	0.0	1
+X us for Y	X take for Y	0.0	1
+X take for Y	X us for Y	0.0	1
+X us for Y	X provid Y	0.0	1
+X provid Y	X us for Y	0.0	1
+X produc Y	Y produc in X	0.0	1
+X produc in Y	Y produc X	0.0	1
+X requir Y	X correct by Y	0.0	1
+X correct by Y	X requir Y	0.0	1
+X meet Y	Y meet X	0.0	1
+X caus Y	X aggrav Y	0.0	1
+X aggrav Y	X caus Y	0.0	1
+X transmit Y	Y transmit through X	0.0	1
+X transmit through Y	Y transmit X	0.0	1
+X contribut to Y	Y result from X	0.0	1
+X result from Y	Y contribut to X	0.0	1
+X produc Y	X lead to Y	0.0	1
+X lead to Y	X produc Y	0.0	1
+X lead to Y	X progress to Y	0.0	1
+X progress to Y	X lead to Y	0.0	1
+X fertil by Y	Y inject into X	0.0	1
+X inject into Y	Y fertil by X	0.0	1
+X manag with Y	Y be in X	0.0	1
+X be in Y	Y manag with X	0.0	1
+X respond to Y	Y kill X	0.0	1
+X kill Y	Y respond to X	0.0	1
+X prescrib for Y	X provid Y	0.0	1
+X provid Y	X prescrib for Y	0.0	1
+X respond to Y	Y need for X	0.0	1
+X need for Y	Y respond to X	0.0	1
+X mask Y	Y reliev by X	0.0	1
+X reliev by Y	Y mask X	0.0	1
+X help Y	Y control with X	0.0	1
+X control with Y	Y help X	0.0	1
+X suggest Y	Y occur in X	0.0	1
+X occur in Y	Y suggest X	0.0	1
+X form from Y	Y convert into X	0.0	1
+X convert into Y	Y form from X	0.0	1
+X indic Y	Y result in X	0.0	1
+X result in Y	Y indic X	0.0	1
+X present with Y	Y caus by X	0.0	1
+X caus by Y	Y present with X	0.0	1
+X caus by Y	Y occur in X	0.0	1
+X occur in Y	Y caus by X	0.0	1
+X give before Y	X start before Y	0.0	1
+X start before Y	X give before Y	0.0	1
+X lead to Y	X present as Y	0.0	1
+X present as Y	X lead to Y	0.0	1
+X occur in Y	X suggest Y	0.0	1
+X suggest Y	X occur in Y	0.0	1
+X administ for Y	X reduc Y	0.0	1
+X reduc Y	X administ for Y	0.0	1
+X suggest Y	Y begin with X	0.0	1
+X begin with Y	Y suggest X	0.0	1
+X occur during Y	X associ with Y	0.0	1
+X associ with Y	X occur during Y	0.0	1
+X provid from Y	Y control by X	0.0	1
+X control by Y	Y provid from X	0.0	1
+X treat with Y	X affect by Y	0.0	1
+X affect by Y	X treat with Y	0.0	1
+X occur in Y	X present with Y	0.0	1
+X present with Y	X occur in Y	0.0	1
+X requir Y	Y requir for X	0.0	1
+X requir for Y	Y requir X	0.0	1
+X control by Y	X overcom by Y	0.0	1
+X overcom by Y	X control by Y	0.0	1
+X respond to Y	X cure by Y	0.0	1
+X cure by Y	X respond to Y	0.0	1
+X caus Y	X exacerb Y	0.0	1
+X exacerb Y	X caus Y	0.0	1
+X result in Y	X accompani by Y	0.0	1
+X accompani by Y	X result in Y	0.0	1
+X reliev with Y	Y control X	0.0	1
+X control Y	Y reliev with X	0.0	1
+X respond to Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y respond to X	0.0	1
+X control by Y	X requir Y	0.0	1
+X requir Y	X control by Y	0.0	1
+X need for Y	X help Y	0.0	1
+X help Y	X need for Y	0.0	1
+X emploi as Y	X us as Y	0.0	1
+X us as Y	X emploi as Y	0.0	1
+X treat with Y	Y erad X	0.0	1
+X erad Y	Y treat with X	0.0	1
+X character by Y	X be in Y	0.0	1
+X be in Y	X character by Y	0.0	1
+X develop from Y	Y result in X	0.0	1
+X result in Y	Y develop from X	0.0	1
+X indic in Y	X indic for Y	0.0	1
+X indic for Y	X indic in Y	0.0	1
+X provid by Y	Y recommend for X	0.0	1
+X recommend for Y	Y provid by X	0.0	1
+X transmit Y	X have Y	0.0	1
+X have Y	X transmit Y	0.0	1
+X caus Y	X increas Y	0.0	1
+X increas Y	X caus Y	0.0	1
+X consist of Y	X compos of Y	0.0	1
+X compos of Y	X consist of Y	0.0	1
+X provid by Y	Y provid X	0.0	1
+X provid Y	Y provid by X	0.0	1
+X offer Y	X provid Y	0.0	1
+X provid Y	X offer Y	0.0	1
+X requir for Y	X order for Y	0.0	1
+X order for Y	X requir for Y	0.0	1
+X treat by Y	Y produc X	0.0	0
+X produc Y	Y treat by X	0.0	0
+X join with Y	Y unit with X	0.0	1
+X unit with Y	Y join with X	0.0	1
+X have Y	X get Y	0.0	1
+X get Y	X have Y	0.0	1
+X confus with Y	Y differ from X	0.0	1
+X occur after Y	X result from Y	0.0	1
+X result from Y	X occur after Y	0.0	1
+X lead to Y	Y relat to X	0.0	1
+X relat to Y	Y lead to X	0.0	1
+X us for Y	Y manag with X	0.0	1
+X manag with Y	Y us for X	0.0	1
+X confound with Y	X simul Y	0.0	1
+X simul Y	X confound with Y	0.0	0
+X cover Y	X kill Y	0.0	1
+X kill Y	X cover Y	0.0	1
+X result from Y	X indic Y	0.0	1
+X indic Y	X result from Y	0.0	1
+X avoid in Y	X us in Y	0.0	0
+X us in Y	X avoid in Y	0.0	0
+X induc Y	Y caus by X	0.0	1
+X caus by Y	Y induc X	0.0	1
+X confus with Y	X differ from Y	0.0	1
+X hydrolyz Y	Y hydrolyz by X	0.0	1
+X hydrolyz by Y	Y hydrolyz X	0.0	1
+X follow Y	X occur after Y	0.0	1
+X occur after Y	X follow Y	0.0	1
+X confound with Y	Y simul X	0.0	1
+X simul Y	Y confound with X	0.0	0
+X convert to Y	X metabol to Y	0.0	1
+X metabol to Y	X convert to Y	0.0	1
+X develop in Y	X occur in Y	0.0	1
+X occur in Y	X develop in Y	0.0	1
+X treat by Y	X correct with Y	0.0	1
+X correct with Y	X treat by Y	0.0	1
+X distinguish from Y	X associ with Y	0.0	0
+X associ with Y	X distinguish from Y	0.0	0
+X produc Y	X aggrav Y	0.0	1
+X aggrav Y	X produc Y	0.0	1
+X us in Y	X us for Y	0.0	1
+X us for Y	X us in Y	0.0	1
+X convert into Y	X convert to Y	0.0	1
+X convert to Y	X convert into Y	0.0	1
+X control with Y	X reliev with Y	0.0	1
+X reliev with Y	X control with Y	0.0	1
+X us against Y	Y control with X	0.0	1
+X control with Y	Y us against X	0.0	1
+X character by Y	X present as Y	0.0	1
+X present as Y	X character by Y	0.0	1
+X us during Y	X give during Y	0.0	1
+X give during Y	X us during Y	0.0	1
+X need for Y	X control Y	0.0	1
+X control Y	X need for Y	0.0	1
+X deriv from Y	X convert to Y	0.0	0
+X convert to Y	X deriv from Y	0.0	0
+X achiev with Y	Y give X	0.0	1
+X give Y	Y achiev with X	0.0	1
+X be against Y	Y treat by X	0.0	1
+X treat by Y	Y be against X	0.0	1
+X penetr Y	X inject into Y	0.0	1
+X inject into Y	X penetr Y	0.0	1
+X distinguish from Y	Y associ with X	0.0	0
+X associ with Y	Y distinguish from X	0.0	0
+X die of Y	X develop Y	0.0	1
+X develop Y	X die of Y	0.0	0
+X be for Y	X us in Y	0.0	1
+X us in Y	X be for Y	0.0	1
+X obtain from Y	Y provid X	0.0	1
+X provid Y	Y obtain from X	0.0	1
+X make from Y	X consist of Y	0.0	1
+X consist of Y	X make from Y	0.0	1
+X caus Y	X produc Y	0.0	1
+X produc Y	X caus Y	0.0	1
+X provid Y	Y obtain with X	0.0	1
+X obtain with Y	Y provid X	0.0	1
+X treat with Y	X correct with Y	0.0	1
+X correct with Y	X treat with Y	0.0	1
+X differ from Y	Y differ from X	0.0	1
+X act as Y	Y includ X	0.0	1
+X includ Y	Y act as X	0.0	1
+X produc Y	X develop Y	0.0	1
+X develop Y	X produc Y	0.0	1
+X us for Y	X administ for Y	0.0	1
+X administ for Y	X us for Y	0.0	1
+X includ Y	Y refer to X	0.0	1
+X refer to Y	Y includ X	0.0	1
+X reliev by Y	Y allevi X	0.0	1
+X allevi Y	Y reliev by X	0.0	1
+X see in Y	Y accompani by X	0.0	1
+X accompani by Y	Y see in X	0.0	1
+X kill Y	X reduc Y	0.0	1
+X reduc Y	X kill Y	0.0	1
+X give Y	X prescrib for Y	0.0	1
+X prescrib for Y	X give Y	0.0	1
+X contribut to Y	Y caus by X	0.0	1
+X caus by Y	Y contribut to X	0.0	1
+X precipit Y	X trigger Y	0.0	1
+X trigger Y	X precipit Y	0.0	1
+X treat Y	Y respond to X	0.0	1
+X respond to Y	Y treat X	0.0	1
+X develop into Y	X suggest Y	0.0	1
+X suggest Y	X develop into Y	0.0	1
+X develop for Y	X us for Y	0.0	1
+X us for Y	X develop for Y	0.0	1
+X give Y	X lead to Y	0.0	1
+X lead to Y	X give Y	0.0	1
+X us as Y	Y make from X	0.0	1
+X make from Y	Y us as X	0.0	1
+X afford by Y	X provid by Y	0.0	1
+X provid by Y	X afford by Y	0.0	1
+X produc Y	X suggest Y	0.0	1
+X suggest Y	X produc Y	0.0	1
+X treat with Y	X treat by Y	0.0	1
+X treat by Y	X treat with Y	0.0	1
+X manifest by Y	X present with Y	0.0	1
+X present with Y	X manifest by Y	0.0	1
+X present with Y	Y associ with X	0.0	1
+X associ with Y	Y present with X	0.0	1
+X us for Y	Y respond to X	0.0	1
+X respond to Y	Y us for X	0.0	1
+X treat with Y	Y order for X	0.0	1
+X order for Y	Y treat with X	0.0	1
+X give Y	Y us in X	0.0	1
+X us in Y	Y give X	0.0	1
+X reliev with Y	Y take for X	0.0	1
+X take for Y	Y reliev with X	0.0	1
+X complic Y	X caus by Y	0.0	1
+X caus by Y	X complic Y	0.0	1
+X kill Y	Y die from X	0.0	1
+X die from Y	Y kill X	0.0	1
+X requir for Y	Y treat with X	0.0	1
+X treat with Y	Y requir for X	0.0	1
+X produc Y	Y suggest X	0.0	1
+X suggest Y	Y produc X	0.0	1
+X associ with Y	X present with Y	0.0	1
+X present with Y	X associ with Y	0.0	1
+X transmit by Y	X carri by Y	0.0	1
+X carri by Y	X transmit by Y	0.0	1
+X elimin Y	Y respond to X	0.0	1
+X respond to Y	Y elimin X	0.0	1
+X simul Y	X differ from Y	0.0	0
+X produc by Y	X destroi Y	0.0	0
+X destroi Y	X produc by Y	0.0	0
+X requir Y	X correct with Y	0.0	1
+X correct with Y	X requir Y	0.0	1
+X manag with Y	X respond to Y	0.0	1
+X respond to Y	X manag with Y	0.0	1
+X caus by Y	X relat to Y	0.0	1
+X relat to Y	X caus by Y	0.0	1
+X cure Y	X control Y	0.0	1
+X control Y	X cure Y	0.0	1
+X give for Y	Y reliev by X	0.0	1
+X reliev by Y	Y give for X	0.0	1
+X mistak for Y	Y mistak for X	0.0	1
+X carri Y	Y spread by X	0.0	1
+X spread by Y	Y carri X	0.0	1
+X bring Y	X caus Y	0.0	1
+X caus Y	X bring Y	0.0	1
+X order for Y	X reduc Y	0.0	1
+X reduc Y	X order for Y	0.0	1
+X produc Y	X preced by Y	0.0	1
+X preced by Y	X produc Y	0.0	1
+X result from Y	Y present as X	0.0	1
+X present as Y	Y result from X	0.0	1
+X requir for Y	X us in Y	0.0	1
+X us in Y	X requir for Y	0.0	1
+X suggest Y	Y character by X	0.0	1
+X us in Y	X us as Y	0.0	1
+X us as Y	X us in Y	0.0	1
+X contain Y	X prepar from Y	0.0	1
+X prepar from Y	X contain Y	0.0	1
+X obtain from Y	X find in Y	0.0	1
+X find in Y	X obtain from Y	0.0	1
+X give for Y	X reliev Y	0.0	1
+X reliev Y	X give for Y	0.0	1
+X allevi Y	Y manag with X	0.0	1
+X manag with Y	Y allevi X	0.0	1
+X involv Y	X occur in Y	0.0	1
+X occur in Y	X involv Y	0.0	1
+X induc Y	X caus Y	0.0	1
+X caus Y	X induc Y	0.0	1
+X associ with Y	Y give X	0.0	1
+X give Y	Y associ with X	0.0	1
+X need for Y	Y requir X	0.0	1
+X requir Y	Y need for X	0.0	1
+X us for Y	Y be with X	0.0	1
+X be with Y	Y us for X	0.0	1
+X cure with Y	X control by Y	0.0	1
+X control by Y	X cure with Y	0.0	1
+X occur from Y	Y produc X	0.0	1
+X produc Y	Y occur from X	0.0	1
+X reduc Y	X give for Y	0.0	1
+X give for Y	X reduc Y	0.0	1
+X follow by Y	X complic by Y	0.0	1
+X complic by Y	X follow by Y	0.0	1
+X kill Y	X be against Y	0.0	1
+X be against Y	X kill Y	0.0	1
+X isol from Y	X find in Y	0.0	1
+X find in Y	X isol from Y	0.0	1
+X us in Y	X develop for Y	0.0	1
+X develop for Y	X us in Y	0.0	1
+X encount Y	X meet Y	0.0	1
+X meet Y	X encount Y	0.0	1
+X give Y	X caus Y	0.0	1
+X caus Y	X give Y	0.0	1
+X suggest Y	X be in Y	0.0	1
+X be in Y	X suggest Y	0.0	1
+X give Y	X afford Y	0.0	1
+X afford Y	X give Y	0.0	1
+X need for Y	Y manag with X	0.0	1
+X manag with Y	Y need for X	0.0	1
+X character by Y	X consist of Y	0.0	1
+X consist of Y	X character by Y	0.0	1
+X confound with Y	X resembl Y	0.0	1
+X resembl Y	X confound with Y	0.0	0
+X develop into Y	X complic by Y	0.0	1
+X complic by Y	X develop into Y	0.0	1
+X spread through Y	X transmit by Y	0.0	1
+X transmit by Y	X spread through Y	0.0	1
+X indic Y	Y accompani by X	0.0	1
+X transmit Y	Y find in X	0.0	1
+X find in Y	Y transmit X	0.0	1
+X overcom by Y	Y reliev X	0.0	1
+X reliev Y	Y overcom by X	0.0	1
+X accompani Y	X follow Y	0.0	1
+X follow Y	X accompani Y	0.0	1
+X requir for Y	Y reliev by X	0.0	1
+X reliev by Y	Y requir for X	0.0	1
+X lead to Y	Y produc by X	0.0	1
+X produc by Y	Y lead to X	0.0	1
+X occur after Y	Y follow by X	0.0	1
+X follow by Y	Y occur after X	0.0	1
+X lead to Y	X turn into Y	0.0	1
+X turn into Y	X lead to Y	0.0	1
+X be in Y	Y us X	0.0	1
+X us Y	Y be in X	0.0	1
+X confound with Y	X mistak for Y	0.0	1
+X mistak for Y	X confound with Y	0.0	1
+X follow Y	Y associ with X	0.0	1
+X associ with Y	Y follow X	0.0	1
+X follow Y	Y accompani X	0.0	1
+X accompani Y	Y follow X	0.0	1
+X deriv from Y	X prepar from Y	0.0	1
+X prepar from Y	X deriv from Y	0.0	1
+X develop after Y	X caus by Y	0.0	1
+X caus by Y	X develop after Y	0.0	1
+X prevent Y	X prescrib for Y	0.0	1
+X prescrib for Y	X prevent Y	0.0	1
+X associ with Y	Y result in X	0.0	1
+X result in Y	Y associ with X	0.0	1
+X caus by Y	X result from Y	0.0	1
+X result from Y	X caus by Y	0.0	1
+X come from Y	Y produc X	0.0	1
+X produc Y	Y come from X	0.0	1
+X follow Y	X associ with Y	0.0	1
+X kill Y	X be for Y	0.0	1
+X be for Y	X kill Y	0.0	1
+X take for Y	X reduc Y	0.0	1
+X reduc Y	X take for Y	0.0	1
+X encount Y	Y meet X	0.0	1
+X meet Y	Y encount X	0.0	1
+X produc by Y	Y produc X	0.0	1
+X produc Y	Y produc by X	0.0	1
+X complic with Y	Y be in X	0.0	1
+X be in Y	Y complic with X	0.0	1
+X relat to Y	X result from Y	0.0	1
+X result from Y	X relat to Y	0.0	1
+X induc by Y	Y produc X	0.0	1
+X produc Y	Y induc by X	0.0	1
+X treat by Y	Y mask X	0.0	1
+X mask Y	Y treat by X	0.0	1
+X associ with Y	X result in Y	0.0	1
+X result in Y	X associ with Y	0.0	1
+X manifest by Y	Y result from X	0.0	1
+X result from Y	Y manifest by X	0.0	1
+X manufactur Y	X releas Y	0.0	1
+X releas Y	X manufactur Y	0.0	1
+X caus by Y	Y result in X	0.0	1
+X result in Y	Y caus by X	0.0	1
+X character by Y	Y indic X	0.0	1
+X indic Y	Y character by X	0.0	1
+X kill Y	Y affect by X	0.0	1
+X affect by Y	Y kill X	0.0	1
+X preced by Y	X herald by Y	0.0	1
+X herald by Y	X preced by Y	0.0	1
+X have Y	Y find in X	0.0	1
+X find in Y	Y have X	0.0	1
+X combin with Y	Y includ X	0.0	1
+X includ Y	Y combin with X	0.0	1
+X reduc Y	X protect from Y	0.0	1
+X protect from Y	X reduc Y	0.0	1
+X occur after Y	X associ with Y	0.0	1
+X make of Y	X make from Y	0.0	1
+X make from Y	X make of Y	0.0	1
+X complic with Y	Y complic X	0.0	1
+X complic Y	Y complic with X	0.0	1
+X protect from Y	X protect against Y	0.0	1
+X protect against Y	X protect from Y	0.0	1
+X penetr Y	Y fertil by X	0.0	1
+X fertil by Y	Y penetr X	0.0	1
+X occur in Y	X be in Y	0.0	1
+X be in Y	X occur in Y	0.0	1
+X develop into Y	X turn to Y	0.0	1
+X turn to Y	X develop into Y	0.0	1
+X caus Y	Y mean X	0.0	1
+X mean Y	Y caus X	0.0	1
+X see in Y	Y caus X	0.0	1
+X caus Y	Y see in X	0.0	1
+X reliev by Y	X requir Y	0.0	1
+X requir Y	X reliev by Y	0.0	1
+X be for Y	X help Y	0.0	1
+X help Y	X be for Y	0.0	1
+X includ Y	X contain Y	0.0	1
+X contain Y	X includ Y	0.0	1
+X suffer from Y	Y be in X	0.0	1
+X be in Y	Y suffer from X	0.0	1
+X form from Y	Y metabol to X	0.0	1
+X metabol to Y	Y form from X	0.0	1
+X produc Y	Y obtain with X	0.0	1
+X obtain with Y	Y produc X	0.0	1
+X prescrib for Y	X control Y	0.0	1
+X control Y	X prescrib for Y	0.0	1
+X associ with Y	Y occur after X	0.0	1
+X occur after Y	Y associ with X	0.0	1
+X deriv from Y	X be against Y	0.0	0
+X be against Y	X deriv from Y	0.0	0
+X requir Y	X treat with Y	0.0	1
+X treat with Y	X requir Y	0.0	1
+X character by Y	X lead to Y	0.0	1
+X lead to Y	X character by Y	0.0	1
+X be in Y	Y occur in X	0.0	0
+X occur in Y	Y be in X	0.0	0
+X caus Y	X mean Y	0.0	1
+X mean Y	X caus Y	0.0	1
+X give Y	X bring Y	0.0	1
+X bring Y	X give Y	0.0	1
+X occur with Y	X occur in Y	0.0	1
+X occur in Y	X occur with Y	0.0	1
+X follow Y	Y accompani by X	0.0	1
+X accompani by Y	Y follow X	0.0	1
+X overcom by Y	X treat by Y	0.0	1
+X treat by Y	X overcom by Y	0.0	1
+X be in Y	Y reliev with X	0.0	1
+X reliev with Y	Y be in X	0.0	1
+X reduc Y	Y control with X	0.0	1
+X control with Y	Y reduc X	0.0	1
+X erad Y	X us against Y	0.0	1
+X us against Y	X erad Y	0.0	1
+X mistak for Y	Y confound with X	0.0	1
+X confound with Y	Y mistak for X	0.0	1
+X character by Y	Y occur during X	0.0	1
+X occur during Y	Y character by X	0.0	1
+X manifest as Y	X associ with Y	0.0	1
+X associ with Y	X manifest as Y	0.0	1
+X be for Y	X provid Y	0.0	1
+X provid Y	X be for Y	0.0	1
+X occur in Y	Y occur with X	0.0	1
+X occur with Y	Y occur in X	0.0	1
+X follow Y	X accompani by Y	0.0	1
+X accompani by Y	X follow Y	0.0	1
+X suggest Y	Y be in X	0.0	1
+X be in Y	Y suggest X	0.0	1
+X compos of Y	X prepar from Y	0.0	1
+X prepar from Y	X compos of Y	0.0	1
+X manag with Y	Y reliev X	0.0	1
+X reliev Y	Y manag with X	0.0	1
+X mask Y	X control Y	0.0	1
+X control Y	X mask Y	0.0	1
+X give to Y	X us in Y	0.0	1
+X us in Y	X give to Y	0.0	1
+X manifest by Y	X caus Y	0.0	1
+X caus Y	X manifest by Y	0.0	1
+X requir for Y	X be in Y	0.0	1
+X be in Y	X requir for Y	0.0	1
+X manifest as Y	Y associ with X	0.0	1
+X associ with Y	Y manifest as X	0.0	1
+X relat to Y	X suggest Y	0.0	1
+X suggest Y	X relat to Y	0.0	1
+X cure by Y	Y be in X	0.0	1
+X be in Y	Y cure by X	0.0	1
+X affect by Y	Y elimin X	0.0	1
+X elimin Y	Y affect by X	0.0	1
+X need for Y	X us for Y	0.0	1
+X us for Y	X need for Y	0.0	1
+X produc Y	X offer Y	0.0	1
+X offer Y	X produc Y	0.0	1
+X reliev by Y	X respond to Y	0.0	1
+X respond to Y	X reliev by Y	0.0	1
+X manufactur Y	X produc Y	0.0	1
+X produc Y	X manufactur Y	0.0	1
+X contract Y	X die of Y	0.0	0
+X make from Y	X compos of Y	0.0	1
+X compos of Y	X make from Y	0.0	1
+X accompani by Y	Y produc X	0.0	1
+X produc Y	Y accompani by X	0.0	1
+X give to Y	Y result from X	0.0	1
+X result from Y	Y give to X	0.0	1
+X inactiv by Y	Y inactiv X	0.0	1
+X inactiv Y	Y inactiv by X	0.0	1
+X be in Y	Y consist of X	0.0	1
+X consist of Y	Y be in X	0.0	1
+X help Y	Y manag with X	0.0	1
+X manag with Y	Y help X	0.0	1
+X allevi Y	X help Y	0.0	1
+X help Y	X allevi Y	0.0	1
+X transmit by Y	X spread by Y	0.0	1
+X spread by Y	X transmit by Y	0.0	1
+X affect Y	X develop in Y	0.0	1
+X develop in Y	X affect Y	0.0	1
+X order for Y	X be for Y	0.0	1
+X be for Y	X order for Y	0.0	1
+X see in Y	X caus by Y	0.0	1
+X caus by Y	X see in Y	0.0	1
+X help Y	Y reliev with X	0.0	1
+X reliev with Y	Y help X	0.0	1
+X produc Y	X accompani by Y	0.0	1
+X control by Y	Y order for X	0.0	1
+X order for Y	Y control by X	0.0	1
+X caus Y	Y occur during X	0.0	1
+X occur during Y	Y caus X	0.0	1
+X recommend for Y	X prescrib for Y	0.0	1
+X prescrib for Y	X recommend for Y	0.0	1
+X have Y	X receiv Y	0.0	1
+X receiv Y	X have Y	0.0	1
+X result from Y	X produc by Y	0.0	1
+X produc by Y	X result from Y	0.0	1
+X bring Y	X us for Y	0.0	1
+X us for Y	X bring Y	0.0	1
+X convert Y	X hydrolyz Y	0.0	1
+X hydrolyz Y	X convert Y	0.0	1
+X control with Y	Y indic for X	0.0	1
+X indic for Y	Y control with X	0.0	1
+X present with Y	Y indic X	0.0	1
+X indic Y	Y present with X	0.0	1
+X defin as Y	X refer to Y	0.0	1
+X refer to Y	X defin as Y	0.0	1
+X achiev with Y	Y us for X	0.0	1
+X us for Y	Y achiev with X	0.0	1
+X consist of Y	X have Y	0.0	1
+X have Y	X consist of Y	0.0	1
+X afford Y	X offer Y	0.0	1
+X offer Y	X afford Y	0.0	1
+X die of Y	X expos to Y	0.0	1
+X expos to Y	X die of Y	0.0	0
+X suggest Y	Y occur with X	0.0	1
+X occur with Y	Y suggest X	0.0	1
+X reliev Y	Y reliev with X	0.0	1
+X reliev with Y	Y reliev X	0.0	1
+X constrict Y	X dilat Y	0.0	0
+X dilat Y	X constrict Y	0.0	0
+X know as Y	X resembl Y	0.0	0
+X resembl Y	X know as Y	0.0	0
+X correct with Y	Y correct X	0.0	1
+X correct Y	Y correct with X	0.0	1
+X give to Y	X present with Y	0.0	1
+X present with Y	X give to Y	0.0	1
+X correct Y	Y treat with X	0.0	1
+X treat with Y	Y correct X	0.0	1
+X produc Y	X manifest as Y	0.0	1
+X manifest as Y	X produc Y	0.0	1
+X requir for Y	Y respond to X	0.0	1
+X respond to Y	Y requir for X	0.0	1
+X lead to Y	X complic by Y	0.0	1
+X complic by Y	X lead to Y	0.0	1
+X treat with Y	X produc Y	0.0	0
+X produc Y	X treat with Y	0.0	0
+X carri Y	X spread Y	0.0	1
+X spread Y	X carri Y	0.0	1
+X control by Y	Y prevent X	0.0	1
+X prevent Y	Y control by X	0.0	1
+X us for Y	Y correct with X	0.0	1
+X correct with Y	Y us for X	0.0	1
+X licens for Y	X us for Y	0.0	1
+X us for Y	X licens for Y	0.0	1
+X us in Y	X reduc Y	0.0	1
+X reduc Y	X us in Y	0.0	1
+X affect Y	Y have X	0.0	1
+X have Y	Y affect X	0.0	1
+X cure Y	X prescrib for Y	0.0	1
+X prescrib for Y	X cure Y	0.0	1
+X suggest Y	Y consist of X	0.0	1
+X produc Y	Y secret by X	0.0	1
+X secret by Y	Y produc X	0.0	1
+X attack with Y	X have Y	0.0	1
+X be for Y	X need for Y	0.0	1
+X need for Y	X be for Y	0.0	1
+X character by Y	X manifest by Y	0.0	1
+X manifest by Y	X character by Y	0.0	1
+X preced Y	Y complic X	0.0	1
+X complic Y	Y preced X	0.0	1
+X occur in Y	Y associ with X	0.0	1
+X associ with Y	Y occur in X	0.0	1
+X join with Y	Y meet X	0.0	1
+X meet Y	Y join with X	0.0	1
+X penetr Y	X fertil Y	0.0	1
+X fertil Y	X penetr Y	0.0	1
+X afford Y	Y obtain with X	0.0	1
+X obtain with Y	Y afford X	0.0	1
+X observ in Y	X occur in Y	0.0	1
+X occur in Y	X observ in Y	0.0	1
+X base on Y	X contain Y	0.0	1
+X contain Y	X base on Y	0.0	1
+X reduc Y	X indic for Y	0.0	1
+X indic for Y	X reduc Y	0.0	1
+X combin with Y	X meet Y	0.0	1
+X meet Y	X combin with Y	0.0	1
+X join with Y	X meet Y	0.0	1
+X meet Y	X join with Y	0.0	1
+X treat with Y	Y mask X	0.0	1
+X mask Y	Y treat with X	0.0	1
+X produc Y	X accompani Y	0.0	1
+X accompani Y	X produc Y	0.0	1
+X us for Y	X be against Y	0.0	1
+X be against Y	X us for Y	0.0	1
+X prevent by Y	X cure by Y	0.0	1
+X cure by Y	X prevent by Y	0.0	1
+X requir Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y requir X	0.0	1
+X enter Y	X reach Y	0.0	1
+X reach Y	X enter Y	0.0	1
+X control Y	X order for Y	0.0	1
+X order for Y	X control Y	0.0	1
+X combin with Y	Y meet X	0.0	1
+X meet Y	Y combin with X	0.0	1
+X caus Y	X lead to Y	0.0	1
+X lead to Y	X caus Y	0.0	1
+X produc Y	Y deriv from X	0.0	1
+X deriv from Y	Y produc X	0.0	1
+X accompani Y	Y produc X	0.0	1
+X produc Y	Y accompani X	0.0	1
+X reliev Y	X us for Y	0.0	1
+X us for Y	X reliev Y	0.0	1
+X appear as Y	X character by Y	0.0	1
+X character by Y	X appear as Y	0.0	1
+X give for Y	Y correct by X	0.0	1
+X correct by Y	Y give for X	0.0	1
+X caus by Y	Y occur with X	0.0	1
+X occur with Y	Y caus by X	0.0	1
+X suffer from Y	X attack with Y	0.0	1
+X attack with Y	X suffer from Y	0.0	1
+X result from Y	Y produc X	0.0	1
+X produc Y	Y result from X	0.0	1
+X indic for Y	Y control by X	0.0	1
+X control by Y	Y indic for X	0.0	1
+X produc Y	Y introduc by X	0.0	1
+X introduc by Y	Y produc X	0.0	1
+X induc Y	X provid Y	0.0	1
+X provid Y	X induc Y	0.0	1
+X preced Y	Y follow X	0.0	1
+X follow Y	Y preced X	0.0	1
+X die of Y	Y kill X	0.0	1
+X kill Y	Y die of X	0.0	1
+X associ with Y	Y come with X	0.0	1
+X come with Y	Y associ with X	0.0	1
+X achiev with Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y achiev with X	0.0	1
+X complic Y	Y accompani by X	0.0	1
+X accompani by Y	Y complic X	0.0	1
+X recommend for Y	X administ for Y	0.0	1
+X administ for Y	X recommend for Y	0.0	1
+X control Y	Y cure with X	0.0	1
+X cure with Y	Y control X	0.0	1
+X suggest Y	Y present with X	0.0	1
+X present with Y	Y suggest X	0.0	1
+X caus by Y	Y follow by X	0.0	1
+X follow by Y	Y caus by X	0.0	1
+X infect with Y	Y occur in X	0.0	1
+X occur in Y	Y infect with X	0.0	1
+X increas Y	X associ with Y	0.0	1
+X associ with Y	X increas Y	0.0	1
+X come with Y	X associ with Y	0.0	1
+X associ with Y	X come with Y	0.0	1
+X us for Y	Y provid by X	0.0	1
+X provid by Y	Y us for X	0.0	1
+X caus by Y	X involv Y	0.0	1
+X involv Y	X caus by Y	0.0	1
+X administ for Y	Y reliev by X	0.0	1
+X reliev by Y	Y administ for X	0.0	1
+X occur in Y	X affect Y	0.0	1
+X affect Y	X occur in Y	0.0	1
+X follow by Y	Y follow by X	0.0	1
+X lead to Y	X follow by Y	0.0	1
+X follow by Y	X lead to Y	0.0	1
+X turn into Y	X develop into Y	0.0	1
+X develop into Y	X turn into Y	0.0	1
+X enter Y	X releas into Y	0.0	1
+X releas into Y	X enter Y	0.0	1
+X associ with Y	Y occur X	0.0	0
+X occur Y	Y associ with X	0.0	0
+X reliev Y	X provid from Y	0.0	1
+X provid from Y	X reliev Y	0.0	1
+X produc by Y	Y give X	0.0	1
+X give Y	Y produc by X	0.0	1
+X accompani by Y	X come with Y	0.0	1
+X come with Y	X accompani by Y	0.0	1
+X decreas Y	Y reliev by X	0.0	1
+X reliev by Y	Y decreas X	0.0	1
+X decreas Y	X reduc Y	0.0	1
+X reduc Y	X decreas Y	0.0	1
+X unit with Y	Y unit with X	0.0	1
+X erad Y	X elimin Y	0.0	1
+X elimin Y	X erad Y	0.0	1
+X herald by Y	X associ with Y	0.0	1
+X associ with Y	X herald by Y	0.0	1
+X achiev with Y	Y requir for X	0.0	1
+X requir for Y	Y achiev with X	0.0	1
+X us for Y	X help Y	0.0	1
+X help Y	X us for Y	0.0	1
+X associ with Y	X see with Y	0.0	1
+X see with Y	X associ with Y	0.0	1
+X be for Y	X recommend for Y	0.0	1
+X recommend for Y	X be for Y	0.0	1
+X allevi Y	X control Y	0.0	1
+X control Y	X allevi Y	0.0	1
+X convert by Y	X metabol by Y	0.0	1
+X metabol by Y	X convert by Y	0.0	1
+X occur with Y	Y result in X	0.0	1
+X result in Y	Y occur with X	0.0	1
+X affect by Y	Y involv X	0.0	1
+X involv Y	Y affect by X	0.0	1
+X consist of Y	X prepar from Y	0.0	1
+X prepar from Y	X consist of Y	0.0	1
+X produc Y	X develop with Y	0.0	1
+X find Y	X discov Y	0.0	1
+X discov Y	X find Y	0.0	1
+X die of Y	X suffer from Y	0.0	1
+X suffer from Y	X die of Y	0.0	0
+X confus with Y	Y distinguish from X	0.0	1
+X treat with Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y treat with X	0.0	1
+X correct by Y	Y us for X	0.0	1
+X us for Y	Y correct by X	0.0	1
+X reliev Y	X help with Y	0.0	1
+X help with Y	X reliev Y	0.0	1
+X give for Y	X recommend for Y	0.0	1
+X recommend for Y	X give for Y	0.0	1
+X reliev Y	X administ for Y	0.0	1
+X administ for Y	X reliev Y	0.0	1
+X accompani Y	X occur in Y	0.0	1
+X occur in Y	X accompani Y	0.0	1
+X cure by Y	X treat with Y	0.0	1
+X treat with Y	X cure by Y	0.0	1
+X suffer from Y	X develop Y	0.0	1
+X develop Y	X suffer from Y	0.0	1
+X attribut to Y	Y caus X	0.0	1
+X caus Y	Y attribut to X	0.0	1
+X provid Y	X give Y	0.0	1
+X give Y	X provid Y	0.0	1
+X be in Y	X have Y	0.0	0
+X have Y	X be in Y	0.0	0
+X find in Y	Y character by X	0.0	1
+X character by Y	Y find in X	0.0	1
+X control by Y	Y need for X	0.0	1
+X need for Y	Y control by X	0.0	1
+X caus by Y	Y aggrav X	0.0	1
+X aggrav Y	Y caus by X	0.0	1
+X predispos to Y	X caus Y	0.0	1
+X caus Y	X predispos to Y	0.0	1
+X produc Y	Y caus by X	0.0	1
+X caus by Y	Y produc X	0.0	1
+X occur with Y	X produc Y	0.0	1
+X produc Y	X occur with Y	0.0	1
+X follow by Y	Y give to X	0.0	1
+X give to Y	Y follow by X	0.0	1
+X give for Y	X be for Y	0.0	1
+X be for Y	X give for Y	0.0	1
+X be in Y	Y have X	0.0	1
+X have Y	Y be in X	0.0	1
+X preced Y	X follow by Y	0.0	1
+X follow by Y	X preced Y	0.0	1
+X resembl Y	X differ from Y	0.0	0
+X result in Y	Y follow X	0.0	1
+X follow Y	Y result in X	0.0	1
+X occur in Y	X find in Y	0.0	1
+X find in Y	X occur in Y	0.0	1
+X manag with Y	Y be for X	0.0	1
+X be for Y	Y manag with X	0.0	1
+X suggest Y	Y involv X	0.0	1
+X involv Y	Y suggest X	0.0	1
+X us in Y	Y take X	0.0	1
+X take Y	Y us in X	0.0	1
+X reliev by Y	Y control X	0.0	1
+X control Y	Y reliev by X	0.0	1
+X caus Y	X affect Y	0.0	1
+X give to Y	X follow by Y	0.0	1
+X follow by Y	X give to Y	0.0	1
+X produc Y	Y occur with X	0.0	1
+X occur with Y	Y produc X	0.0	1
+X recommend for Y	Y treat with X	0.0	1
+X treat with Y	Y recommend for X	0.0	1
+X be against Y	X us against Y	0.0	1
+X us against Y	X be against Y	0.0	1
+X reliev by Y	Y cure X	0.0	1
+X cure Y	Y reliev by X	0.0	1
+X manufactur Y	X make Y	0.0	1
+X make Y	X manufactur Y	0.0	1
+X order for Y	X indic for Y	0.0	1
+X indic for Y	X order for Y	0.0	1
+X present as Y	X produc Y	0.0	1
+X produc Y	X present as Y	0.0	1
+X contract Y	X die from Y	0.0	0
+X give Y	Y provid by X	0.0	1
+X provid by Y	Y give X	0.0	1
+X control with Y	Y erad X	0.0	1
+X erad Y	Y control with X	0.0	1
+X contract Y	X have Y	0.0	1
+X give Y	Y afford by X	0.0	1
+X afford by Y	Y give X	0.0	1
+X cure Y	Y treat by X	0.0	1
+X treat by Y	Y cure X	0.0	1
+X be in Y	Y control with X	0.0	1
+X control with Y	Y be in X	0.0	1
+X correct by Y	X correct with Y	0.0	1
+X correct with Y	X correct by Y	0.0	1
+X indic for Y	X control Y	0.0	1
+X control Y	X indic for Y	0.0	1
+X be in Y	Y caus X	0.0	1
+X caus Y	Y be in X	0.0	1
+X afford by Y	Y offer X	0.0	1
+X offer Y	Y afford by X	0.0	1
+X reduc Y	X us for Y	0.0	1
+X us for Y	X reduc Y	0.0	1
+X be in Y	Y reliev by X	0.0	1
+X reliev by Y	Y be in X	0.0	1
+X contain Y	Y us as X	0.0	1
+X us as Y	Y contain X	0.0	1
+X respond to Y	Y reduc X	0.0	1
+X reduc Y	Y respond to X	0.0	1
+X confus with Y	X differenti from Y	0.0	1
+X take for Y	X help Y	0.0	1
+X help Y	X take for Y	0.0	1
+X recommend for Y	X indic for Y	0.0	1
+X indic for Y	X recommend for Y	0.0	1
+X requir for Y	X prescrib for Y	0.0	1
+X prescrib for Y	X requir for Y	0.0	1
+X present as Y	X present with Y	0.0	1
+X present with Y	X present as Y	0.0	1
+X accompani by Y	X mean Y	0.0	1
+X mean Y	X accompani by Y	0.0	1
+X result in Y	Y accompani X	0.0	1
+X accompani Y	Y result in X	0.0	1
+X control with Y	X treat with Y	0.0	1
+X treat with Y	X control with Y	0.0	1
+X us for Y	Y reliev by X	0.0	1
+X reliev by Y	Y us for X	0.0	1
+X respond with Y	X treat with Y	0.0	1
+X caus Y	X give to Y	0.0	1
+X give to Y	X caus Y	0.0	1
+X afford Y	X provid Y	0.0	1
+X provid Y	X afford Y	0.0	1
+X caus by Y	X occur after Y	0.0	1
+X occur after Y	X caus by Y	0.0	1
+X produc Y	Y be in X	0.0	1
+X find in Y	X enter Y	0.0	1
+X enter Y	X find in Y	0.0	1
+X manag with Y	Y control X	0.0	1
+X control Y	Y manag with X	0.0	1
+X prescrib for Y	Y control by X	0.0	1
+X control by Y	Y prescrib for X	0.0	1
+X requir Y	Y us for X	0.0	1
+X us for Y	Y requir X	0.0	1
+X licens for Y	X us in Y	0.0	1
+X us in Y	X licens for Y	0.0	1
+X complic by Y	X progress to Y	0.0	1
+X progress to Y	X complic by Y	0.0	1
+X resembl Y	Y differenti from X	0.0	0
+X differenti from Y	Y resembl X	0.0	0
+X mean Y	X involv Y	0.0	1
+X involv Y	X mean Y	0.0	1
+X result in Y	X give to Y	0.0	1
+X give to Y	X result in Y	0.0	1
+X reliev by Y	X reliev with Y	0.0	1
+X reliev with Y	X reliev by Y	0.0	1
+X us as Y	Y us as X	0.0	1
+X prescrib for Y	Y obtain with X	0.0	1
+X obtain with Y	Y prescrib for X	0.0	1
+X contain Y	X make from Y	0.0	1
+X make from Y	X contain Y	0.0	1
+X allevi Y	Y treat with X	0.0	1
+X treat with Y	Y allevi X	0.0	1
+X accompani Y	X suggest Y	0.0	1
+X suggest Y	X accompani Y	0.0	1
+X enter Y	X get into Y	0.0	1
+X get into Y	X enter Y	0.0	1
+X give for Y	Y manag with X	0.0	1
+X manag with Y	Y give for X	0.0	1
+X fertil Y	Y fertil by X	0.0	1
+X fertil by Y	Y fertil X	0.0	1
+X manifest by Y	X lead to Y	0.0	1
+X lead to Y	X manifest by Y	0.0	1
+X resembl Y	X simul Y	0.0	1
+X simul Y	X resembl Y	0.0	1
+X start with Y	Y suggest X	0.0	1
+X suggest Y	Y start with X	0.0	1
+X overcom by Y	X reliev by Y	0.0	1
+X reliev by Y	X overcom by Y	0.0	1
+X attribut to Y	Y produc X	0.0	1
+X produc Y	Y attribut to X	0.0	1
+X administ to Y	X give to Y	0.0	1
+X give to Y	X administ to Y	0.0	1
+X succe to Y	Y follow by X	0.0	1
+X follow by Y	Y succe to X	0.0	1
+X secret by Y	X produc by Y	0.0	1
+X produc by Y	X secret by Y	0.0	1
+X control by Y	X reliev with Y	0.0	1
+X reliev with Y	X control by Y	0.0	1
+X refer to Y	X impli Y	0.0	1
+X impli Y	X refer to Y	0.0	1
+X treat by Y	X cure by Y	0.0	1
+X cure by Y	X treat by Y	0.0	1
+X give for Y	X prescrib for Y	0.0	1
+X prescrib for Y	X give for Y	0.0	1
+X attack Y	X occur in Y	0.0	1
+X occur in Y	X attack Y	0.0	1
+X defin as Y	Y associ with X	0.0	1
+X associ with Y	Y defin as X	0.0	1
+X us for Y	X give for Y	0.0	1
+X give for Y	X us for Y	0.0	1
+X control with Y	Y need for X	0.0	1
+X need for Y	Y control with X	0.0	1
+X lead to Y	X suggest Y	0.0	1
+X suggest Y	X lead to Y	0.0	1
+X metabol to Y	X reduc to Y	0.0	1
+X reduc to Y	X metabol to Y	0.0	1
+X control by Y	X manag with Y	0.0	1
+X manag with Y	X control by Y	0.0	1
+X occur in Y	Y have X	0.0	1
+X have Y	Y occur in X	0.0	1
+X allevi Y	Y treat by X	0.0	1
+X treat by Y	Y allevi X	0.0	1
+X requir Y	Y treat X	0.0	1
+X treat Y	Y requir X	0.0	1
+X afford Y	X recommend for Y	0.0	1
+X recommend for Y	X afford Y	0.0	1
+X reliev by Y	Y need for X	0.0	1
+X need for Y	Y reliev by X	0.0	1
+X relat to Y	Y associ with X	0.0	1
+X associ with Y	Y relat to X	0.0	1
+X occur in Y	X be during Y	0.0	1
+X be during Y	X occur in Y	0.0	1
+X develop with Y	X associ with Y	0.0	1
+X associ with Y	X develop with Y	0.0	1
+X produc by Y	X be against Y	0.0	0
+X be against Y	X produc by Y	0.0	0
+X prescrib for Y	X us in Y	0.0	1
+X us in Y	X prescrib for Y	0.0	1
+X give to Y	X character by Y	0.0	1
+X character by Y	X give to Y	0.0	1
+X begin as Y	Y complic X	0.0	1
+X complic Y	Y begin as X	0.0	1
+X suggest Y	Y lead to X	0.0	1
+X lead to Y	Y suggest X	0.0	1
+X present as Y	Y indic X	0.0	1
+X indic Y	Y present as X	0.0	1
+X manag with Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y manag with X	0.0	1
+X transmit Y	X infect with Y	0.0	1
+X infect with Y	X transmit Y	0.0	1
+X prevent Y	X produc Y	0.0	0
+X produc Y	X prevent Y	0.0	0
+X offer Y	X us for Y	0.0	1
+X us for Y	X offer Y	0.0	1
+X carri Y	Y find in X	0.0	1
+X find in Y	Y carri X	0.0	1
+X requir for Y	X reliev Y	0.0	1
+X reliev Y	X requir for Y	0.0	1
+X elimin Y	Y treat by X	0.0	1
+X treat by Y	Y elimin X	0.0	1
+X expos to Y	X protect from Y	0.0	0
+X protect from Y	X expos to Y	0.0	0
+X elimin Y	X kill Y	0.0	1
+X kill Y	X elimin Y	0.0	1
+X us for Y	X order for Y	0.0	1
+X order for Y	X us for Y	0.0	1
+X treat with Y	X control by Y	0.0	1
+X control by Y	X treat with Y	0.0	1
+X associ with Y	Y develop with X	0.0	1
+X develop with Y	Y associ with X	0.0	1
+X inject into Y	X get into Y	0.0	1
+X get into Y	X inject into Y	0.0	1
+X suffer from Y	X get Y	0.0	1
+X prescrib for Y	X administ for Y	0.0	1
+X administ for Y	X prescrib for Y	0.0	1
+X indic for Y	X prescrib for Y	0.0	1
+X prescrib for Y	X indic for Y	0.0	1
+X lead to Y	X result in Y	0.0	1
+X result in Y	X lead to Y	0.0	1
+X develop into Y	Y caus by X	0.0	1
+X caus by Y	Y develop into X	0.0	1
+X caus Y	Y be from X	0.0	1
+X be from Y	Y caus X	0.0	1
+X caus Y	X contribut to Y	0.0	1
+X contribut to Y	X caus Y	0.0	1
+X give for Y	X requir for Y	0.0	1
+X requir for Y	X give for Y	0.0	1
+X caus Y	X result from Y	0.0	1
+X result from Y	X caus Y	0.0	1
+X occur in Y	Y transmit X	0.0	1
+X transmit Y	Y occur in X	0.0	1
+X occur during Y	X occur in Y	0.0	1
+X occur in Y	X occur during Y	0.0	1
+X carri Y	X contain Y	0.0	1
+X contain Y	X carri Y	0.0	1
+X be in Y	X reduc Y	0.0	1
+X reduc Y	X be in Y	0.0	1
+X see in Y	Y character by X	0.0	1
+X character by Y	Y see in X	0.0	1
+X involv Y	X character by Y	0.0	1
+X character by Y	X involv Y	0.0	1
+X character by Y	X present with Y	0.0	1
+X present with Y	X character by Y	0.0	1
+X obtain from Y	X deriv from Y	0.0	1
+X deriv from Y	X obtain from Y	0.0	1
+X relat to Y	X attribut to Y	0.0	1
+X attribut to Y	X relat to Y	0.0	1
+X stimul Y	X produc Y	0.0	1
+X produc Y	X stimul Y	0.0	1
+X occur in Y	Y produc X	0.0	1
+X produc Y	Y occur in X	0.0	1
+X result from Y	Y caus X	0.0	1
+X caus Y	Y result from X	0.0	1
+X associ with Y	X relat to Y	0.0	1
+X relat to Y	X associ with Y	0.0	1
+X occur with Y	Y associ with X	0.0	1
+X associ with Y	Y occur with X	0.0	1
+X differ from Y	Y resembl X	0.0	0
+X resembl Y	Y differ from X	0.0	0
+X character by Y	X result in Y	0.0	1
+X result in Y	X character by Y	0.0	1
+X enter Y	X be in Y	0.0	1
+X be in Y	X enter Y	0.0	1
+X enter Y	Y penetr by X	0.0	1
+X penetr by Y	Y enter X	0.0	1
+X caus Y	X develop with Y	0.0	1
+X inhibit by Y	Y inhibit X	0.0	1
+X inhibit Y	Y inhibit by X	0.0	1
+X occur with Y	X associ with Y	0.0	1
+X associ with Y	X occur with Y	0.0	1
+X follow by Y	Y be after X	0.0	1
+X be after Y	Y follow by X	0.0	1
+X accompani Y	Y caus X	0.0	1
+X caus Y	Y accompani X	0.0	1
+X give Y	X treat with Y	0.0	1
+X treat with Y	X give Y	0.0	1
+X present as Y	Y be in X	0.0	1
+X be in Y	Y present as X	0.0	1
+X provid from Y	X control Y	0.0	1
+X control Y	X provid from Y	0.0	1
+X observ in Y	X be in Y	0.0	1
+X be in Y	X observ in Y	0.0	1
+X protect against Y	X prevent Y	0.0	1
+X prevent Y	X protect against Y	0.0	1
+X treat by Y	Y need for X	0.0	1
+X need for Y	Y treat by X	0.0	1
+X confus with Y	X distinguish from Y	0.0	1
+X control with Y	X cure with Y	0.0	1
+X cure with Y	X control with Y	0.0	1
+X respond to Y	Y administ for X	0.0	1
+X administ for Y	Y respond to X	0.0	1
+X order for Y	Y treat by X	0.0	1
+X treat by Y	Y order for X	0.0	1
+X accompani Y	X caus Y	0.0	1
+X caus Y	X accompani Y	0.0	1
+X manag with Y	X control with Y	0.0	1
+X control with Y	X manag with Y	0.0	1
+X us in Y	Y be with X	0.0	1
+X be with Y	Y us in X	0.0	1
+X treat with Y	Y cover X	0.0	1
+X cover Y	Y treat with X	0.0	1
+X produc Y	Y destroi X	0.0	0
+X destroi Y	Y produc X	0.0	0
+X make from Y	X deriv from Y	0.0	1
+X deriv from Y	X make from Y	0.0	1
+X distinguish from Y	X character by Y	0.0	0
+X character by Y	X distinguish from Y	0.0	0
+X present as Y	X associ with Y	0.0	1
+X associ with Y	X present as Y	0.0	1
+X control with Y	Y be against X	0.0	1
+X be against Y	Y control with X	0.0	1
+X accompani by Y	Y caus by X	0.0	1
+X caus by Y	Y accompani by X	0.0	1
+X us Y	Y us in X	0.0	1
+X us in Y	Y us X	0.0	1
+X reliev with Y	Y allevi X	0.0	1
+X allevi Y	Y reliev with X	0.0	1
+X associ with Y	Y give to X	0.0	1
+X give to Y	Y associ with X	0.0	1
+X mask Y	X allevi Y	0.0	1
+X allevi Y	X mask Y	0.0	1
+X need for Y	X prescrib for Y	0.0	1
+X prescrib for Y	X need for Y	0.0	1
+X confound with Y	Y confound with X	0.0	1
+X contribut to Y	Y associ with X	0.0	1
+X associ with Y	Y contribut to X	0.0	1
+X indic for Y	X be for Y	0.0	1
+X be for Y	X indic for Y	0.0	1
+X have Y	X character by Y	0.0	1
+X character by Y	X have Y	0.0	1
+X prevent Y	Y affect by X	0.0	1
+X affect by Y	Y prevent X	0.0	1
+X follow Y	X suggest Y	0.0	1
+X suggest Y	X follow Y	0.0	1
+X accompani Y	Y develop with X	0.0	1
+X develop with Y	Y accompani X	0.0	1
+X includ Y	Y differ from X	0.0	0
+X differ from Y	Y includ X	0.0	0
+X confus with Y	X mistak for Y	0.0	1
+X mistak for Y	X confus with Y	0.0	1
+X administ during Y	X us during Y	0.0	1
+X us during Y	X administ during Y	0.0	1
+X caus by Y	X accompani by Y	0.0	1
+X accompani by Y	X caus by Y	0.0	1
+X associ with Y	X give to Y	0.0	1
+X give to Y	X associ with Y	0.0	1
+X associ with Y	X contribut to Y	0.0	1
+X contribut to Y	X associ with Y	0.0	1
+X suggest Y	Y follow X	0.0	1
+X follow Y	Y suggest X	0.0	1
+X carri Y	Y carri by X	0.0	1
+X carri by Y	Y carri X	0.0	1
+X see in Y	X associ with Y	0.0	1
+X associ with Y	X see in Y	0.0	1
+X ejacul Y	X have Y	0.0	1
+X have Y	X ejacul Y	0.0	1
+X give with Y	Y treat with X	0.0	1
+X treat with Y	Y give with X	0.0	1
+X find in Y	X associ with Y	0.0	1
+X associ with Y	X find in Y	0.0	1
+X suggest Y	X see in Y	0.0	1
+X see in Y	X suggest Y	0.0	1
+X deriv from Y	X synthes from Y	0.0	1
+X synthes from Y	X deriv from Y	0.0	1
+X requir Y	X treat by Y	0.0	1
+X treat by Y	X requir Y	0.0	1
+X predispos to Y	Y associ with X	0.0	1
+X involv Y	X defin as Y	0.0	1
+X defin as Y	X involv Y	0.0	1
+X follow Y	X develop after Y	0.0	1
+X develop after Y	X follow Y	0.0	1
+X character by Y	Y distinguish from X	0.0	0
+X distinguish from Y	Y character by X	0.0	0
+X present as Y	Y associ with X	0.0	1
+X associ with Y	Y present as X	0.0	1
+X indic Y	X occur in Y	0.0	1
+X occur in Y	X indic Y	0.0	1
+X have Y	Y kill X	0.0	0
+X occur with Y	Y lead to X	0.0	1
+X lead to Y	Y occur with X	0.0	1
+X reliev by Y	Y be for X	0.0	1
+X be for Y	Y reliev by X	0.0	1
+X make from Y	X prepar from Y	0.0	1
+X prepar from Y	X make from Y	0.0	1
+X manifest by Y	Y see in X	0.0	1
+X see in Y	Y manifest by X	0.0	1
+X caus Y	X start with Y	0.0	1
+X start with Y	X caus Y	0.0	1
+X kill by Y	X affect by Y	0.0	1
+X affect by Y	X kill by Y	0.0	1
+X consist of Y	X begin with Y	0.0	1
+X begin with Y	X consist of Y	0.0	1
+X be for Y	X requir for Y	0.0	1
+X requir for Y	X be for Y	0.0	1
+X result in Y	Y caus X	0.0	1
+X caus Y	Y result in X	0.0	1
+X suffer from Y	X have Y	0.0	1
+X treat Y	Y control with X	0.0	1
+X control with Y	Y treat X	0.0	1
+X control Y	X help Y	0.0	1
+X help Y	X control Y	0.0	1
+X compos of Y	X base on Y	0.0	1
+X base on Y	X compos of Y	0.0	1
+X deriv from Y	Y convert into X	0.0	1
+X convert into Y	Y deriv from X	0.0	1
+X cover Y	X be against Y	0.0	1
+X be against Y	X cover Y	0.0	1
+X pass through Y	X enter Y	0.0	1
+X enter Y	X pass through Y	0.0	1
+X requir Y	X control with Y	0.0	1
+X control with Y	X requir Y	0.0	1
+X termin in Y	Y follow X	0.0	1
+X follow Y	Y termin in X	0.0	1
+X control by Y	X reliev by Y	0.0	1
+X reliev by Y	X control by Y	0.0	1
+X discharg Y	X produc Y	0.0	1
+X produc Y	X discharg Y	0.0	1
+X see in Y	Y associ with X	0.0	1
+X associ with Y	Y see in X	0.0	1
+X combin with Y	Y encount X	0.0	1
+X encount Y	Y combin with X	0.0	1
+X treat with Y	Y cure X	0.0	1
+X cure Y	Y treat with X	0.0	1
+X wipe Y	Y control with X	0.0	1
+X control with Y	Y wipe X	0.0	1
+X order for Y	Y control with X	0.0	1
+X control with Y	Y order for X	0.0	1
+X caus Y	X result in Y	0.0	1
+X result in Y	X caus Y	0.0	1
+X provid from Y	X give for Y	0.0	1
+X give for Y	X provid from Y	0.0	1
+X provid Y	X contain Y	0.0	1
+X contain Y	X provid Y	0.0	1
+X find in Y	Y associ with X	0.0	1
+X associ with Y	Y find in X	0.0	1
+X includ Y	Y us for X	0.0	1
+X us for Y	Y includ X	0.0	1
+X improv Y	Y treat with X	0.0	1
+X treat with Y	Y improv X	0.0	1
+X us for Y	Y afford by X	0.0	1
+X afford by Y	Y us for X	0.0	1
+X associ with Y	X occur in Y	0.0	1
+X occur in Y	X associ with Y	0.0	1
+X produc Y	Y give to X	0.0	0
+X give to Y	Y produc X	0.0	0
+X encount Y	X combin with Y	0.0	1
+X combin with Y	X encount Y	0.0	1
+X give for Y	X take for Y	0.0	1
+X take for Y	X give for Y	0.0	1
+X caus Y	Y caus by X	0.0	1
+X caus by Y	Y caus X	0.0	1
+X control with Y	Y prescrib for X	0.0	1
+X prescrib for Y	Y control with X	0.0	1
+X convert by Y	Y convert X	0.0	1
+X convert Y	Y convert by X	0.0	1
+X allevi Y	X prescrib for Y	0.0	1
+X prescrib for Y	X allevi Y	0.0	1
+X prevent Y	X control Y	0.0	1
+X control Y	X prevent Y	0.0	1
+X present with Y	Y see in X	0.0	1
+X see in Y	Y present with X	0.0	1
+X convert to Y	X reduc to Y	0.0	1
+X reduc to Y	X convert to Y	0.0	1
+X produc Y	Y kill X	0.0	0
+X kill Y	Y produc X	0.0	0
+X begin with Y	Y indic X	0.0	1
+X indic Y	Y begin with X	0.0	1
+X produc Y	X increas Y	0.0	1
+X increas Y	X produc Y	0.0	1
+X caus Y	Y precipit by X	0.0	1
+X precipit by Y	Y caus X	0.0	1

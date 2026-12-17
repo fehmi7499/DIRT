@@ -23,6 +23,11 @@ import java.util.*;
  * Only thresholds t > 0 are used: a score of 0 means "no shared evidence",
  * so it is always predicted negative.
  *
+ * Choosing t: the test set is ~96% positive, so the best F1 of the positive class
+ * is (almost) always reached by predicting everything positive. We therefore choose
+ * t by the best macro-F1 (average of the F1 of the positive and of the negative class),
+ * and report the F1 of the positive class at that t. The max-F1 threshold is reported too.
+ *
  * Usage:
  *   java -cp dsp2-1.0.0.jar com.example.Evaluate <smallScoreFile> <largeScoreFile> <outDir>
  */
@@ -39,13 +44,18 @@ public class Evaluate {
     }
 
     static class Point {
-        final double t, precision, recall, f1;
+        final double t, precision, recall, f1, f1Neg, macroF1;
         final int tp, fp, tn, fn;
         Point(double t, int tp, int fp, int tn, int fn) {
             this.t = t; this.tp = tp; this.fp = fp; this.tn = tn; this.fn = fn;
             this.precision = (tp + fp) == 0 ? 1.0 : (double) tp / (tp + fp);
             this.recall = (tp + fn) == 0 ? 0.0 : (double) tp / (tp + fn);
             this.f1 = (precision + recall) == 0 ? 0.0 : 2 * precision * recall / (precision + recall);
+            // F1 of the negative class
+            double pN = (tn + fn) == 0 ? 1.0 : (double) tn / (tn + fn);
+            double rN = (tn + fp) == 0 ? 0.0 : (double) tn / (tn + fp);
+            this.f1Neg = (pN + rN) == 0 ? 0.0 : 2 * pN * rN / (pN + rN);
+            this.macroF1 = (f1 + f1Neg) / 2;
         }
     }
 
@@ -86,16 +96,22 @@ public class Evaluate {
         return pts;
     }
 
-    static Point best(List<Point> pts) {
+    static Point bestF1(List<Point> pts) {
         Point best = null;
         for (Point p : pts) if (best == null || p.f1 > best.f1) best = p;
         return best;
     }
 
+    static Point bestMacro(List<Point> pts) {
+        Point best = null;
+        for (Point p : pts) if (best == null || p.macroF1 > best.macroF1) best = p;
+        return best;
+    }
+
     static void writeCsv(List<Point> pts, File f) throws IOException {
         try (PrintWriter pw = new PrintWriter(f, "UTF-8")) {
-            pw.println("threshold,precision,recall,f1");
-            for (Point p : pts) pw.println(p.t + "," + p.precision + "," + p.recall + "," + p.f1);
+            pw.println("threshold,precision,recall,f1,macro_f1");
+            for (Point p : pts) pw.println(p.t + "," + p.precision + "," + p.recall + "," + p.f1 + "," + p.macroF1);
         }
     }
 
@@ -171,17 +187,25 @@ public class Evaluate {
             md.append("## ").append(names[r]).append(" input\n\n");
             md.append("- pairs: ").append(items.size()).append(", with similarity > 0: ").append(nonZero).append("\n");
 
-            Point b = best(pts);
+            Point b = bestMacro(pts);
             if (b == null) {
                 md.append("- no positive scores - F1 cannot be computed\n\n");
                 continue;
             }
-            md.append("- best threshold: ").append(fmt(b.t)).append("\n");
+            md.append("- chosen threshold (best macro-F1): ").append(fmt(b.t)).append("\n");
             md.append("- precision: ").append(fmt(b.precision))
               .append(", recall: ").append(fmt(b.recall))
-              .append(", **F1: ").append(fmt(b.f1)).append("**\n");
+              .append(", **F1: ").append(fmt(b.f1)).append("**")
+              .append(", F1(negative): ").append(fmt(b.f1Neg))
+              .append(", macro-F1: ").append(fmt(b.macroF1)).append("\n");
             md.append("- TP=").append(b.tp).append(", FP=").append(b.fp)
-              .append(", TN=").append(b.tn).append(", FN=").append(b.fn).append("\n\n");
+              .append(", TN=").append(b.tn).append(", FN=").append(b.fn).append("\n");
+            Point m = bestF1(pts);
+            md.append("- for comparison, max F1 threshold: ").append(fmt(m.t))
+              .append(" -> P=").append(fmt(m.precision)).append(", R=").append(fmt(m.recall))
+              .append(", F1=").append(fmt(m.f1))
+              .append(" (TP=").append(m.tp).append(", FP=").append(m.fp)
+              .append(", TN=").append(m.tn).append(", FN=").append(m.fn).append(")\n\n");
 
             // error analysis: 5 examples per category, sorted by score (highest first)
             List<Item> sorted = new ArrayList<>(items);

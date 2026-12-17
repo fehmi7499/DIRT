@@ -1,0 +1,2580 @@
+X accompani Y	Y accompani X	0.19257411523923704	1
+X accompani by Y	Y accompani X	0.2562110061357002	1
+X accompani Y	Y accompani by X	0.2562110061357002	1
+X accompani Y	X accompani by Y	0.19850481790300692	1
+X accompani by Y	X accompani Y	0.19850481790300692	1
+X accompani with Y	Y accompani X	0.14456017447525893	1
+X accompani Y	Y accompani with X	0.14456017447525893	1
+X accompani Y	Y associ with X	0.13334367488599844	1
+X associ with Y	Y accompani X	0.13334367488599844	1
+X accompani Y	X associ with Y	0.13788341617721614	1
+X associ with Y	X accompani Y	0.13788341617721614	1
+X accompani Y	Y caus X	0.14095057276776302	1
+X caus Y	Y accompani X	0.14095057276776302	1
+X accompani Y	X caus Y	0.13236736816302253	1
+X caus Y	X accompani Y	0.13236736816302253	1
+X accompani Y	X caus by Y	0.1366900578925056	1
+X caus by Y	X accompani Y	0.1366900578925056	1
+X accompani Y	X complic Y	0.07918225754797407	1
+X complic Y	X accompani Y	0.07918225754797407	1
+X accompani Y	Y develop with X	0.0776686726702485	1
+X develop with Y	Y accompani X	0.0776686726702485	1
+X follow Y	Y accompani X	0.1117130385781601	1
+X accompani Y	Y follow X	0.1117130385781601	1
+X accompani Y	X follow Y	0.13376271977119536	1
+X follow Y	X accompani Y	0.13376271977119536	1
+X accompani Y	Y follow by X	0.15968277223308194	1
+X follow by Y	Y accompani X	0.15968277223308194	1
+X accompani Y	Y mean X	0.08057236459365574	1
+X mean Y	Y accompani X	0.08057236459365574	1
+X accompani Y	X occur in Y	0.09895571114258203	1
+X occur in Y	X accompani Y	0.09895571114258203	1
+X accompani Y	Y occur with X	0.13089029818587372	1
+X occur with Y	Y accompani X	0.13089029818587372	1
+X occur with Y	X accompani Y	0.1450008111549023	1
+X accompani Y	X occur with Y	0.1450008111549023	1
+X accompani Y	Y produc X	0.1085997845228531	1
+X produc Y	Y accompani X	0.1085997845228531	1
+X produc Y	X accompani Y	0.10071675498857936	1
+X accompani Y	X produc Y	0.10071675498857936	1
+X result in Y	Y accompani X	0.13705331038371069	1
+X accompani Y	Y result in X	0.13705331038371069	1
+X accompani Y	X suggest Y	0.10965065286217775	1
+X suggest Y	X accompani Y	0.10965065286217775	1
+X accompani by Y	Y accompani by X	0.3486479651526675	1
+X accompani with Y	X accompani by Y	0.2020750932788623	1
+X accompani by Y	X accompani with Y	0.2020750932788623	1
+X associ with Y	Y accompani by X	0.22267230919302047	1
+X accompani by Y	Y associ with X	0.22267230919302047	1
+X accompani by Y	X associ with Y	0.23364158812654048	1
+X associ with Y	X accompani by Y	0.23364158812654048	1
+X accompani by Y	X attend with Y	0.2006074160267247	1
+X attend with Y	X accompani by Y	0.2006074160267247	1
+X caus Y	X accompani by Y	0.2594214133232785	1
+X accompani by Y	Y caus by X	0.24380986500157556	1
+X caus by Y	Y accompani by X	0.24380986500157556	1
+X caus by Y	X accompani by Y	0.24624428224703274	1
+X accompani by Y	X caus by Y	0.24624428224703274	1
+X accompani by Y	X come with Y	0.09778087644458108	1
+X come with Y	X accompani by Y	0.09778087644458108	1
+X complic Y	Y accompani by X	0.13947308849399284	1
+X accompani by Y	Y complic X	0.13947308849399284	1
+X accompani by Y	X develop with Y	0.12394355112943457	1
+X develop with Y	X accompani by Y	0.12394355112943457	1
+X follow Y	Y accompani by X	0.12454209166114635	1
+X accompani by Y	Y follow X	0.12454209166114635	1
+X follow Y	X accompani by Y	0.112738283373772	1
+X accompani by Y	X follow Y	0.112738283373772	1
+X accompani by Y	Y follow by X	0.2323006240060504	1
+X follow by Y	Y accompani by X	0.2323006240060504	1
+X accompani by Y	X follow by Y	0.26578050203212716	1
+X follow by Y	X accompani by Y	0.26578050203212716	1
+X indic Y	Y accompani by X	0.18746113551607804	1
+X accompani by Y	X mean Y	0.144977814552682	1
+X mean Y	X accompani by Y	0.144977814552682	1
+X accompani by Y	Y occur with X	0.25681650988881977	1
+X occur with Y	Y accompani by X	0.25681650988881977	1
+X accompani by Y	X occur with Y	0.25421010286315987	1
+X occur with Y	X accompani by Y	0.25421010286315987	1
+X accompani by Y	X present with Y	0.134686014206339	1
+X present with Y	X accompani by Y	0.134686014206339	1
+X accompani by Y	Y produc X	0.15493647223633503	1
+X produc Y	Y accompani by X	0.15493647223633503	1
+X produc Y	X accompani by Y	0.17405440707718337	1
+X result in Y	X accompani by Y	0.30635469613340294	1
+X accompani by Y	X result in Y	0.30635469613340294	1
+X see in Y	Y accompani by X	0.13061824380573892	1
+X accompani by Y	Y see in X	0.13061824380573892	1
+X suggest Y	Y accompani by X	0.15927829676402808	1
+X associ with Y	Y accompani with X	0.06317063027589614	1
+X accompani with Y	Y associ with X	0.06317063027589614	1
+X associ with Y	X accompani with Y	0.06395153784242887	1
+X accompani with Y	X associ with Y	0.06395153784242887	1
+X caus Y	X accompani with Y	0.0830355153004109	1
+X afford Y	Y achiev with X	0.06659221726667557	1
+X achiev with Y	Y afford X	0.06659221726667557	1
+X be for Y	Y achiev with X	0.03194789437560699	1
+X achiev with Y	Y be for X	0.03194789437560699	1
+X achiev with Y	Y be in X	0.01406053744308707	1
+X be in Y	Y achiev with X	0.01406053744308707	1
+X achiev with Y	Y bring X	0.021555626979487555	1
+X bring Y	Y achiev with X	0.021555626979487555	1
+X achiev with Y	Y give X	0.02184407939022098	1
+X give Y	Y achiev with X	0.02184407939022098	1
+X indic for Y	Y achiev with X	0.12840294455364792	1
+X achiev with Y	Y indic for X	0.12840294455364792	1
+X obtain with Y	X achiev with Y	0.1867862633070943	1
+X achiev with Y	X obtain with Y	0.1867862633070943	1
+X achiev with Y	Y offer X	0.04262064984048598	1
+X offer Y	Y achiev with X	0.04262064984048598	1
+X achiev with Y	Y prescrib for X	0.086741452709485	1
+X prescrib for Y	Y achiev with X	0.086741452709485	1
+X produc Y	Y achiev with X	0.04801997065937128	1
+X achiev with Y	Y produc X	0.04801997065937128	1
+X provid Y	Y achiev with X	0.07722410752890031	1
+X achiev with Y	Y provid X	0.07722410752890031	1
+X recommend for Y	Y achiev with X	0.1379369661931687	1
+X achiev with Y	Y recommend for X	0.1379369661931687	1
+X achiev with Y	Y requir for X	0.12606911576018554	1
+X requir for Y	Y achiev with X	0.12606911576018554	1
+X achiev with Y	Y us for X	0.10074331684636198	1
+X us for Y	Y achiev with X	0.10074331684636198	1
+X act as Y	Y includ X	0.08979611441540941	1
+X includ Y	Y act as X	0.08979611441540941	1
+X give before Y	X administ before Y	0.13960754376804518	1
+X administ before Y	X give before Y	0.13960754376804518	1
+X administ during Y	X us during Y	0.17836632084649456	1
+X us during Y	X administ during Y	0.17836632084649456	1
+X administ during Y	X us for Y	0.02652029585194973	1
+X us for Y	X administ during Y	0.02652029585194973	1
+X administ during Y	X us in Y	0.023989388250137952	1
+X us in Y	X administ during Y	0.023989388250137952	1
+X administ for Y	X be for Y	0.0220991749287556	1
+X be for Y	X administ for Y	0.0220991749287556	1
+X be in Y	X administ for Y	0.006637201132006135	1
+X administ for Y	X be in Y	0.006637201132006135	1
+X administ for Y	X give for Y	0.11333282054888529	1
+X give for Y	X administ for Y	0.11333282054888529	1
+X administ for Y	X help Y	0.03461509905420177	1
+X help Y	X administ for Y	0.03461509905420177	1
+X need for Y	X administ for Y	0.09813307854639143	1
+X administ for Y	X need for Y	0.09813307854639143	1
+X order for Y	X administ for Y	0.10767557664221424	1
+X administ for Y	X order for Y	0.10767557664221424	1
+X prescrib for Y	X administ for Y	0.2023976657528386	1
+X administ for Y	X prescrib for Y	0.2023976657528386	1
+X recommend for Y	X administ for Y	0.1478175734677067	1
+X administ for Y	X recommend for Y	0.1478175734677067	1
+X administ for Y	X reduc Y	0.05432368161388069	1
+X reduc Y	X administ for Y	0.05432368161388069	1
+X reliev Y	X administ for Y	0.069362893134003	1
+X administ for Y	X reliev Y	0.069362893134003	1
+X administ for Y	Y reliev by X	0.08964646284679045	1
+X reliev by Y	Y administ for X	0.08964646284679045	1
+X requir Y	Y administ for X	0.053969288156254895	1
+X administ for Y	Y requir X	0.053969288156254895	1
+X requir for Y	X administ for Y	0.06938843099941558	1
+X administ for Y	X requir for Y	0.06938843099941558	1
+X respond to Y	Y administ for X	0.09367828246535717	1
+X administ for Y	Y respond to X	0.09367828246535717	1
+X us for Y	X administ for Y	0.06928011890355905	1
+X administ for Y	X us for Y	0.06928011890355905	1
+X us in Y	X administ for Y	0.044222197099144336	1
+X administ for Y	X us in Y	0.044222197099144336	1
+X be in Y	X administ to Y	0.011033355683709573	1
+X administ to Y	X be in Y	0.011033355683709573	1
+X administ to Y	X give to Y	0.05743320228969384	1
+X give to Y	X administ to Y	0.05743320228969384	1
+X us for Y	X administ to Y	0.047421322004170714	1
+X administ to Y	X us for Y	0.047421322004170714	1
+X administ to Y	X us in Y	0.04205491018738423	1
+X us in Y	X administ to Y	0.04205491018738423	1
+X administ with Y	X combin with Y	0.1210242330881885	1
+X combin with Y	X administ with Y	0.1210242330881885	1
+X affect by Y	Y affect X	0.28061317799637414	1
+X affect Y	Y affect by X	0.28061317799637414	1
+X affect in Y	Y affect X	0.12354360629385337	1
+X affect Y	Y affect in X	0.12354360629385337	1
+X affect with Y	Y affect X	0.11892823333623731	1
+X affect Y	Y affect with X	0.11892823333623731	1
+X attack Y	X affect Y	0.05463928657466888	1
+X affect Y	X be in Y	0.04583451149678483	1
+X be in Y	X affect Y	0.04583451149678483	1
+X affect Y	Y be with X	0.061356829734813	1
+X be with Y	Y affect X	0.061356829734813	1
+X caus Y	X affect Y	0.13461254304859394	1
+X confin to Y	X affect Y	0.12641866905974292	1
+X develop Y	Y affect X	0.09370559539158618	1
+X affect Y	Y develop X	0.09370559539158618	1
+X affect Y	X develop in Y	0.11248853033485226	1
+X develop in Y	X affect Y	0.11248853033485226	1
+X affect Y	Y have X	0.05429178031338943	1
+X have Y	Y affect X	0.05429178031338943	1
+X affect Y	X infect Y	0.08762752990241271	1
+X infect Y	X affect Y	0.08762752990241271	1
+X affect Y	X involv Y	0.19021377617979182	1
+X involv Y	X affect Y	0.19021377617979182	1
+X occur in Y	X affect Y	0.1490643914895156	1
+X affect Y	X occur in Y	0.1490643914895156	1
+X affect Y	X transmit to Y	0.09579527830870764	1
+X transmit to Y	X affect Y	0.09579527830870764	1
+X attack Y	Y affect by X	0.05018925837404416	1
+X affect by Y	Y attack X	0.05018925837404416	1
+X be against Y	Y affect by X	0.06722167975247713	1
+X affect by Y	Y be against X	0.06722167975247713	1
+X be in Y	Y affect by X	0.03500430859277066	1
+X affect by Y	Y be in X	0.03500430859277066	1
+X destroi Y	Y affect by X	0.1258090685819975	1
+X affect by Y	Y elimin X	0.10445871964459487	1
+X elimin Y	Y affect by X	0.10445871964459487	1
+X affect by Y	Y erad X	0.05396739166792853	1
+X erad Y	Y affect by X	0.05396739166792853	1
+X affect by Y	Y involv X	0.12627739369042024	1
+X involv Y	Y affect by X	0.12627739369042024	1
+X kill Y	Y affect by X	0.03671688429321242	1
+X affect by Y	Y kill X	0.03671688429321242	1
+X kill by Y	X affect by Y	0.0434271182626168	1
+X affect by Y	X kill by Y	0.0434271182626168	1
+X prevent Y	Y affect by X	0.12740457801449076	1
+X affect by Y	Y prevent X	0.12740457801449076	1
+X affect by Y	X respond to Y	0.11268113490661835	1
+X respond to Y	X affect by Y	0.11268113490661835	1
+X treat with Y	X affect by Y	0.06655306431714111	1
+X affect by Y	X treat with Y	0.06655306431714111	1
+X affect in Y	Y involv X	0.10769407872633263	1
+X involv Y	Y affect in X	0.10769407872633263	1
+X develop in Y	Y affect with X	0.08643733129928867	1
+X affect with Y	Y develop in X	0.08643733129928867	1
+X occur in Y	Y affect with X	0.0702239109478443	1
+X affect with Y	Y occur in X	0.0702239109478443	1
+X afford Y	X be for Y	0.0526662673821784	1
+X be for Y	X afford Y	0.0526662673821784	1
+X bring Y	X afford Y	0.07854269522557775	1
+X afford Y	X bring Y	0.07854269522557775	1
+X give Y	X afford Y	0.0856023355781059	1
+X afford Y	X give Y	0.0856023355781059	1
+X indic for Y	X afford Y	0.04736239423556357	1
+X afford Y	X indic for Y	0.04736239423556357	1
+X afford Y	Y obtain with X	0.08645838926659433	1
+X obtain with Y	Y afford X	0.08645838926659433	1
+X afford Y	X offer Y	0.13928765922760863	1
+X offer Y	X afford Y	0.13928765922760863	1
+X afford Y	X prescrib for Y	0.04968656175815109	1
+X prescrib for Y	X afford Y	0.04968656175815109	1
+X afford Y	X produc Y	0.07462245212599505	1
+X produc Y	X afford Y	0.07462245212599505	1
+X afford Y	X provid Y	0.13225785505594959	1
+X provid Y	X afford Y	0.13225785505594959	1
+X afford Y	X recommend for Y	0.0684211222807152	1
+X recommend for Y	X afford Y	0.0684211222807152	1
+X afford Y	X us for Y	0.09854305318857047	1
+X us for Y	X afford Y	0.09854305318857047	1
+X give Y	Y afford by X	0.04794892896679531	1
+X afford by Y	Y give X	0.04794892896679531	1
+X afford by Y	Y offer X	0.08129423081505123	1
+X offer Y	Y afford by X	0.08129423081505123	1
+X provid Y	Y afford by X	0.10189175639566976	1
+X afford by Y	Y provid X	0.10189175639566976	1
+X afford by Y	X provid by Y	0.17829065799139285	1
+X provid by Y	X afford by Y	0.17829065799139285	1
+X us for Y	Y afford by X	0.05697332147733761	1
+X afford by Y	Y us for X	0.05697332147733761	1
+X caus Y	X aggrav Y	0.13637905049798302	1
+X aggrav Y	X caus Y	0.13637905049798302	1
+X caus by Y	Y aggrav X	0.15100410612162932	1
+X aggrav Y	Y caus by X	0.15100410612162932	1
+X produc Y	X aggrav Y	0.08507068238679137	1
+X aggrav Y	X produc Y	0.08507068238679137	1
+X be in Y	X allevi Y	0.011354486223778238	1
+X allevi Y	X be in Y	0.011354486223778238	1
+X allevi Y	X control Y	0.05487080357462377	1
+X control Y	X allevi Y	0.05487080357462377	1
+X control by Y	Y allevi X	0.0765855161635888	1
+X allevi Y	Y control by X	0.0765855161635888	1
+X control with Y	Y allevi X	0.12283258232843347	1
+X allevi Y	Y control with X	0.12283258232843347	1
+X allevi Y	X decreas Y	0.12318357044599935	1
+X decreas Y	X allevi Y	0.12318357044599935	1
+X allevi Y	X give for Y	0.048360592005188205	1
+X give for Y	X allevi Y	0.048360592005188205	1
+X allevi Y	X help Y	0.056094566410249305	1
+X help Y	X allevi Y	0.056094566410249305	1
+X allevi Y	Y manag with X	0.0837312704150246	1
+X manag with Y	Y allevi X	0.0837312704150246	1
+X mask Y	X allevi Y	0.10506756032501553	1
+X allevi Y	X mask Y	0.10506756032501553	1
+X allevi Y	X prescrib for Y	0.13214223889311683	1
+X prescrib for Y	X allevi Y	0.13214223889311683	1
+X reduc Y	X allevi Y	0.09520285854723988	1
+X allevi Y	X reduc Y	0.09520285854723988	1
+X reliev Y	X allevi Y	0.1598989935684856	1
+X allevi Y	X reliev Y	0.1598989935684856	1
+X reliev by Y	Y allevi X	0.18230333027864443	1
+X allevi Y	Y reliev by X	0.18230333027864443	1
+X reliev with Y	Y allevi X	0.15937830250388757	1
+X allevi Y	Y reliev with X	0.15937830250388757	1
+X respond to Y	Y allevi X	0.09101170098105275	1
+X allevi Y	Y respond to X	0.09101170098105275	1
+X allevi Y	Y treat by X	0.07347025506934599	1
+X treat by Y	Y allevi X	0.07347025506934599	1
+X allevi Y	Y treat with X	0.06316057457256569	1
+X treat with Y	Y allevi X	0.06316057457256569	1
+X us for Y	X allevi Y	0.028150268101417065	1
+X allevi Y	X us for Y	0.028150268101417065	1
+X altern with Y	Y altern with X	0.28160637096791735	1
+X altern with Y	Y follow by X	0.08518444345897148	1
+X follow by Y	Y altern with X	0.08518444345897148	1
+X follow by Y	X altern with Y	0.0811547819563576	1
+X altern with Y	X follow by Y	0.0811547819563576	1
+X altern with Y	Y give to X	0.025597971737024727	1
+X give to Y	Y altern with X	0.025597971737024727	1
+X altern with Y	X give to Y	0.02678912687286382	1
+X give to Y	X altern with Y	0.02678912687286382	1
+X appear as Y	X character by Y	0.11803335970615089	1
+X character by Y	X appear as Y	0.11803335970615089	1
+X find in Y	X appear in Y	0.13703212777536744	1
+X appear in Y	X find in Y	0.13703212777536744	1
+X associ Y	X caus Y	0.08659062523809015	1
+X caus Y	X associ Y	0.08659062523809015	1
+X associ with Y	Y associ with X	0.4174924976667726	1
+X associ with Y	X attend with Y	0.07616760749625291	1
+X attend with Y	X associ with Y	0.07616760749625291	1
+X attribut to Y	Y associ with X	0.10880909975011706	1
+X associ with Y	Y attribut to X	0.10880909975011706	1
+X associ with Y	X attribut to Y	0.1137373910136412	1
+X attribut to Y	X associ with Y	0.1137373910136412	1
+X associ with Y	Y begin as X	0.055673865537149966	1
+X begin as Y	Y associ with X	0.055673865537149966	1
+X begin as Y	X associ with Y	0.052767983648986945	1
+X associ with Y	X begin as Y	0.052767983648986945	1
+X associ with Y	Y caus by X	0.2837184745849914	1
+X caus by Y	Y associ with X	0.2837184745849914	1
+X associ with Y	Y come with X	0.03966643681890672	1
+X come with Y	Y associ with X	0.03966643681890672	1
+X come with Y	X associ with Y	0.04147116292646976	1
+X associ with Y	X come with Y	0.04147116292646976	1
+X associ with Y	Y complic with X	0.0524491773167757	1
+X complic with Y	Y associ with X	0.0524491773167757	1
+X complic with Y	X associ with Y	0.0522200219484338	1
+X associ with Y	X complic with Y	0.0522200219484338	1
+X contribut to Y	Y associ with X	0.1186509704704615	1
+X associ with Y	Y contribut to X	0.1186509704704615	1
+X associ with Y	X contribut to Y	0.12267558316021965	1
+X contribut to Y	X associ with Y	0.12267558316021965	1
+X defin as Y	Y associ with X	0.1535774880574207	1
+X associ with Y	Y defin as X	0.1535774880574207	1
+X associ with Y	X develop Y	0.11437517899849976	1
+X develop Y	X associ with Y	0.11437517899849976	1
+X associ with Y	X develop from Y	0.07144396837642378	1
+X develop from Y	X associ with Y	0.07144396837642378	1
+X develop into Y	Y associ with X	0.06264218673114644	1
+X develop into Y	X associ with Y	0.06056681054567411	1
+X associ with Y	X develop into Y	0.06056681054567411	1
+X associ with Y	Y develop with X	0.09003655001518818	1
+X develop with Y	Y associ with X	0.09003655001518818	1
+X develop with Y	X associ with Y	0.09112263487531497	1
+X associ with Y	X develop with Y	0.09112263487531497	1
+X distinguish from Y	Y associ with X	0.1734804599897427	0
+X associ with Y	Y distinguish from X	0.1734804599897427	0
+X distinguish from Y	X associ with Y	0.17582959084582456	0
+X associ with Y	X distinguish from Y	0.17582959084582456	0
+X find in Y	Y associ with X	0.10085468174629755	1
+X associ with Y	Y find in X	0.10085468174629755	1
+X find in Y	X associ with Y	0.10986789822633485	1
+X associ with Y	X find in Y	0.10986789822633485	1
+X follow Y	Y associ with X	0.0999183543585103	1
+X associ with Y	Y follow X	0.0999183543585103	1
+X follow Y	X associ with Y	0.10053386334460035	1
+X follow by Y	Y associ with X	0.1482460713870525	1
+X follow by Y	X associ with Y	0.15458555728142903	1
+X associ with Y	X follow by Y	0.15458555728142903	1
+X associ with Y	Y give X	0.046699455082187466	1
+X give Y	Y associ with X	0.046699455082187466	1
+X associ with Y	Y give to X	0.07062879078798891	1
+X give to Y	Y associ with X	0.07062879078798891	1
+X associ with Y	X give to Y	0.07683793640061007	1
+X give to Y	X associ with Y	0.07683793640061007	1
+X herald by Y	X associ with Y	0.032937119633374985	1
+X associ with Y	X herald by Y	0.032937119633374985	1
+X associ with Y	Y impli X	0.09952710288291897	1
+X impli Y	Y associ with X	0.09952710288291897	1
+X increas Y	X associ with Y	0.1615759051806151	1
+X associ with Y	X increas Y	0.1615759051806151	1
+X indic Y	Y associ with X	0.14764697671763294	1
+X associ with Y	X indic Y	0.1591004099739938	1
+X indic Y	X associ with Y	0.1591004099739938	1
+X involv Y	Y associ with X	0.15435412209967006	1
+X associ with Y	Y involv X	0.15435412209967006	1
+X involv Y	X associ with Y	0.16687436667811345	1
+X associ with Y	X involv Y	0.16687436667811345	1
+X manifest as Y	Y associ with X	0.07234078214656824	1
+X associ with Y	Y manifest as X	0.07234078214656824	1
+X manifest as Y	X associ with Y	0.07180886401346771	1
+X associ with Y	X manifest as Y	0.07180886401346771	1
+X manifest by Y	Y associ with X	0.11978236636016001	1
+X associ with Y	Y manifest by X	0.11978236636016001	1
+X associ with Y	X manifest by Y	0.11909586707501772	1
+X manifest by Y	X associ with Y	0.11909586707501772	1
+X mean Y	Y associ with X	0.09624877840720635	1
+X associ with Y	Y mean X	0.09624877840720635	1
+X mean Y	X associ with Y	0.1079408019889208	1
+X associ with Y	X mean Y	0.1079408019889208	1
+X associ with Y	Y occur X	0.11532715548757201	0
+X occur Y	Y associ with X	0.11532715548757201	0
+X associ with Y	Y occur after X	0.13416622738889467	1
+X occur after Y	Y associ with X	0.13416622738889467	1
+X occur after Y	X associ with Y	0.1308711383372676	1
+X occur during Y	X associ with Y	0.1244071630929283	1
+X associ with Y	X occur during Y	0.1244071630929283	1
+X associ with Y	Y occur from X	0.1143929240408247	1
+X occur from Y	Y associ with X	0.1143929240408247	1
+X occur from Y	X associ with Y	0.11509060987637763	1
+X associ with Y	X occur from Y	0.11509060987637763	1
+X occur in Y	Y associ with X	0.20958211458948517	1
+X associ with Y	Y occur in X	0.20958211458948517	1
+X associ with Y	X occur in Y	0.2278719300224061	1
+X occur in Y	X associ with Y	0.2278719300224061	1
+X occur with Y	Y associ with X	0.2391591527801092	1
+X associ with Y	Y occur with X	0.2391591527801092	1
+X occur with Y	X associ with Y	0.2452283191783985	1
+X associ with Y	X occur with Y	0.2452283191783985	1
+X predispos to Y	Y associ with X	0.11766865318242295	1
+X present as Y	Y associ with X	0.08745252496024493	1
+X associ with Y	Y present as X	0.08745252496024493	1
+X present as Y	X associ with Y	0.09034246403401743	1
+X associ with Y	X present as Y	0.09034246403401743	1
+X present with Y	Y associ with X	0.13373854832964385	1
+X associ with Y	Y present with X	0.13373854832964385	1
+X associ with Y	X present with Y	0.1304773572302501	1
+X present with Y	X associ with Y	0.1304773572302501	1
+X associ with Y	X produc by Y	0.16522803739819877	1
+X produc by Y	X associ with Y	0.16522803739819877	1
+X progress to Y	X associ with Y	0.08501769705827847	1
+X associ with Y	X progress to Y	0.08501769705827847	1
+X associ with Y	Y refer to X	0.10840725955397282	1
+X refer to Y	Y associ with X	0.10840725955397282	1
+X relat to Y	Y associ with X	0.14728028429611528	1
+X associ with Y	Y relat to X	0.14728028429611528	1
+X associ with Y	X relat to Y	0.15947667719272607	1
+X relat to Y	X associ with Y	0.15947667719272607	1
+X result from Y	Y associ with X	0.24725031636140923	1
+X associ with Y	Y result from X	0.24725031636140923	1
+X associ with Y	Y result in X	0.2351851321605216	1
+X result in Y	Y associ with X	0.2351851321605216	1
+X associ with Y	X result in Y	0.24122754054229412	1
+X result in Y	X associ with Y	0.24122754054229412	1
+X see in Y	Y associ with X	0.15165659412332705	1
+X associ with Y	Y see in X	0.15165659412332705	1
+X see in Y	X associ with Y	0.1573417834443208	1
+X associ with Y	X see in Y	0.1573417834443208	1
+X associ with Y	X see with Y	0.06805208050989485	1
+X see with Y	X associ with Y	0.06805208050989485	1
+X suggest Y	Y associ with X	0.13488944335218725	1
+X suggest Y	X associ with Y	0.14194099057491785	1
+X associ with Y	X suggest Y	0.14194099057491785	1
+X destroi Y	X attack Y	0.157602508768899	1
+X attack Y	X involv Y	0.03622047372726178	1
+X involv Y	X attack Y	0.03622047372726178	1
+X attack Y	X occur in Y	0.06322043664903386	1
+X occur in Y	X attack Y	0.06322043664903386	1
+X attack with Y	X have Y	0.02753924379708593	1
+X suffer from Y	X attack with Y	0.1059176920048571	1
+X attack with Y	X suffer from Y	0.1059176920048571	1
+X caus Y	X attend with Y	0.12766229447206942	1
+X attribut to Y	X be in Y	0.034166530759437326	1
+X be in Y	X attribut to Y	0.034166530759437326	1
+X attribut to Y	Y caus X	0.1443837354312236	1
+X caus Y	Y attribut to X	0.1443837354312236	1
+X caus by Y	X attribut to Y	0.16996395924357596	1
+X attribut to Y	X caus by Y	0.16996395924357596	1
+X attribut to Y	X follow Y	0.0926290663017412	1
+X follow Y	X attribut to Y	0.0926290663017412	1
+X attribut to Y	Y produc X	0.1134023289009861	1
+X produc Y	Y attribut to X	0.1134023289009861	1
+X relat to Y	X attribut to Y	0.12992214219070952	1
+X attribut to Y	X relat to Y	0.12992214219070952	1
+X result from Y	X attribut to Y	0.18280010791204981	1
+X attribut to Y	X result from Y	0.18280010791204981	1
+X avoid in Y	X us in Y	0.08656200540803055	0
+X us in Y	X avoid in Y	0.08656200540803055	0
+X compos of Y	X base on Y	0.03643776651465424	1
+X base on Y	X compos of Y	0.03643776651465424	1
+X base on Y	X contain Y	0.05463810550327204	1
+X contain Y	X base on Y	0.05463810550327204	1
+X base on Y	X make from Y	0.06749166188585916	1
+X make from Y	X base on Y	0.06749166188585916	1
+X base on Y	X prepar from Y	0.04241441979777544	1
+X prepar from Y	X base on Y	0.04241441979777544	1
+X be after Y	X follow Y	0.12916005372221673	1
+X follow Y	X be after Y	0.12916005372221673	1
+X follow by Y	Y be after X	0.21267992184128998	1
+X be after Y	Y follow by X	0.21267992184128998	1
+X be for Y	X be against Y	0.07362095646638694	1
+X be against Y	X be for Y	0.07362095646638694	1
+X be against Y	Y control by X	0.07076778810519722	1
+X control by Y	Y be against X	0.07076778810519722	1
+X control with Y	Y be against X	0.030689093744951625	1
+X be against Y	Y control with X	0.030689093744951625	1
+X cover Y	X be against Y	0.06061083737944051	1
+X be against Y	X cover Y	0.06061083737944051	1
+X deriv from Y	X be against Y	0.057833355428247385	0
+X be against Y	X deriv from Y	0.057833355428247385	0
+X destroi Y	X be against Y	0.12346751051800668	1
+X be against Y	X destroi Y	0.12346751051800668	1
+X be against Y	X elimin Y	0.08135188813195787	1
+X elimin Y	X be against Y	0.08135188813195787	1
+X erad Y	X be against Y	0.05528167693420762	1
+X be against Y	X erad Y	0.05528167693420762	1
+X kill Y	X be against Y	0.07548553867719358	1
+X be against Y	X kill Y	0.07548553867719358	1
+X kill by Y	Y be against X	0.07172911781465194	1
+X be against Y	Y kill by X	0.07172911781465194	1
+X be against Y	Y produc X	0.06156356173930563	0
+X produc Y	Y be against X	0.06156356173930563	0
+X produc by Y	X be against Y	0.0769495411168078	0
+X be against Y	X produc by Y	0.0769495411168078	0
+X respond to Y	Y be against X	0.0638239397193379	1
+X be against Y	Y respond to X	0.0638239397193379	1
+X be against Y	Y treat by X	0.05853901316754679	1
+X treat by Y	Y be against X	0.05853901316754679	1
+X treat with Y	Y be against X	0.07683048887621922	1
+X be against Y	Y treat with X	0.07683048887621922	1
+X be against Y	X us against Y	0.10731799773387615	1
+X us against Y	X be against Y	0.10731799773387615	1
+X us for Y	X be against Y	0.057750404848951394	1
+X be against Y	X us for Y	0.057750404848951394	1
+X be against Y	X us in Y	0.04684459954270683	1
+X us in Y	X be against Y	0.04684459954270683	1
+X wipe Y	X be against Y	0.04227799908898785	1
+X be against Y	X wipe Y	0.04227799908898785	1
+X be during Y	X be in Y	0.04444741422870145	1
+X be in Y	X be during Y	0.04444741422870145	1
+X occur during Y	X be during Y	0.2846536186819422	1
+X be during Y	X occur during Y	0.2846536186819422	1
+X occur in Y	X be during Y	0.08030170302522736	1
+X be during Y	X occur in Y	0.08030170302522736	1
+X be with Y	Y be for X	0.0768057416023676	1
+X be for Y	Y be with X	0.0768057416023676	1
+X bring Y	X be for Y	0.08128005784705841	1
+X be for Y	X bring Y	0.08128005784705841	1
+X develop for Y	X be for Y	0.03596000581586708	1
+X be for Y	X develop for Y	0.03596000581586708	1
+X be for Y	X give Y	0.0502553160541616	1
+X give Y	X be for Y	0.0502553160541616	1
+X give for Y	X be for Y	0.07260066283806824	1
+X be for Y	X give for Y	0.07260066283806824	1
+X be for Y	X help Y	0.07562447641235318	1
+X help Y	X be for Y	0.07562447641235318	1
+X indic for Y	X be for Y	0.03358688261715037	1
+X be for Y	X indic for Y	0.03358688261715037	1
+X kill Y	X be for Y	0.05916754118709492	1
+X be for Y	X kill Y	0.05916754118709492	1
+X licens for Y	X be for Y	0.01021911117176826	1
+X be for Y	X licens for Y	0.01021911117176826	1
+X manag with Y	Y be for X	0.028211818615558992	1
+X be for Y	Y manag with X	0.028211818615558992	1
+X be for Y	X need for Y	0.060380935655579344	1
+X need for Y	X be for Y	0.060380935655579344	1
+X obtain with Y	Y be for X	0.03742851541351004	1
+X be for Y	Y obtain with X	0.03742851541351004	1
+X offer Y	X be for Y	0.05419807319459087	1
+X be for Y	X offer Y	0.05419807319459087	1
+X order for Y	X be for Y	0.027839900978291053	1
+X be for Y	X order for Y	0.027839900978291053	1
+X be for Y	X prescrib for Y	0.03345081235816512	1
+X prescrib for Y	X be for Y	0.03345081235816512	1
+X be for Y	X provid Y	0.0534880816250779	1
+X provid Y	X be for Y	0.0534880816250779	1
+X provid by Y	Y be for X	0.03158300096495043	1
+X be for Y	Y provid by X	0.03158300096495043	1
+X be for Y	X recommend for Y	0.051726333402740354	1
+X recommend for Y	X be for Y	0.051726333402740354	1
+X reduc Y	X be for Y	0.049406951669960814	1
+X be for Y	X reduc Y	0.049406951669960814	1
+X be for Y	X reliev Y	0.04384336981673852	1
+X reliev Y	X be for Y	0.04384336981673852	1
+X reliev by Y	Y be for X	0.030638518919072596	1
+X be for Y	Y reliev by X	0.030638518919072596	1
+X reliev with Y	Y be for X	0.008061490599669518	1
+X be for Y	Y reliev with X	0.008061490599669518	1
+X be for Y	X requir for Y	0.07587701016939405	1
+X requir for Y	X be for Y	0.07587701016939405	1
+X respond to Y	Y be for X	0.05134469476912659	1
+X be for Y	Y respond to X	0.05134469476912659	1
+X be for Y	X take for Y	0.06466858840607546	1
+X take for Y	X be for Y	0.06466858840607546	1
+X us for Y	X be for Y	0.09238486743405083	1
+X be for Y	X us for Y	0.09238486743405083	1
+X be for Y	X us in Y	0.06565591822695728	1
+X us in Y	X be for Y	0.06565591822695728	1
+X caus Y	Y be from X	0.05586430256408587	1
+X be from Y	Y caus X	0.05586430256408587	1
+X be with Y	Y be in X	0.07883758842934	1
+X be in Y	Y be with X	0.07883758842934	1
+X be in Y	Y carri X	0.046440171179740815	1
+X carri Y	Y be in X	0.046440171179740815	1
+X be in Y	Y caus X	0.06467304776916671	1
+X caus Y	Y be in X	0.06467304776916671	1
+X be in Y	X caus by Y	0.05016611493920362	1
+X caus by Y	X be in Y	0.05016611493920362	1
+X character by Y	X be in Y	0.04661076485615596	1
+X be in Y	X character by Y	0.04661076485615596	1
+X complic with Y	Y be in X	0.016579828120588877	1
+X be in Y	Y complic with X	0.016579828120588877	1
+X be in Y	Y consist of X	0.07846314566180443	1
+X consist of Y	Y be in X	0.07846314566180443	1
+X contain Y	Y be in X	0.08599072430591571	1
+X be in Y	Y contain X	0.08599072430591571	1
+X be in Y	X contain Y	0.04813539374102734	0
+X contain Y	X be in Y	0.04813539374102734	0
+X control Y	X be in Y	0.028851428199633655	1
+X be in Y	X control Y	0.028851428199633655	1
+X be in Y	Y control by X	0.028815097066234974	1
+X control by Y	Y be in X	0.028815097066234974	1
+X be in Y	Y control with X	0.010216274901099371	1
+X control with Y	Y be in X	0.010216274901099371	1
+X cure by Y	Y be in X	0.019628058834736988	1
+X be in Y	Y cure by X	0.019628058834736988	1
+X be in Y	X describ as Y	0.04680497463462194	1
+X describ as Y	X be in Y	0.04680497463462194	1
+X develop Y	Y be in X	0.05604890541901196	1
+X be in Y	Y develop X	0.05604890541901196	1
+X be in Y	X develop in Y	0.07628814884775344	1
+X develop in Y	X be in Y	0.07628814884775344	1
+X enter Y	X be in Y	0.05785784012609182	1
+X be in Y	X enter Y	0.05785784012609182	1
+X be in Y	Y find in X	0.05346727803073417	0
+X find in Y	Y be in X	0.05346727803073417	0
+X find in Y	X be in Y	0.10814005668563414	1
+X be in Y	X find in Y	0.10814005668563414	1
+X follow Y	X be in Y	0.04115485318687673	1
+X be in Y	X follow Y	0.04115485318687673	1
+X be in Y	Y have X	0.09636202802077395	1
+X have Y	Y be in X	0.09636202802077395	1
+X be in Y	X have Y	0.0541880444792119	0
+X have Y	X be in Y	0.0541880444792119	0
+X help Y	X be in Y	0.02444705914569387	1
+X be in Y	X help Y	0.02444705914569387	1
+X indic Y	X be in Y	0.038758484459567845	1
+X be in Y	X indic Y	0.038758484459567845	1
+X infect with Y	Y be in X	0.01957515773153864	1
+X be in Y	Y infect with X	0.01957515773153864	1
+X manag with Y	Y be in X	0.018263288158266527	1
+X be in Y	Y manag with X	0.018263288158266527	1
+X need for Y	X be in Y	0.018872732776775914	1
+X be in Y	X need for Y	0.018872732776775914	1
+X observ in Y	X be in Y	0.0711614060122172	1
+X be in Y	X observ in Y	0.0711614060122172	1
+X occur during Y	X be in Y	0.03339257090586399	1
+X be in Y	X occur during Y	0.03339257090586399	1
+X be in Y	Y occur in X	0.056581099964673025	0
+X occur in Y	Y be in X	0.056581099964673025	0
+X occur in Y	X be in Y	0.13197662003097854	1
+X be in Y	X occur in Y	0.13197662003097854	1
+X order for Y	X be in Y	0.012391514469308765	1
+X be in Y	X order for Y	0.012391514469308765	1
+X present as Y	Y be in X	0.03374021236577101	1
+X be in Y	Y present as X	0.03374021236577101	1
+X be in Y	Y present with X	0.043547368070334116	1
+X present with Y	Y be in X	0.043547368070334116	1
+X produc Y	Y be in X	0.0753432912274626	1
+X receiv Y	Y be in X	0.04477654677863572	1
+X be in Y	Y receiv X	0.04477654677863572	1
+X be in Y	X recommend for Y	0.02157836368419784	1
+X recommend for Y	X be in Y	0.02157836368419784	1
+X be in Y	X reduc Y	0.033335755146643616	1
+X reduc Y	X be in Y	0.033335755146643616	1
+X reliev Y	X be in Y	0.028145816436933715	1
+X be in Y	X reliev Y	0.028145816436933715	1
+X be in Y	Y reliev by X	0.027888783366959307	1
+X reliev by Y	Y be in X	0.027888783366959307	1
+X be in Y	Y reliev with X	0.0077559208496501015	1
+X reliev with Y	Y be in X	0.0077559208496501015	1
+X requir for Y	X be in Y	0.026125770829069424	1
+X be in Y	X requir for Y	0.026125770829069424	1
+X result from Y	X be in Y	0.04341778229087308	1
+X be in Y	X result from Y	0.04341778229087308	1
+X see in Y	X be in Y	0.09508284609826712	1
+X be in Y	X see in Y	0.09508284609826712	1
+X suffer from Y	Y be in X	0.05615449165422543	1
+X be in Y	Y suffer from X	0.05615449165422543	1
+X suggest Y	Y be in X	0.04954330280258813	1
+X be in Y	Y suggest X	0.04954330280258813	1
+X suggest Y	X be in Y	0.04327433047917348	1
+X be in Y	X suggest Y	0.04327433047917348	1
+X transmit Y	Y be in X	0.017901897949516545	1
+X be in Y	Y transmit X	0.017901897949516545	1
+X transmit by Y	X be in Y	0.013506651403679092	1
+X be in Y	X transmit by Y	0.013506651403679092	1
+X be in Y	Y us X	0.053176295234684284	1
+X us Y	Y be in X	0.053176295234684284	1
+X be of Y	X have Y	0.05736989073754657	1
+X have Y	X be of Y	0.05736989073754657	1
+X be with Y	X begin with Y	0.07281268238800537	1
+X begin with Y	X be with Y	0.07281268238800537	1
+X be with Y	Y character by X	0.06811392962774457	1
+X character by Y	Y be with X	0.06811392962774457	1
+X character by Y	X be with Y	0.08366058753950639	1
+X be with Y	X character by Y	0.08366058753950639	1
+X be with Y	Y indic for X	0.024086790508058183	1
+X indic for Y	Y be with X	0.024086790508058183	1
+X us for Y	Y be with X	0.07408244776526247	1
+X be with Y	Y us for X	0.07408244776526247	1
+X us in Y	Y be with X	0.0677503358936909	1
+X be with Y	Y us in X	0.0677503358936909	1
+X caus Y	X begin as Y	0.06006598814677404	1
+X begin as Y	X caus Y	0.06006598814677404	1
+X begin as Y	Y complic X	0.07166606571045427	1
+X complic Y	Y begin as X	0.07166606571045427	1
+X begin with Y	Y caus by X	0.07497480333059758	1
+X caus by Y	Y begin with X	0.07497480333059758	1
+X character by Y	X begin with Y	0.11738352048648985	1
+X begin with Y	X character by Y	0.11738352048648985	1
+X consist of Y	X begin with Y	0.0845837741581891	1
+X begin with Y	X consist of Y	0.0845837741581891	1
+X begin with Y	Y indic X	0.07869070583633106	1
+X indic Y	Y begin with X	0.07869070583633106	1
+X begin with Y	X present with Y	0.08578247097952492	1
+X present with Y	X begin with Y	0.08578247097952492	1
+X suggest Y	Y begin with X	0.09117184911491333	1
+X begin with Y	Y suggest X	0.09117184911491333	1
+X convert Y	X break Y	0.08204986436450011	1
+X break Y	X convert Y	0.08204986436450011	1
+X digest Y	X break Y	0.051801641324753164	1
+X break Y	X digest Y	0.051801641324753164	1
+X break Y	X hydrolyz Y	0.04277182005804305	1
+X hydrolyz Y	X break Y	0.04277182005804305	1
+X bring Y	X caus Y	0.08031209569197462	1
+X caus Y	X bring Y	0.08031209569197462	1
+X give Y	X bring Y	0.1065377227380958	1
+X bring Y	X give Y	0.1065377227380958	1
+X obtain with Y	Y bring X	0.025166370907875404	1
+X bring Y	Y obtain with X	0.025166370907875404	1
+X prescrib for Y	X bring Y	0.019218013418784343	1
+X bring Y	X prescrib for Y	0.019218013418784343	1
+X produc Y	X bring Y	0.1046176259319664	1
+X bring Y	X produc Y	0.1046176259319664	1
+X bring Y	X provid Y	0.0382092941317043	1
+X provid Y	X bring Y	0.0382092941317043	1
+X bring Y	X us for Y	0.04932553603605318	1
+X us for Y	X bring Y	0.04932553603605318	1
+X carri Y	Y carri by X	0.18883149310920552	1
+X carri by Y	Y carri X	0.18883149310920552	1
+X carri Y	X contain Y	0.08665540961720974	1
+X contain Y	X carri Y	0.08665540961720974	1
+X carri Y	Y find in X	0.08040310644197167	1
+X find in Y	Y carri X	0.08040310644197167	1
+X have Y	X carri Y	0.07699639237438105	1
+X carri Y	X have Y	0.07699639237438105	1
+X infect with Y	X carri Y	0.039955792807456814	1
+X carri Y	X infect with Y	0.039955792807456814	1
+X carri Y	Y occur in X	0.05713949346905639	1
+X occur in Y	Y carri X	0.05713949346905639	1
+X carri Y	X spread Y	0.11341426485532037	1
+X spread Y	X carri Y	0.11341426485532037	1
+X carri Y	Y spread by X	0.05030374329840234	1
+X spread by Y	Y carri X	0.05030374329840234	1
+X transmit Y	X carri Y	0.0753628703138095	1
+X carri Y	X transmit Y	0.0753628703138095	1
+X carri Y	Y transmit by X	0.05672572175257515	1
+X transmit by Y	Y carri X	0.05672572175257515	1
+X carri by Y	Y infect with X	0.056817321678734455	1
+X infect with Y	Y carri by X	0.056817321678734455	1
+X carri by Y	X spread by Y	0.08406467169324335	1
+X spread by Y	X carri by Y	0.08406467169324335	1
+X carri by Y	Y transmit X	0.09867855986237699	1
+X transmit Y	Y carri by X	0.09867855986237699	1
+X transmit by Y	X carri by Y	0.09310251258596264	1
+X carri by Y	X transmit by Y	0.09310251258596264	1
+X caus Y	Y caus by X	0.46057551085732956	1
+X caus by Y	Y caus X	0.46057551085732956	1
+X character by Y	Y caus X	0.23676903658042806	1
+X caus Y	Y character by X	0.23676903658042806	1
+X complic Y	X caus Y	0.11867964574793465	1
+X caus Y	X complic Y	0.11867964574793465	1
+X caus Y	X contribut to Y	0.15393010270681107	1
+X contribut to Y	X caus Y	0.15393010270681107	1
+X develop Y	X caus Y	0.10733658257072383	1
+X caus Y	X develop Y	0.10733658257072383	1
+X caus Y	Y develop after X	0.08923081490297735	1
+X develop after Y	Y caus X	0.08923081490297735	1
+X develop from Y	Y caus X	0.05946656005812624	1
+X caus Y	Y develop from X	0.05946656005812624	1
+X caus Y	X develop with Y	0.0810916659061619	1
+X caus Y	X exacerb Y	0.08609818185585422	1
+X exacerb Y	X caus Y	0.08609818185585422	1
+X caus Y	Y follow X	0.12497621674518201	1
+X follow Y	Y caus X	0.12497621674518201	1
+X follow by Y	X caus Y	0.20634065704186094	1
+X caus Y	X follow by Y	0.20634065704186094	1
+X give Y	X caus Y	0.05792102035060056	1
+X caus Y	X give Y	0.05792102035060056	1
+X caus Y	X give to Y	0.09546942574902832	1
+X give to Y	X caus Y	0.09546942574902832	1
+X caus Y	X impli Y	0.11221715384637938	1
+X impli Y	X caus Y	0.11221715384637938	1
+X caus Y	X increas Y	0.21846021567161245	1
+X increas Y	X caus Y	0.21846021567161245	1
+X induc Y	X caus Y	0.2814840015641419	1
+X caus Y	X induc Y	0.2814840015641419	1
+X induc by Y	Y caus X	0.24599411731496035	1
+X caus Y	Y induc by X	0.24599411731496035	1
+X caus Y	X involv Y	0.16443705298218822	1
+X involv Y	X caus Y	0.16443705298218822	1
+X caus Y	X lead to Y	0.2769309742806812	1
+X lead to Y	X caus Y	0.2769309742806812	1
+X manifest as Y	X caus Y	0.07633508567244496	1
+X caus Y	X manifest as Y	0.07633508567244496	1
+X manifest by Y	X caus Y	0.13204179546309042	1
+X caus Y	X manifest by Y	0.13204179546309042	1
+X caus Y	Y mean X	0.1157289171445921	1
+X mean Y	Y caus X	0.1157289171445921	1
+X caus Y	X mean Y	0.12292777121166636	1
+X mean Y	X caus Y	0.12292777121166636	1
+X occur after Y	Y caus X	0.16908973700578567	1
+X caus Y	Y occur after X	0.16908973700578567	1
+X caus Y	Y occur during X	0.15002314479921205	1
+X occur during Y	Y caus X	0.15002314479921205	1
+X occur from Y	Y caus X	0.14957792363519454	1
+X caus Y	Y occur from X	0.14957792363519454	1
+X occur in Y	Y caus X	0.1833387825769852	1
+X caus Y	Y occur in X	0.1833387825769852	1
+X occur with Y	Y caus X	0.268019981084935	1
+X caus Y	Y occur with X	0.268019981084935	1
+X occur with Y	X caus Y	0.21526688416457218	1
+X caus Y	X occur with Y	0.21526688416457218	1
+X preced by Y	X caus Y	0.12802183980476906	1
+X caus Y	X preced by Y	0.12802183980476906	1
+X caus Y	X precipit Y	0.1393245408447187	1
+X precipit Y	X caus Y	0.1393245408447187	1
+X caus Y	Y precipit by X	0.09621867286932871	1
+X precipit by Y	Y caus X	0.09621867286932871	1
+X predispos to Y	X caus Y	0.12203825085191847	1
+X caus Y	X predispos to Y	0.12203825085191847	1
+X present with Y	X caus Y	0.13181487005748344	1
+X caus Y	X present with Y	0.13181487005748344	1
+X caus Y	X produc Y	0.3128591843267726	1
+X produc Y	X caus Y	0.3128591843267726	1
+X produc by Y	Y caus X	0.2306900255763262	1
+X caus Y	Y produc by X	0.2306900255763262	1
+X relat to Y	Y caus X	0.12739246561837525	1
+X caus Y	Y relat to X	0.12739246561837525	1
+X result from Y	Y caus X	0.3312131618098599	1
+X caus Y	Y result from X	0.3312131618098599	1
+X caus Y	X result from Y	0.2651396236489762	1
+X result from Y	X caus Y	0.2651396236489762	1
+X result in Y	Y caus X	0.2685134301919565	1
+X caus Y	Y result in X	0.2685134301919565	1
+X caus Y	X result in Y	0.34526906130673124	1
+X result in Y	X caus Y	0.34526906130673124	1
+X see in Y	Y caus X	0.13293245755930844	1
+X caus Y	Y see in X	0.13293245755930844	1
+X caus Y	X start with Y	0.04706367623883955	1
+X start with Y	X caus Y	0.04706367623883955	1
+X suggest Y	Y caus X	0.134989490099329	1
+X caus Y	X suggest Y	0.12303250084192956	1
+X suggest Y	X caus Y	0.12303250084192956	1
+X caus Y	X trigger Y	0.1272077247687714	1
+X trigger Y	X caus Y	0.1272077247687714	1
+X character by Y	Y caus by X	0.22931254093418255	1
+X caus by Y	Y character by X	0.22931254093418255	1
+X caus by Y	X character by Y	0.2734605078486981	1
+X character by Y	X caus by Y	0.2734605078486981	1
+X complic Y	X caus by Y	0.13110229654324213	1
+X caus by Y	X complic Y	0.13110229654324213	1
+X complic by Y	Y caus by X	0.11379920925990389	1
+X caus by Y	Y complic by X	0.11379920925990389	1
+X contribut to Y	Y caus by X	0.16260846670274212	1
+X caus by Y	Y contribut to X	0.16260846670274212	1
+X caus by Y	X defin as Y	0.17009227508916475	1
+X defin as Y	X caus by Y	0.17009227508916475	1
+X caus by Y	Y develop X	0.11704395992150136	1
+X develop Y	Y caus by X	0.11704395992150136	1
+X develop after Y	X caus by Y	0.09271696046305697	1
+X caus by Y	X develop after Y	0.09271696046305697	1
+X develop from Y	X caus by Y	0.0710889151852212	1
+X caus by Y	X develop from Y	0.0710889151852212	1
+X develop into Y	Y caus by X	0.07186303483475331	1
+X caus by Y	Y develop into X	0.07186303483475331	1
+X caus by Y	X follow Y	0.10628808640178765	1
+X follow Y	X caus by Y	0.10628808640178765	1
+X caus by Y	Y follow by X	0.17634749522076287	1
+X follow by Y	Y caus by X	0.17634749522076287	1
+X caus by Y	Y give X	0.049333940080208805	1
+X give Y	Y caus by X	0.049333940080208805	1
+X indic Y	X caus by Y	0.18338139309269813	1
+X caus by Y	X indic Y	0.18338139309269813	1
+X induc Y	Y caus by X	0.22228338147726384	1
+X caus by Y	Y induc X	0.22228338147726384	1
+X caus by Y	X involv Y	0.179277263819152	1
+X involv Y	X caus by Y	0.179277263819152	1
+X lead to Y	Y caus by X	0.2406194604051096	1
+X caus by Y	Y lead to X	0.2406194604051096	1
+X caus by Y	Y manifest as X	0.09388215449233685	1
+X manifest as Y	Y caus by X	0.09388215449233685	1
+X manifest by Y	Y caus by X	0.15554175873530207	1
+X caus by Y	Y manifest by X	0.15554175873530207	1
+X caus by Y	X mean Y	0.11993043048749218	1
+X mean Y	X caus by Y	0.11993043048749218	1
+X caus by Y	X occur after Y	0.16260549020991302	1
+X occur after Y	X caus by Y	0.16260549020991302	1
+X occur from Y	X caus by Y	0.18114733550085815	1
+X caus by Y	X occur from Y	0.18114733550085815	1
+X caus by Y	Y occur in X	0.17261287394666008	1
+X occur in Y	Y caus by X	0.17261287394666008	1
+X caus by Y	X occur in Y	0.17769537796874632	1
+X occur in Y	X caus by Y	0.17769537796874632	1
+X caus by Y	Y occur with X	0.2305854101457727	1
+X occur with Y	Y caus by X	0.2305854101457727	1
+X caus by Y	X occur with Y	0.2707372682352226	1
+X occur with Y	X caus by Y	0.2707372682352226	1
+X predispos to Y	Y caus by X	0.14432408287599882	1
+X caus by Y	Y predispos to X	0.14432408287599882	1
+X present with Y	Y caus by X	0.1330642627220436	1
+X caus by Y	Y present with X	0.1330642627220436	1
+X produc Y	Y caus by X	0.2552722673427815	1
+X caus by Y	Y produc X	0.2552722673427815	1
+X produc by Y	X caus by Y	0.2578805778581025	1
+X caus by Y	X produc by Y	0.2578805778581025	1
+X caus by Y	Y progress to X	0.09575691863814353	1
+X progress to Y	Y caus by X	0.09575691863814353	1
+X refer to Y	X caus by Y	0.11232040900912946	1
+X caus by Y	X refer to Y	0.11232040900912946	1
+X caus by Y	X relat to Y	0.14587843218292967	1
+X relat to Y	X caus by Y	0.14587843218292967	1
+X caus by Y	X result from Y	0.3826969572466078	1
+X result from Y	X caus by Y	0.3826969572466078	1
+X caus by Y	Y result in X	0.314176925445204	1
+X result in Y	Y caus by X	0.314176925445204	1
+X see in Y	X caus by Y	0.13184093358735735	1
+X caus by Y	X see in Y	0.13184093358735735	1
+X suggest Y	Y caus by X	0.12043512339680201	1
+X caus by Y	Y suggest X	0.12043512339680201	1
+X suggest Y	X caus by Y	0.14070995604668834	1
+X caus by Y	X suggest Y	0.14070995604668834	1
+X character by Y	X consist of Y	0.11183713185905075	1
+X consist of Y	X character by Y	0.11183713185905075	1
+X contribut to Y	X character by Y	0.13404213728051154	1
+X character by Y	X contribut to Y	0.13404213728051154	1
+X character by Y	Y distinguish from X	0.20347158051519249	0
+X distinguish from Y	Y character by X	0.20347158051519249	0
+X distinguish from Y	X character by Y	0.19656568382266837	0
+X character by Y	X distinguish from Y	0.19656568382266837	0
+X find in Y	Y character by X	0.09236067833032664	1
+X character by Y	Y find in X	0.09236067833032664	1
+X follow Y	X character by Y	0.0854736361664309	1
+X give to Y	X character by Y	0.06191766390957599	1
+X character by Y	X give to Y	0.06191766390957599	1
+X have Y	X character by Y	0.07449366623388272	1
+X character by Y	X have Y	0.07449366623388272	1
+X character by Y	Y includ X	0.09593523599948911	0
+X character by Y	X includ Y	0.11834790765565989	1
+X includ Y	X character by Y	0.11834790765565989	1
+X character by Y	Y indic X	0.18005670332943213	1
+X indic Y	Y character by X	0.18005670332943213	1
+X involv Y	X character by Y	0.20082030074413182	1
+X character by Y	X involv Y	0.20082030074413182	1
+X character by Y	X lead to Y	0.18599167611547857	1
+X lead to Y	X character by Y	0.18599167611547857	1
+X character by Y	X manifest by Y	0.18653805272533827	1
+X manifest by Y	X character by Y	0.18653805272533827	1
+X character by Y	X mean Y	0.12110134601509343	1
+X mean Y	X character by Y	0.12110134601509343	1
+X character by Y	Y occur during X	0.15426764980912086	1
+X occur during Y	Y character by X	0.15426764980912086	1
+X character by Y	Y occur in X	0.21975594033128662	1
+X occur in Y	Y character by X	0.21975594033128662	1
+X character by Y	X occur in Y	0.16805995940055246	1
+X occur in Y	X character by Y	0.16805995940055246	1
+X preced Y	Y character by X	0.15275880971199093	1
+X character by Y	Y preced X	0.15275880971199093	1
+X character by Y	X present as Y	0.12578055337417693	1
+X present as Y	X character by Y	0.12578055337417693	1
+X character by Y	X present with Y	0.18255865620381004	1
+X present with Y	X character by Y	0.18255865620381004	1
+X character by Y	Y relat to X	0.14771383780264324	1
+X relat to Y	Y character by X	0.14771383780264324	1
+X character by Y	Y result from X	0.2420745788366156	1
+X result from Y	Y character by X	0.2420745788366156	1
+X character by Y	X result from Y	0.2872074061218028	1
+X result from Y	X character by Y	0.2872074061218028	1
+X character by Y	X result in Y	0.23184675737267096	1
+X result in Y	X character by Y	0.23184675737267096	1
+X see in Y	Y character by X	0.18698917064919424	1
+X character by Y	Y see in X	0.18698917064919424	1
+X start with Y	X character by Y	0.06434119443809024	1
+X character by Y	X start with Y	0.06434119443809024	1
+X suggest Y	Y character by X	0.17157614663034432	1
+X combin with Y	Y combin with X	0.35033873706363783	1
+X contain Y	X combin with Y	0.11370041202547891	1
+X combin with Y	X contain Y	0.11370041202547891	1
+X combin with Y	Y encount X	0.04242373973812813	1
+X encount Y	Y combin with X	0.04242373973812813	1
+X encount Y	X combin with Y	0.04577871809145329	1
+X combin with Y	X encount Y	0.04577871809145329	1
+X combin with Y	Y includ X	0.09443743812397298	1
+X includ Y	Y combin with X	0.09443743812397298	1
+X combin with Y	Y join with X	0.07888561264061571	1
+X join with Y	Y combin with X	0.07888561264061571	1
+X combin with Y	X join with Y	0.08885574517482954	1
+X join with Y	X combin with Y	0.08885574517482954	1
+X combin with Y	Y meet X	0.02938353174513709	1
+X meet Y	Y combin with X	0.02938353174513709	1
+X combin with Y	X meet Y	0.029086766275385454	1
+X meet Y	X combin with Y	0.029086766275385454	1
+X combin with Y	Y unit with X	0.16783056993628495	1
+X unit with Y	Y combin with X	0.16783056993628495	1
+X combin with Y	X unit with Y	0.18379957066707953	1
+X unit with Y	X combin with Y	0.18379957066707953	1
+X combin with Y	X us as Y	0.1422301173031165	1
+X us as Y	X combin with Y	0.1422301173031165	1
+X combin with Y	Y us with X	0.17419948957632922	1
+X us with Y	Y combin with X	0.17419948957632922	1
+X combin with Y	X us with Y	0.1881145753509063	1
+X us with Y	X combin with Y	0.1881145753509063	1
+X come from Y	Y produc X	0.08503472366344762	1
+X produc Y	Y come from X	0.08503472366344762	1
+X complic Y	Y complic by X	0.3629370173329807	1
+X complic by Y	Y complic X	0.3629370173329807	1
+X complic with Y	Y complic X	0.16934357456547725	1
+X complic Y	Y complic with X	0.16934357456547725	1
+X complic Y	Y follow X	0.05068103610688304	1
+X follow Y	Y complic X	0.05068103610688304	1
+X follow by Y	Y complic X	0.08049927772100658	1
+X complic Y	Y follow by X	0.08049927772100658	1
+X complic Y	Y lead to X	0.1042125363020948	1
+X lead to Y	Y complic X	0.1042125363020948	1
+X complic Y	X occur with Y	0.18746192732607653	1
+X occur with Y	X complic Y	0.18746192732607653	1
+X preced Y	Y complic X	0.10147515881447773	1
+X complic Y	Y preced X	0.10147515881447773	1
+X preced by Y	X complic Y	0.10595525738443302	1
+X complic Y	X preced by Y	0.10595525738443302	1
+X complic Y	X result from Y	0.1986169630304773	1
+X result from Y	X complic Y	0.1986169630304773	1
+X develop into Y	X complic by Y	0.06514097835491511	1
+X complic by Y	X develop into Y	0.06514097835491511	1
+X follow Y	Y complic by X	0.05013052001032157	1
+X complic by Y	Y follow X	0.05013052001032157	1
+X follow Y	X complic by Y	0.046229816902794374	1
+X complic by Y	X follow Y	0.046229816902794374	1
+X follow by Y	X complic by Y	0.08264810205587214	1
+X complic by Y	X follow by Y	0.08264810205587214	1
+X lead to Y	X complic by Y	0.11639201371494902	1
+X complic by Y	X lead to Y	0.11639201371494902	1
+X complic by Y	X progress to Y	0.14629422952751492	1
+X progress to Y	X complic by Y	0.14629422952751492	1
+X result from Y	Y complic by X	0.17763325536730343	1
+X complic by Y	Y result from X	0.17763325536730343	1
+X consist of Y	X compos of Y	0.38006292590726165	1
+X compos of Y	X consist of Y	0.38006292590726165	1
+X contain Y	X compos of Y	0.22528902927459857	1
+X compos of Y	X contain Y	0.22528902927459857	1
+X make from Y	X compos of Y	0.13765827279603826	1
+X compos of Y	X make from Y	0.13765827279603826	1
+X compos of Y	X prepar from Y	0.11432496117783286	1
+X prepar from Y	X compos of Y	0.11432496117783286	1
+X us as Y	Y compos of X	0.11258097411808932	1
+X compos of Y	Y us as X	0.11258097411808932	1
+X involv Y	X confin to Y	0.1412307206495207	1
+X confin to Y	X involv Y	0.1412307206495207	1
+X confound with Y	Y confound with X	0.22634313378905765	1
+X confus with Y	Y confound with X	0.1375308581110688	1
+X confound with Y	Y confus with X	0.1375308581110688	1
+X confound with Y	X confus with Y	0.15083785799531813	1
+X confus with Y	X confound with Y	0.15083785799531813	1
+X confound with Y	X differ from Y	0.10217111023011913	1
+X differ from Y	X confound with Y	0.10217111023011913	0
+X confound with Y	Y distinguish from X	0.14640853463092693	1
+X distinguish from Y	Y confound with X	0.14640853463092693	0
+X distinguish from Y	X confound with Y	0.1443637043565307	0
+X mistak for Y	Y confound with X	0.14389255765833872	1
+X confound with Y	Y mistak for X	0.14389255765833872	1
+X confound with Y	X mistak for Y	0.15321618966010417	1
+X mistak for Y	X confound with Y	0.15321618966010417	1
+X confound with Y	X resembl Y	0.09396387458935405	1
+X resembl Y	X confound with Y	0.09396387458935405	0
+X confound with Y	Y simul X	0.13560458659356214	1
+X simul Y	Y confound with X	0.13560458659356214	0
+X confound with Y	X simul Y	0.12287098075317118	1
+X simul Y	X confound with Y	0.12287098075317118	0
+X confus with Y	Y differ from X	0.14973924644360825	1
+X confus with Y	X differ from Y	0.15530014731650824	1
+X confus with Y	X differenti from Y	0.24397499569507977	1
+X confus with Y	Y distinguish from X	0.21433518012357916	1
+X confus with Y	X distinguish from Y	0.2273693422084467	1
+X includ Y	X confus with Y	0.07596169179157126	0
+X confus with Y	X includ Y	0.07596169179157126	0
+X confus with Y	X mistak for Y	0.210415386542547	1
+X mistak for Y	X confus with Y	0.210415386542547	1
+X confus with Y	Y resembl X	0.12167858897028272	1
+X resembl Y	Y confus with X	0.12167858897028272	0
+X resembl Y	X confus with Y	0.1305047189088207	0
+X contain Y	X consist of Y	0.25716329173714797	1
+X consist of Y	X contain Y	0.25716329173714797	1
+X consist of Y	X have Y	0.10009482395483185	1
+X have Y	X consist of Y	0.10009482395483185	1
+X make from Y	X consist of Y	0.1275040716374732	1
+X consist of Y	X make from Y	0.1275040716374732	1
+X consist of Y	X prepar from Y	0.08820946206628658	1
+X prepar from Y	X consist of Y	0.08820946206628658	1
+X suggest Y	Y consist of X	0.052039057740235484	1
+X consist of Y	Y us as X	0.1704424154043875	1
+X us as Y	Y consist of X	0.1704424154043875	1
+X constrict Y	X dilat Y	0.19661360142965242	0
+X dilat Y	X constrict Y	0.19661360142965242	0
+X contain Y	Y find in X	0.20786765368920324	1
+X find in Y	Y contain X	0.20786765368920324	1
+X contain Y	X have Y	0.09863762100414077	1
+X have Y	X contain Y	0.09863762100414077	1
+X includ Y	X contain Y	0.15232285756091873	1
+X contain Y	X includ Y	0.15232285756091873	1
+X contain Y	X make from Y	0.11635898922016977	1
+X make from Y	X contain Y	0.11635898922016977	1
+X contain Y	Y obtain from X	0.14636955357435355	1
+X obtain from Y	Y contain X	0.14636955357435355	1
+X occur in Y	Y contain X	0.17756593933382317	1
+X contain Y	Y occur in X	0.17756593933382317	1
+X contain Y	X prepar from Y	0.11779800122942304	1
+X prepar from Y	X contain Y	0.11779800122942304	1
+X provid Y	X contain Y	0.08877249767704115	1
+X contain Y	X provid Y	0.08877249767704115	1
+X contain Y	X receiv Y	0.06009477535508374	1
+X receiv Y	X contain Y	0.06009477535508374	1
+X contain Y	Y us as X	0.14397292416298718	1
+X us as Y	Y contain X	0.14397292416298718	1
+X contain Y	Y us in X	0.12346235626803774	1
+X us in Y	Y contain X	0.12346235626803774	1
+X contract Y	X develop Y	0.06649503811136867	1
+X develop Y	X contract Y	0.06649503811136867	1
+X contract Y	X die from Y	0.1060419298584797	0
+X contract Y	X die of Y	0.13987304156536523	0
+X contract Y	X get Y	0.04982351091991755	1
+X contract Y	X have Y	0.03067397289820303	1
+X contract Y	Y kill X	0.04667395595024731	0
+X lead to Y	X contribut to Y	0.21076461553136047	1
+X contribut to Y	X lead to Y	0.21076461553136047	1
+X produc Y	X contribut to Y	0.11191746261960875	1
+X contribut to Y	X produc Y	0.11191746261960875	1
+X relat to Y	Y contribut to X	0.1561157084202687	1
+X contribut to Y	Y relat to X	0.1561157084202687	1
+X contribut to Y	Y result from X	0.2042832727163609	1
+X result from Y	Y contribut to X	0.2042832727163609	1
+X contribut to Y	X result in Y	0.23270417677432012	1
+X result in Y	X contribut to Y	0.23270417677432012	1
+X control Y	Y control by X	0.3242675323804272	1
+X control by Y	Y control X	0.3242675323804272	1
+X control with Y	Y control X	0.12684290565161022	1
+X control Y	Y control with X	0.12684290565161022	1
+X cure Y	X control Y	0.05281727973992877	1
+X control Y	X cure Y	0.05281727973992877	1
+X control Y	Y cure with X	0.024106963674188474	1
+X cure with Y	Y control X	0.024106963674188474	1
+X decreas Y	X control Y	0.13036654214195453	1
+X control Y	X decreas Y	0.13036654214195453	1
+X control Y	X help Y	0.06115576346298305	1
+X help Y	X control Y	0.06115576346298305	1
+X indic for Y	X control Y	0.05929481029559306	1
+X control Y	X indic for Y	0.05929481029559306	1
+X manag with Y	Y control X	0.07529575602719878	1
+X control Y	Y manag with X	0.07529575602719878	1
+X mask Y	X control Y	0.05085286816666224	1
+X control Y	X mask Y	0.05085286816666224	1
+X need for Y	X control Y	0.10433899323914829	1
+X control Y	X need for Y	0.10433899323914829	1
+X control Y	X order for Y	0.046524959017924646	1
+X order for Y	X control Y	0.046524959017924646	1
+X prescrib for Y	X control Y	0.0687551236104553	1
+X control Y	X prescrib for Y	0.0687551236104553	1
+X prevent Y	X control Y	0.11543172304851054	1
+X control Y	X prevent Y	0.11543172304851054	1
+X provid from Y	X control Y	0.05585579988940315	1
+X control Y	X provid from Y	0.05585579988940315	1
+X control Y	X reduc Y	0.12332294720695229	1
+X reduc Y	X control Y	0.12332294720695229	1
+X control Y	X reliev Y	0.0757258588202163	1
+X reliev Y	X control Y	0.0757258588202163	1
+X reliev by Y	Y control X	0.0692161830143258	1
+X control Y	Y reliev by X	0.0692161830143258	1
+X reliev with Y	Y control X	0.02567913633882287	1
+X control Y	Y reliev with X	0.02567913633882287	1
+X control Y	Y requir X	0.09747896441465417	1
+X requir Y	Y control X	0.09747896441465417	1
+X treat Y	X control Y	0.07018442319507431	1
+X control Y	X treat Y	0.07018442319507431	1
+X treat by Y	Y control X	0.07042191968415344	1
+X control Y	Y treat by X	0.07042191968415344	1
+X control Y	Y treat with X	0.07149858696821208	1
+X treat with Y	Y control X	0.07149858696821208	1
+X control by Y	X control with Y	0.2314467000874307	1
+X control with Y	X control by Y	0.2314467000874307	1
+X control by Y	Y cure X	0.07440544330088135	1
+X cure Y	Y control by X	0.07440544330088135	1
+X cure with Y	X control by Y	0.03392315148816913	1
+X control by Y	X cure with Y	0.03392315148816913	1
+X erad Y	Y control by X	0.05128183888201803	1
+X control by Y	Y erad X	0.05128183888201803	1
+X help Y	Y control by X	0.05763138384107615	1
+X control by Y	Y help X	0.05763138384107615	1
+X indic for Y	Y control by X	0.08968409457535524	1
+X control by Y	Y indic for X	0.08968409457535524	1
+X control by Y	X manag with Y	0.1067209899251552	1
+X manag with Y	X control by Y	0.1067209899251552	1
+X mask Y	Y control by X	0.0813603531847397	1
+X control by Y	Y mask X	0.0813603531847397	1
+X control by Y	Y need for X	0.12330489152898506	1
+X need for Y	Y control by X	0.12330489152898506	1
+X control by Y	Y order for X	0.05390525448228812	1
+X order for Y	Y control by X	0.05390525448228812	1
+X control by Y	X overcom by Y	0.08381290938306783	1
+X overcom by Y	X control by Y	0.08381290938306783	1
+X prescrib for Y	Y control by X	0.09905671164799588	1
+X control by Y	Y prescrib for X	0.09905671164799588	1
+X control by Y	Y prevent X	0.13419877058762522	1
+X prevent Y	Y control by X	0.13419877058762522	1
+X control by Y	X prevent by Y	0.16424974449452437	1
+X prevent by Y	X control by Y	0.16424974449452437	1
+X provid from Y	Y control by X	0.07563251785222727	1
+X control by Y	Y provid from X	0.07563251785222727	1
+X reduc Y	Y control by X	0.14827002221713423	1
+X control by Y	Y reduc X	0.14827002221713423	1
+X reliev Y	Y control by X	0.09598887472942734	1
+X control by Y	Y reliev X	0.09598887472942734	1
+X control by Y	X reliev by Y	0.10220138495129395	1
+X reliev by Y	X control by Y	0.10220138495129395	1
+X control by Y	X reliev with Y	0.04960283556256542	1
+X reliev with Y	X control by Y	0.04960283556256542	1
+X control by Y	X requir Y	0.12761551120206155	1
+X requir Y	X control by Y	0.12761551120206155	1
+X treat by Y	X control by Y	0.10841309154431819	1
+X control by Y	X treat by Y	0.10841309154431819	1
+X treat with Y	X control by Y	0.08993181680712817	1
+X control by Y	X treat with Y	0.08993181680712817	1
+X control with Y	Y cure X	0.08870525020710011	1
+X cure Y	Y control with X	0.08870525020710011	1
+X control with Y	X cure with Y	0.08105716768440276	1
+X cure with Y	X control with Y	0.08105716768440276	1
+X decreas Y	Y control with X	0.1329275796001281	1
+X control with Y	Y decreas X	0.1329275796001281	1
+X control with Y	Y elimin X	0.08533147859987388	1
+X elimin Y	Y control with X	0.08533147859987388	1
+X control with Y	Y erad X	0.06742281000976971	1
+X erad Y	Y control with X	0.06742281000976971	1
+X help Y	Y control with X	0.04608814282753438	1
+X control with Y	Y help X	0.04608814282753438	1
+X control with Y	Y indic for X	0.152390692474468	1
+X indic for Y	Y control with X	0.152390692474468	1
+X control with Y	Y kill X	0.016234754892938828	1
+X kill Y	Y control with X	0.016234754892938828	1
+X manag with Y	X control with Y	0.17117437694914095	1
+X control with Y	X manag with Y	0.17117437694914095	1
+X mask Y	Y control with X	0.07559225549052369	1
+X control with Y	Y mask X	0.07559225549052369	1
+X control with Y	Y need for X	0.08478715867879923	1
+X need for Y	Y control with X	0.08478715867879923	1
+X order for Y	Y control with X	0.056872088752369675	1
+X control with Y	Y order for X	0.056872088752369675	1
+X control with Y	Y prescrib for X	0.15036020839071024	1
+X prescrib for Y	Y control with X	0.15036020839071024	1
+X control with Y	Y prevent X	0.07482320121992074	1
+X prevent Y	Y control with X	0.07482320121992074	1
+X provid from Y	Y control with X	0.07626030287823263	1
+X control with Y	Y provid from X	0.07626030287823263	1
+X reduc Y	Y control with X	0.09357144927816996	1
+X control with Y	Y reduc X	0.09357144927816996	1
+X control with Y	Y reliev X	0.09438961639023062	1
+X reliev Y	Y control with X	0.09438961639023062	1
+X control with Y	X reliev by Y	0.11080931369996919	1
+X reliev by Y	X control with Y	0.11080931369996919	1
+X control with Y	X reliev with Y	0.10961169481123911	1
+X reliev with Y	X control with Y	0.10961169481123911	1
+X requir Y	X control with Y	0.07480487040241877	1
+X control with Y	X requir Y	0.07480487040241877	1
+X control with Y	Y take for X	0.025976323208385447	1
+X take for Y	Y control with X	0.025976323208385447	1
+X treat Y	Y control with X	0.030559011174617883	1
+X control with Y	Y treat X	0.030559011174617883	1
+X control with Y	X treat by Y	0.08907581783998703	1
+X treat by Y	X control with Y	0.08907581783998703	1
+X control with Y	X treat with Y	0.09480801748651081	1
+X treat with Y	X control with Y	0.09480801748651081	1
+X us against Y	Y control with X	0.05339093739321938	1
+X control with Y	Y us against X	0.05339093739321938	1
+X wipe Y	Y control with X	0.008398021169643877	1
+X control with Y	Y wipe X	0.008398021169643877	1
+X convert by Y	Y convert X	0.3040300942359833	1
+X convert Y	Y convert by X	0.3040300942359833	1
+X convert Y	X digest Y	0.07613550493418757	1
+X digest Y	X convert Y	0.07613550493418757	1
+X convert Y	X hydrolyz Y	0.0944076255417119	1
+X hydrolyz Y	X convert Y	0.0944076255417119	1
+X convert by Y	X metabol by Y	0.12268195523098233	1
+X metabol by Y	X convert by Y	0.12268195523098233	1
+X convert into Y	X convert to Y	0.29136922291350115	1
+X convert to Y	X convert into Y	0.29136922291350115	1
+X deriv from Y	Y convert into X	0.130463529774424	1
+X convert into Y	Y deriv from X	0.130463529774424	1
+X form from Y	Y convert into X	0.20861707299950313	1
+X convert into Y	Y form from X	0.20861707299950313	1
+X convert into Y	X metabol to Y	0.08540037590999618	1
+X metabol to Y	X convert into Y	0.08540037590999618	1
+X convert into Y	X reduc to Y	0.16549044677764446	1
+X reduc to Y	X convert into Y	0.16549044677764446	1
+X convert to Y	Y convert to X	0.3529224727851119	0
+X deriv from Y	X convert to Y	0.09614652386450497	0
+X convert to Y	X deriv from Y	0.09614652386450497	0
+X convert to Y	Y form from X	0.1984038129087416	1
+X form from Y	Y convert to X	0.1984038129087416	1
+X convert to Y	X metabol to Y	0.16151784771542393	1
+X metabol to Y	X convert to Y	0.16151784771542393	1
+X convert to Y	X reduc to Y	0.14440664905072997	1
+X reduc to Y	X convert to Y	0.14440664905072997	1
+X correct by Y	Y correct X	0.2493707722575808	1
+X correct Y	Y correct by X	0.2493707722575808	1
+X correct with Y	Y correct X	0.1529938484287639	1
+X correct Y	Y correct with X	0.1529938484287639	1
+X correct Y	X indic for Y	0.0773624193562637	0
+X indic for Y	X correct Y	0.0773624193562637	0
+X correct Y	Y reliev by X	0.07807477393562204	1
+X reliev by Y	Y correct X	0.07807477393562204	1
+X requir Y	Y correct X	0.08491460312569102	1
+X correct Y	Y requir X	0.08491460312569102	1
+X correct Y	Y treat by X	0.08443031357242275	1
+X treat by Y	Y correct X	0.08443031357242275	1
+X correct Y	Y treat with X	0.059861425362596844	1
+X treat with Y	Y correct X	0.059861425362596844	1
+X correct Y	X us for Y	0.03847631809858863	1
+X us for Y	X correct Y	0.03847631809858863	1
+X correct by Y	X correct with Y	0.22700454315048352	1
+X correct with Y	X correct by Y	0.22700454315048352	1
+X give for Y	Y correct by X	0.060045866118596664	1
+X correct by Y	Y give for X	0.060045866118596664	1
+X prevent Y	Y correct by X	0.07496432524718778	1
+X correct by Y	Y prevent X	0.07496432524718778	1
+X reliev Y	Y correct by X	0.0776135126723335	1
+X correct by Y	Y reliev X	0.0776135126723335	1
+X reliev by Y	X correct by Y	0.10082198366627605	1
+X correct by Y	X reliev by Y	0.10082198366627605	1
+X requir Y	X correct by Y	0.09786952231173941	1
+X correct by Y	X requir Y	0.09786952231173941	1
+X treat by Y	X correct by Y	0.11235279012778053	1
+X correct by Y	X treat by Y	0.11235279012778053	1
+X correct by Y	X treat with Y	0.06066486515078975	1
+X treat with Y	X correct by Y	0.06066486515078975	1
+X correct by Y	Y us for X	0.037580613272629376	1
+X us for Y	Y correct by X	0.037580613272629376	1
+X requir Y	X correct with Y	0.05178821916206087	1
+X correct with Y	X requir Y	0.05178821916206087	1
+X treat by Y	X correct with Y	0.04494401785313366	1
+X correct with Y	X treat by Y	0.04494401785313366	1
+X treat with Y	X correct with Y	0.04755223890847774	1
+X correct with Y	X treat with Y	0.04755223890847774	1
+X us for Y	Y correct with X	0.025751980095335796	1
+X correct with Y	Y us for X	0.025751980095335796	1
+X cover Y	X kill Y	0.03147345039694957	1
+X kill Y	X cover Y	0.03147345039694957	1
+X treat with Y	Y cover X	0.03129542312548583	1
+X cover Y	Y treat with X	0.03129542312548583	1
+X creat Y	X produc Y	0.11085778821764661	1
+X produc Y	X creat Y	0.11085778821764661	1
+X cure Y	Y cure by X	0.25341650208154454	1
+X cure by Y	Y cure X	0.25341650208154454	1
+X cure Y	Y cure with X	0.13015527708807986	1
+X cure with Y	Y cure X	0.13015527708807986	1
+X cure Y	X prescrib for Y	0.1379542797996037	1
+X prescrib for Y	X cure Y	0.1379542797996037	1
+X reliev by Y	Y cure X	0.13631238937675735	1
+X cure Y	Y reliev by X	0.13631238937675735	1
+X requir Y	Y cure X	0.07506384139660745	1
+X cure Y	Y requir X	0.07506384139660745	1
+X cure Y	Y treat by X	0.12264015268019701	1
+X treat by Y	Y cure X	0.12264015268019701	1
+X treat with Y	Y cure X	0.10460998328483342	1
+X cure Y	Y treat with X	0.10460998328483342	1
+X elimin Y	Y cure by X	0.1002126758363864	1
+X cure by Y	Y elimin X	0.1002126758363864	1
+X prevent by Y	X cure by Y	0.12847881060710817	1
+X cure by Y	X prevent by Y	0.12847881060710817	1
+X reliev Y	Y cure by X	0.12606634916154558	1
+X cure by Y	Y reliev X	0.12606634916154558	1
+X cure by Y	X requir Y	0.08286733402097288	1
+X requir Y	X cure by Y	0.08286733402097288	1
+X respond to Y	X cure by Y	0.12837281697941694	1
+X cure by Y	X respond to Y	0.12837281697941694	1
+X treat by Y	X cure by Y	0.13964729966110345	1
+X cure by Y	X treat by Y	0.13964729966110345	1
+X cure by Y	X treat with Y	0.09114189228261266	1
+X treat with Y	X cure by Y	0.09114189228261266	1
+X treat by Y	X cure with Y	0.05156426383725772	1
+X cure with Y	X treat by Y	0.05156426383725772	1
+X treat with Y	X cure with Y	0.041350908787860303	1
+X cure with Y	X treat with Y	0.041350908787860303	1
+X help Y	X decreas Y	0.041934278274402485	1
+X decreas Y	X help Y	0.041934278274402485	1
+X decreas Y	X reduc Y	0.342106673362401	1
+X reduc Y	X decreas Y	0.342106673362401	1
+X decreas Y	X reliev Y	0.11163860416274557	1
+X reliev Y	X decreas Y	0.11163860416274557	1
+X decreas Y	Y reliev by X	0.10805421327878137	1
+X reliev by Y	Y decreas X	0.10805421327878137	1
+X respond to Y	Y decreas X	0.10064562580446236	1
+X decreas Y	Y respond to X	0.10064562580446236	1
+X treat with Y	Y decreas X	0.11082356285551885	1
+X decreas Y	Y treat with X	0.11082356285551885	1
+X decreas Y	X us for Y	0.08933018586350612	1
+X us for Y	X decreas Y	0.08933018586350612	1
+X impli Y	X defin as Y	0.2065377202761546	1
+X defin as Y	X impli Y	0.2065377202761546	1
+X involv Y	X defin as Y	0.21454954013078328	1
+X defin as Y	X involv Y	0.21454954013078328	1
+X mean Y	X defin as Y	0.17460066042405809	1
+X defin as Y	X mean Y	0.17460066042405809	1
+X defin as Y	X refer to Y	0.1897788722648456	1
+X refer to Y	X defin as Y	0.1897788722648456	1
+X destroi Y	X deriv from Y	0.07259992641598079	0
+X deriv from Y	X destroi Y	0.07259992641598079	0
+X form from Y	X deriv from Y	0.15055296896864204	1
+X deriv from Y	X form from Y	0.15055296896864204	1
+X isol from Y	X deriv from Y	0.08192240044888487	1
+X deriv from Y	X isol from Y	0.08192240044888487	1
+X deriv from Y	X kill Y	0.04073400664580319	0
+X kill Y	X deriv from Y	0.04073400664580319	0
+X make from Y	X deriv from Y	0.0989372646979594	1
+X deriv from Y	X make from Y	0.0989372646979594	1
+X obtain from Y	X deriv from Y	0.13934041300014074	1
+X deriv from Y	X obtain from Y	0.13934041300014074	1
+X deriv from Y	X prepar from Y	0.0944402577979202	1
+X prepar from Y	X deriv from Y	0.0944402577979202	1
+X produc Y	Y deriv from X	0.10205597562765918	1
+X deriv from Y	Y produc X	0.10205597562765918	1
+X deriv from Y	X produc by Y	0.11295695616827027	1
+X produc by Y	X deriv from Y	0.11295695616827027	1
+X deriv from Y	X synthes from Y	0.061386372138243196	1
+X synthes from Y	X deriv from Y	0.061386372138243196	1
+X us as Y	Y deriv from X	0.08945165688282176	1
+X deriv from Y	Y us as X	0.08945165688282176	1
+X destroi Y	X kill Y	0.1332457876875209	1
+X kill Y	X destroi Y	0.1332457876875209	1
+X kill by Y	Y destroi X	0.1288049558944044	1
+X destroi Y	Y kill by X	0.1288049558944044	1
+X produc Y	Y destroi X	0.09473322376706184	0
+X destroi Y	Y produc X	0.09473322376706184	0
+X produc by Y	X destroi Y	0.10325731940796147	0
+X destroi Y	X produc by Y	0.10325731940796147	0
+X die of Y	X develop Y	0.0501653597717005	1
+X develop Y	X die of Y	0.0501653597717005	0
+X expos to Y	X develop Y	0.0579186035111901	1
+X develop Y	X expos to Y	0.0579186035111901	1
+X find in Y	Y develop X	0.10134319387900384	1
+X develop Y	Y find in X	0.10134319387900384	1
+X have Y	X develop Y	0.09854332920767989	1
+X develop Y	X have Y	0.09854332920767989	1
+X develop Y	Y occur in X	0.14441244933648067	1
+X occur in Y	Y develop X	0.14441244933648067	1
+X produc Y	X develop Y	0.13895988508135035	1
+X develop Y	X produc Y	0.13895988508135035	1
+X suffer from Y	X develop Y	0.12081305437553577	1
+X develop Y	X suffer from Y	0.12081305437553577	1
+X develop Y	X transmit Y	0.05241833755275311	1
+X transmit Y	X develop Y	0.05241833755275311	1
+X follow Y	X develop after Y	0.055916146694741674	1
+X develop after Y	X follow Y	0.055916146694741674	1
+X follow by Y	Y develop after X	0.0987863098855525	1
+X develop after Y	Y follow by X	0.0987863098855525	1
+X indic for Y	X develop for Y	0.09630415874994598	1
+X develop for Y	X indic for Y	0.09630415874994598	1
+X develop for Y	X recommend for Y	0.1447557619793935	1
+X recommend for Y	X develop for Y	0.1447557619793935	1
+X develop for Y	X us for Y	0.11150539731233261	1
+X us for Y	X develop for Y	0.11150539731233261	1
+X us in Y	X develop for Y	0.07870082706400551	1
+X develop for Y	X us in Y	0.07870082706400551	1
+X follow Y	X develop from Y	0.04145694729047023	1
+X develop from Y	X follow Y	0.04145694729047023	1
+X lead to Y	Y develop from X	0.058778304998273315	1
+X develop from Y	Y lead to X	0.058778304998273315	1
+X develop from Y	Y produc X	0.07883334913163179	1
+X produc Y	Y develop from X	0.07883334913163179	1
+X develop from Y	X result from Y	0.0981735969578568	1
+X result from Y	X develop from Y	0.0981735969578568	1
+X develop from Y	Y result in X	0.0727818686547845	1
+X result in Y	Y develop from X	0.0727818686547845	1
+X develop in Y	X occur in Y	0.2061179507629833	1
+X occur in Y	X develop in Y	0.2061179507629833	1
+X lead to Y	X develop into Y	0.08956535462162721	1
+X develop into Y	X lead to Y	0.08956535462162721	1
+X develop into Y	X progress to Y	0.07798046735499431	1
+X progress to Y	X develop into Y	0.07798046735499431	1
+X develop into Y	X suggest Y	0.060317356352435764	1
+X suggest Y	X develop into Y	0.060317356352435764	1
+X turn into Y	X develop into Y	0.12248930770826758	1
+X develop into Y	X turn into Y	0.12248930770826758	1
+X develop into Y	X turn to Y	0.049402275498852295	1
+X turn to Y	X develop into Y	0.049402275498852295	1
+X produc Y	X develop with Y	0.06701676264213	1
+X die from Y	X die of Y	0.3362386694524137	1
+X die of Y	X die from Y	0.3362386694524137	1
+X die from Y	X get Y	0.019323758859606438	1
+X get Y	X die from Y	0.019323758859606438	0
+X kill Y	Y die from X	0.043292937736381626	1
+X die from Y	Y kill X	0.043292937736381626	1
+X die of Y	X expos to Y	0.0757336673310459	1
+X expos to Y	X die of Y	0.0757336673310459	0
+X die of Y	X get Y	0.03709026914691709	1
+X get Y	X die of Y	0.03709026914691709	0
+X die of Y	X have Y	0.01886434588923936	1
+X have Y	X die of Y	0.01886434588923936	0
+X die of Y	Y kill X	0.06224344774309589	1
+X kill Y	Y die of X	0.06224344774309589	1
+X die of Y	X suffer from Y	0.12322229732531108	1
+X suffer from Y	X die of Y	0.12322229732531108	0
+X differ from Y	Y differ from X	0.3451339290248375	1
+X differ from Y	Y distinguish from X	0.22413244572834218	1
+X distinguish from Y	Y differ from X	0.22413244572834218	1
+X differ from Y	X distinguish from Y	0.25103985822806874	1
+X distinguish from Y	X differ from Y	0.25103985822806874	1
+X includ Y	Y differ from X	0.11988253096927307	0
+X differ from Y	Y includ X	0.11988253096927307	0
+X mistak for Y	X differ from Y	0.12008959222092215	1
+X differ from Y	Y resembl X	0.18515476092915653	0
+X resembl Y	Y differ from X	0.18515476092915653	0
+X resembl Y	X differ from Y	0.21434122143707648	0
+X simul Y	X differ from Y	0.08780969597037883	0
+X mimic Y	Y differenti from X	0.16061151855244352	0
+X differenti from Y	Y mimic X	0.16061151855244352	0
+X resembl Y	Y differenti from X	0.11961899689591213	0
+X differenti from Y	Y resembl X	0.11961899689591213	0
+X hydrolyz Y	X digest Y	0.18957004298267724	1
+X digest Y	X hydrolyz Y	0.18957004298267724	1
+X discharg Y	X produc Y	0.05552076455185365	1
+X produc Y	X discharg Y	0.05552076455185365	1
+X find Y	X discov Y	0.15417431556211586	1
+X discov Y	X find Y	0.15417431556211586	1
+X invent Y	X discov Y	0.12656928261141223	1
+X discov Y	X invent Y	0.12656928261141223	1
+X distinguish from Y	Y distinguish from X	0.37619686079617715	1
+X distinguish from Y	Y have X	0.07302648094342647	0
+X have Y	Y distinguish from X	0.07302648094342647	0
+X mistak for Y	Y distinguish from X	0.18598508410252834	1
+X mistak for Y	X distinguish from Y	0.19276974315657108	1
+X resembl Y	Y distinguish from X	0.18370058544287118	0
+X resembl Y	X distinguish from Y	0.2001675368448269	0
+X distinguish from Y	X resembl Y	0.2001675368448269	0
+X simul Y	Y distinguish from X	0.1398839265840957	0
+X ejacul Y	X have Y	0.004158246221770232	1
+X have Y	X ejacul Y	0.004158246221770232	1
+X produc Y	X ejacul Y	0.006849348793232956	1
+X ejacul Y	X produc Y	0.006849348793232956	1
+X erad Y	X elimin Y	0.10700459894629986	1
+X elimin Y	X erad Y	0.10700459894629986	1
+X elimin Y	X kill Y	0.029522437384871137	1
+X kill Y	X elimin Y	0.029522437384871137	1
+X elimin Y	X prevent Y	0.11599533256594606	1
+X prevent Y	X elimin Y	0.11599533256594606	1
+X elimin Y	Y prevent by X	0.15255416012358267	1
+X prevent by Y	Y elimin X	0.15255416012358267	1
+X elimin Y	Y respond to X	0.06893548545926304	1
+X respond to Y	Y elimin X	0.06893548545926304	1
+X elimin Y	Y treat by X	0.07928028941912914	1
+X treat by Y	Y elimin X	0.07928028941912914	1
+X elimin Y	Y treat with X	0.05842660952361629	1
+X treat with Y	Y elimin X	0.05842660952361629	1
+X elimin Y	X us against Y	0.0643339051250832	1
+X us against Y	X elimin Y	0.0643339051250832	1
+X emploi as Y	X us as Y	0.21726898824657195	1
+X us as Y	X emploi as Y	0.21726898824657195	1
+X encount Y	Y join with X	0.07961326769209133	1
+X join with Y	Y encount X	0.07961326769209133	1
+X encount Y	Y meet X	0.06707724597090409	1
+X meet Y	Y encount X	0.06707724597090409	1
+X encount Y	X meet Y	0.0888231307557469	1
+X meet Y	X encount Y	0.0888231307557469	1
+X unit with Y	Y encount X	0.05700357307635187	1
+X encount Y	Y unit with X	0.05700357307635187	1
+X unit with Y	X encount Y	0.062449729681635605	1
+X encount Y	X unit with Y	0.062449729681635605	1
+X fertil Y	X enter Y	0.016013891642303484	1
+X enter Y	X fertil Y	0.016013891642303484	1
+X fertil by Y	Y enter X	0.01219040079019002	1
+X enter Y	Y fertil by X	0.01219040079019002	1
+X find in Y	X enter Y	0.09871428109350486	1
+X enter Y	X find in Y	0.09871428109350486	1
+X enter Y	X get into Y	0.12291844348772078	1
+X get into Y	X enter Y	0.12291844348772078	1
+X enter Y	X inject into Y	0.07292524519610671	1
+X inject into Y	X enter Y	0.07292524519610671	1
+X pass through Y	X enter Y	0.16435071317219888	1
+X enter Y	X pass through Y	0.16435071317219888	1
+X enter Y	X penetr Y	0.11595563534131474	1
+X penetr Y	X enter Y	0.11595563534131474	1
+X enter Y	Y penetr by X	0.03960583909838908	1
+X penetr by Y	Y enter X	0.03960583909838908	1
+X enter Y	X reach Y	0.1587581680144606	1
+X reach Y	X enter Y	0.1587581680144606	1
+X enter Y	X releas into Y	0.04741791756247477	1
+X releas into Y	X enter Y	0.04741791756247477	1
+X erad Y	X kill Y	0.017920013372302666	1
+X kill Y	X erad Y	0.017920013372302666	1
+X treat by Y	Y erad X	0.037786239713211454	1
+X erad Y	Y treat by X	0.037786239713211454	1
+X treat with Y	Y erad X	0.030626781750491727	1
+X erad Y	Y treat with X	0.030626781750491727	1
+X erad Y	X us against Y	0.06002121886294331	1
+X us against Y	X erad Y	0.06002121886294331	1
+X give Y	X expos to Y	0.04077205419138159	1
+X expos to Y	X give Y	0.04077205419138159	1
+X expos to Y	X protect from Y	0.239156226407792	0
+X protect from Y	X expos to Y	0.239156226407792	0
+X fertil Y	Y fertil by X	0.40111991950165066	1
+X fertil by Y	Y fertil X	0.40111991950165066	1
+X fertil Y	X inject into Y	0.055126817324949326	1
+X inject into Y	X fertil Y	0.055126817324949326	1
+X penetr Y	X fertil Y	0.05572685407090508	1
+X fertil Y	X penetr Y	0.05572685407090508	1
+X penetr by Y	Y fertil X	0.07455811976207796	1
+X fertil Y	Y penetr by X	0.07455811976207796	1
+X fertil by Y	Y inject into X	0.04239299058455943	1
+X inject into Y	Y fertil by X	0.04239299058455943	1
+X penetr Y	Y fertil by X	0.04813904476972994	1
+X fertil by Y	Y penetr X	0.04813904476972994	1
+X fertil by Y	X penetr by Y	0.07634932152576697	1
+X penetr by Y	X fertil by Y	0.07634932152576697	1
+X prevent Y	X fight Y	0.059178764247445136	1
+X fight Y	X prevent Y	0.059178764247445136	1
+X find Y	X invent Y	0.07697995694000101	1
+X invent Y	X find Y	0.07697995694000101	1
+X produc Y	X find Y	0.07224614278477377	1
+X find Y	X produc Y	0.07224614278477377	1
+X have Y	Y find in X	0.08013349333563154	1
+X find in Y	Y have X	0.08013349333563154	1
+X find in Y	Y includ X	0.11421654053248342	1
+X includ Y	Y find in X	0.11421654053248342	1
+X find in Y	Y infect with X	0.044386184741896845	1
+X infect with Y	Y find in X	0.044386184741896845	1
+X isol from Y	X find in Y	0.09893173308144676	1
+X find in Y	X isol from Y	0.09893173308144676	1
+X obtain from Y	X find in Y	0.10522494957843136	1
+X find in Y	X obtain from Y	0.10522494957843136	1
+X occur in Y	X find in Y	0.23271976882426593	1
+X find in Y	X occur in Y	0.23271976882426593	1
+X present Y	Y find in X	0.08423318318808107	1
+X find in Y	Y present X	0.08423318318808107	1
+X find in Y	X see in Y	0.159449054134163	1
+X see in Y	X find in Y	0.159449054134163	1
+X transmit Y	Y find in X	0.03299388400868496	1
+X find in Y	Y transmit X	0.03299388400868496	1
+X transmit by Y	X find in Y	0.036742198191379985	1
+X find in Y	X transmit by Y	0.036742198191379985	1
+X follow Y	Y follow X	0.14782370760282448	1
+X follow Y	Y follow by X	0.1910707733627716	1
+X follow by Y	Y follow X	0.1910707733627716	1
+X give to Y	Y follow X	0.10451597588699427	1
+X follow Y	Y give to X	0.10451597588699427	1
+X lead to Y	Y follow X	0.10832819840729264	1
+X follow Y	Y lead to X	0.10832819840729264	1
+X follow Y	X occur after Y	0.10354289626561822	1
+X occur after Y	X follow Y	0.10354289626561822	1
+X occur from Y	X follow Y	0.06235070877701394	1
+X follow Y	X occur from Y	0.06235070877701394	1
+X occur with Y	Y follow X	0.082034840735645	1
+X follow Y	Y occur with X	0.082034840735645	1
+X preced Y	Y follow X	0.11634022074028388	1
+X follow Y	Y preced X	0.11634022074028388	1
+X present as Y	Y follow X	0.055503711501175855	1
+X follow Y	Y present as X	0.055503711501175855	1
+X produc Y	Y follow X	0.10047749564682934	1
+X follow Y	Y produc X	0.10047749564682934	1
+X result from Y	X follow Y	0.11172423707239514	1
+X follow Y	X result from Y	0.11172423707239514	1
+X result in Y	Y follow X	0.11843561916485226	1
+X follow Y	Y result in X	0.11843561916485226	1
+X suggest Y	Y follow X	0.07173555781999805	1
+X follow Y	Y suggest X	0.07173555781999805	1
+X follow Y	X suggest Y	0.07719386799986697	1
+X suggest Y	X follow Y	0.07719386799986697	1
+X termin in Y	Y follow X	0.05549930085779228	1
+X follow Y	Y termin in X	0.05549930085779228	1
+X follow by Y	Y follow by X	0.32598550871759413	1
+X follow by Y	Y give to X	0.088258742391167	1
+X give to Y	Y follow by X	0.088258742391167	1
+X give to Y	X follow by Y	0.11156030744522742	1
+X follow by Y	X give to Y	0.11156030744522742	1
+X lead to Y	X follow by Y	0.2099041023041974	1
+X follow by Y	X lead to Y	0.2099041023041974	1
+X occur after Y	Y follow by X	0.20648759783812887	1
+X follow by Y	Y occur after X	0.20648759783812887	1
+X occur with Y	Y follow by X	0.18434964079123364	1
+X follow by Y	Y occur with X	0.18434964079123364	1
+X preced Y	X follow by Y	0.2334063488261938	1
+X follow by Y	X preced Y	0.2334063488261938	1
+X follow by Y	X produc Y	0.16150036691676833	1
+X produc Y	X follow by Y	0.16150036691676833	1
+X result in Y	X follow by Y	0.251910967119288	1
+X follow by Y	X result in Y	0.251910967119288	1
+X succe to Y	Y follow by X	0.06165991569152059	1
+X follow by Y	Y succe to X	0.06165991569152059	1
+X form from Y	Y metabol to X	0.08906937866195323	1
+X metabol to Y	Y form from X	0.08906937866195323	1
+X have Y	X get Y	0.08922384784231588	1
+X get Y	X have Y	0.08922384784231588	1
+X kill Y	Y get X	0.096195675085726	1
+X get Y	Y kill X	0.096195675085726	0
+X suffer from Y	X get Y	0.06788905380324667	1
+X inject into Y	X get into Y	0.059119496703290496	1
+X get into Y	X inject into Y	0.059119496703290496	1
+X give to Y	Y give X	0.12762751847728676	1
+X give Y	Y give to X	0.12762751847728676	1
+X give Y	X indic for Y	0.0152978956527823	1
+X indic for Y	X give Y	0.0152978956527823	1
+X give Y	X lead to Y	0.05347582562184072	1
+X lead to Y	X give Y	0.05347582562184072	1
+X give Y	Y obtain from X	0.0724358328029211	1
+X obtain from Y	Y give X	0.0724358328029211	1
+X obtain with Y	Y give X	0.046511721222346786	1
+X give Y	Y obtain with X	0.046511721222346786	1
+X give Y	Y occur in X	0.04114241431296338	1
+X occur in Y	Y give X	0.04114241431296338	1
+X offer Y	X give Y	0.10660605142650464	1
+X give Y	X offer Y	0.10660605142650464	1
+X give Y	X prescrib for Y	0.01668034678881978	1
+X prescrib for Y	X give Y	0.01668034678881978	1
+X produc by Y	Y give X	0.06992908489445565	1
+X give Y	Y produc by X	0.06992908489445565	1
+X provid Y	X give Y	0.07623841313120168	1
+X give Y	X provid Y	0.07623841313120168	1
+X give Y	Y provid by X	0.0614286223555762	1
+X provid by Y	Y give X	0.0614286223555762	1
+X give Y	X recommend for Y	0.03127378456984903	1
+X recommend for Y	X give Y	0.03127378456984903	1
+X give Y	X treat with Y	0.07690579046846803	1
+X treat with Y	X give Y	0.07690579046846803	1
+X us for Y	X give Y	0.05795682966284885	1
+X give Y	X us for Y	0.05795682966284885	1
+X give Y	Y us in X	0.05545654347430228	1
+X us in Y	Y give X	0.05545654347430228	1
+X give as Y	X us as Y	0.11232856864544023	1
+X us as Y	X give as Y	0.11232856864544023	1
+X give before Y	X start before Y	0.10919096448144043	1
+X start before Y	X give before Y	0.10919096448144043	1
+X us during Y	X give during Y	0.2369484737054633	1
+X give during Y	X us during Y	0.2369484737054633	1
+X help Y	X give for Y	0.06776520972316093	1
+X give for Y	X help Y	0.06776520972316093	1
+X give for Y	Y manag with X	0.07673183261700085	1
+X manag with Y	Y give for X	0.07673183261700085	1
+X need for Y	X give for Y	0.1267836707983381	1
+X give for Y	X need for Y	0.1267836707983381	1
+X give for Y	X order for Y	0.08776803447347238	1
+X order for Y	X give for Y	0.08776803447347238	1
+X give for Y	X prescrib for Y	0.10996274505274144	1
+X prescrib for Y	X give for Y	0.10996274505274144	1
+X provid from Y	X give for Y	0.04299662435683797	1
+X give for Y	X provid from Y	0.04299662435683797	1
+X give for Y	X recommend for Y	0.12135342738305561	1
+X recommend for Y	X give for Y	0.12135342738305561	1
+X reduc Y	X give for Y	0.09050907095934399	1
+X give for Y	X reduc Y	0.09050907095934399	1
+X give for Y	X reliev Y	0.08870354258379085	1
+X reliev Y	X give for Y	0.08870354258379085	1
+X give for Y	Y reliev by X	0.09199467675314277	1
+X reliev by Y	Y give for X	0.09199467675314277	1
+X reliev with Y	Y give for X	0.036156250685697194	1
+X give for Y	Y reliev with X	0.036156250685697194	1
+X give for Y	Y requir X	0.10311347862171986	1
+X requir Y	Y give for X	0.10311347862171986	1
+X give for Y	X requir for Y	0.12506195957324678	1
+X requir for Y	X give for Y	0.12506195957324678	1
+X respond to Y	Y give for X	0.07068203827159197	1
+X give for Y	Y respond to X	0.07068203827159197	1
+X give for Y	X take for Y	0.12238179877554682	1
+X take for Y	X give for Y	0.12238179877554682	1
+X us for Y	X give for Y	0.12775763695744377	1
+X give for Y	X us for Y	0.12775763695744377	1
+X give for Y	X us in Y	0.08446081052125541	1
+X us in Y	X give for Y	0.08446081052125541	1
+X give to Y	X present with Y	0.05032915408631932	1
+X present with Y	X give to Y	0.05032915408631932	1
+X produc Y	Y give to X	0.09393927100989603	0
+X give to Y	Y produc X	0.09393927100989603	0
+X give to Y	Y result from X	0.06734890269823385	1
+X result from Y	Y give to X	0.06734890269823385	1
+X result in Y	X give to Y	0.06759710076724061	1
+X give to Y	X result in Y	0.06759710076724061	1
+X give to Y	Y take X	0.0957416001662328	1
+X take Y	Y give to X	0.0957416001662328	1
+X treat with Y	Y give to X	0.09324083993171851	1
+X give to Y	Y treat with X	0.09324083993171851	1
+X give to Y	X us for Y	0.06566654300394932	1
+X us for Y	X give to Y	0.06566654300394932	1
+X give to Y	X us in Y	0.06400992095209479	1
+X us in Y	X give to Y	0.06400992095209479	1
+X give with Y	Y treat with X	0.09488221888185161	1
+X treat with Y	Y give with X	0.09488221888185161	1
+X us for Y	X give with Y	0.09613486958026655	1
+X give with Y	X us for Y	0.09613486958026655	1
+X infect with Y	X have Y	0.019370904190300856	1
+X have Y	X infect with Y	0.019370904190300856	1
+X have Y	Y kill X	0.03977210033119919	0
+X obtain from Y	Y have X	0.04571869247456194	1
+X have Y	Y obtain from X	0.04571869247456194	1
+X occur in Y	Y have X	0.10527825769427163	1
+X have Y	Y occur in X	0.10527825769427163	1
+X have Y	X provid Y	0.06334363172195377	1
+X provid Y	X have Y	0.06334363172195377	1
+X have Y	X receiv Y	0.062387232092621266	1
+X receiv Y	X have Y	0.062387232092621266	1
+X suffer from Y	X have Y	0.061756269362396025	1
+X suggest Y	Y have X	0.04020361052912419	1
+X transmit Y	X have Y	0.031136946056418344	1
+X have Y	X transmit Y	0.031136946056418344	1
+X transmit from Y	Y have X	0.02253273900058783	1
+X us Y	X have Y	0.08644413071885249	1
+X have Y	X us as Y	0.08936881765224147	1
+X us as Y	X have Y	0.08936881765224147	1
+X have Y	X us for Y	0.0817518926155343	1
+X us for Y	X have Y	0.0817518926155343	1
+X help Y	Y manag with X	0.07482168296135769	1
+X manag with Y	Y help X	0.07482168296135769	1
+X mask Y	X help Y	0.030546565202381706	1
+X help Y	X mask Y	0.030546565202381706	1
+X need for Y	X help Y	0.09083562857309893	1
+X help Y	X need for Y	0.09083562857309893	1
+X help Y	X prescrib for Y	0.07032909423462975	1
+X prescrib for Y	X help Y	0.07032909423462975	1
+X help Y	X reduc Y	0.059824554642342376	1
+X reduc Y	X help Y	0.059824554642342376	1
+X reliev Y	X help Y	0.10290889714679881	1
+X help Y	X reliev Y	0.10290889714679881	1
+X reliev by Y	Y help X	0.06415393259598531	1
+X help Y	Y reliev by X	0.06415393259598531	1
+X help Y	Y reliev with X	0.03433557943362846	1
+X reliev with Y	Y help X	0.03433557943362846	1
+X respond to Y	Y help X	0.08320420669517424	1
+X help Y	Y respond to X	0.08320420669517424	1
+X take for Y	X help Y	0.08571977174303629	1
+X help Y	X take for Y	0.08571977174303629	1
+X treat with Y	Y help X	0.06485025321450387	1
+X help Y	Y treat with X	0.06485025321450387	1
+X us for Y	X help Y	0.04604134246771563	1
+X help Y	X us for Y	0.04604134246771563	1
+X reliev Y	X help with Y	0.03953466260532219	1
+X help with Y	X reliev Y	0.03953466260532219	1
+X preced by Y	X herald by Y	0.13439740445975418	1
+X herald by Y	X preced by Y	0.13439740445975418	1
+X hydrolyz Y	Y hydrolyz by X	0.5725818688894333	1
+X hydrolyz by Y	Y hydrolyz X	0.5725818688894333	1
+X impli Y	X mean Y	0.20488054053601357	1
+X mean Y	X impli Y	0.20488054053601357	1
+X refer to Y	X impli Y	0.12609877609223177	1
+X impli Y	X refer to Y	0.12609877609223177	1
+X reliev Y	X improv Y	0.08095212080872835	1
+X improv Y	X reliev Y	0.08095212080872835	1
+X improv Y	Y reliev by X	0.07753246197520701	1
+X reliev by Y	Y improv X	0.07753246197520701	1
+X improv Y	Y treat with X	0.09427832541343953	1
+X treat with Y	Y improv X	0.09427832541343953	1
+X inactiv by Y	Y inactiv X	0.39193357264794115	1
+X inactiv Y	Y inactiv by X	0.39193357264794115	1
+X know as Y	X includ Y	0.11969217032389504	1
+X includ Y	X know as Y	0.11969217032389504	1
+X includ Y	Y produc by X	0.09208621087895527	1
+X produc by Y	Y includ X	0.09208621087895527	1
+X includ Y	Y refer to X	0.10996800512739839	1
+X refer to Y	Y includ X	0.10996800512739839	1
+X includ Y	Y substitut for X	0.0646522393092076	0
+X substitut for Y	Y includ X	0.0646522393092076	0
+X includ Y	Y us for X	0.13686267043767364	1
+X us for Y	Y includ X	0.13686267043767364	1
+X produc Y	X increas Y	0.16487918676475463	1
+X increas Y	X produc Y	0.16487918676475463	1
+X lead to Y	Y indic X	0.132950357479783	1
+X indic Y	Y lead to X	0.132950357479783	1
+X indic Y	Y manifest by X	0.15587766627301153	1
+X manifest by Y	Y indic X	0.15587766627301153	1
+X indic Y	X occur in Y	0.09993402092770781	1
+X occur in Y	X indic Y	0.09993402092770781	1
+X indic Y	Y occur with X	0.16947367450958192	1
+X occur with Y	Y indic X	0.16947367450958192	1
+X present as Y	Y indic X	0.08376516146274661	1
+X indic Y	Y present as X	0.08376516146274661	1
+X present with Y	Y indic X	0.1011671112740457	1
+X indic Y	Y present with X	0.1011671112740457	1
+X result from Y	X indic Y	0.21383365536774776	1
+X indic Y	X result from Y	0.21383365536774776	1
+X indic Y	Y result in X	0.1845471690010157	1
+X result in Y	Y indic X	0.1845471690010157	1
+X see in Y	X indic Y	0.09414873543437068	1
+X indic Y	X see in Y	0.09414873543437068	1
+X indic Y	X suggest Y	0.20949840747152618	1
+X suggest Y	X indic Y	0.20949840747152618	1
+X indic in Y	X indic for Y	0.20847440416087296	1
+X indic for Y	X indic in Y	0.20847440416087296	1
+X indic for Y	X licens for Y	0.0561417707057511	1
+X licens for Y	X indic for Y	0.0561417707057511	1
+X order for Y	X indic for Y	0.06365623731094734	1
+X indic for Y	X order for Y	0.06365623731094734	1
+X indic for Y	X prescrib for Y	0.1582339765839713	1
+X prescrib for Y	X indic for Y	0.1582339765839713	1
+X indic for Y	X provid Y	0.0601605166877269	1
+X provid Y	X indic for Y	0.0601605166877269	1
+X indic for Y	Y provid by X	0.06302316434760559	1
+X provid by Y	Y indic for X	0.06302316434760559	1
+X recommend for Y	X indic for Y	0.2234596944591415	1
+X indic for Y	X recommend for Y	0.2234596944591415	1
+X reduc Y	X indic for Y	0.08349615118081838	1
+X indic for Y	X reduc Y	0.08349615118081838	1
+X produc Y	X induc Y	0.19622800907706528	1
+X induc Y	X produc Y	0.19622800907706528	1
+X induc Y	X provid Y	0.04285364771789628	1
+X provid Y	X induc Y	0.04285364771789628	1
+X induc by Y	Y lead to X	0.1485373883744954	1
+X lead to Y	Y induc by X	0.1485373883744954	1
+X induc by Y	Y produc X	0.17911207724839293	1
+X produc Y	Y induc by X	0.17911207724839293	1
+X infect with Y	Y infect X	0.27764780062205047	1
+X infect Y	Y infect with X	0.27764780062205047	1
+X infect with Y	Y occur in X	0.06255714781107936	1
+X occur in Y	Y infect with X	0.06255714781107936	1
+X transmit Y	X infect with Y	0.09089653745624429	1
+X infect with Y	X transmit Y	0.09089653745624429	1
+X infect with Y	Y transmit by X	0.12904859292662385	1
+X transmit by Y	Y infect with X	0.12904859292662385	1
+X inhibit by Y	Y inhibit X	0.3630340124312576	1
+X inhibit Y	Y inhibit by X	0.3630340124312576	1
+X inhibit Y	X prevent Y	0.17888114658481508	1
+X prevent Y	X inhibit Y	0.17888114658481508	1
+X penetr Y	X inject into Y	0.1507273173893298	1
+X inject into Y	X penetr Y	0.1507273173893298	1
+X inject into Y	Y penetr by X	0.09142593492024498	1
+X penetr by Y	Y inject into X	0.09142593492024498	1
+X introduc by Y	Y introduc X	0.25576157602402066	1
+X introduc Y	Y introduc by X	0.25576157602402066	1
+X introduc Y	X make Y	0.08512122300044331	1
+X make Y	X introduc Y	0.08512122300044331	1
+X produc Y	X introduc Y	0.08220896661415915	1
+X introduc Y	X produc Y	0.08220896661415915	1
+X make Y	Y introduc by X	0.06582188770164778	1
+X introduc by Y	Y make X	0.06582188770164778	1
+X produc Y	Y introduc by X	0.06955276528482017	1
+X introduc by Y	Y produc X	0.06955276528482017	1
+X mean Y	X involv Y	0.16858685126003314	1
+X involv Y	X mean Y	0.16858685126003314	1
+X involv Y	X occur in Y	0.13095090170472606	1
+X occur in Y	X involv Y	0.13095090170472606	1
+X refer to Y	X involv Y	0.14896115441925614	1
+X involv Y	X refer to Y	0.14896115441925614	1
+X suggest Y	Y involv X	0.12036889857080815	1
+X involv Y	Y suggest X	0.12036889857080815	1
+X obtain from Y	X isol from Y	0.13413234841955235	1
+X isol from Y	X obtain from Y	0.13413234841955235	1
+X produc Y	Y isol from X	0.07520171657415367	1
+X isol from Y	Y produc X	0.07520171657415367	1
+X isol from Y	X produc by Y	0.11031199001101652	1
+X produc by Y	X isol from Y	0.11031199001101652	1
+X join with Y	Y meet X	0.0779062924998968	1
+X meet Y	Y join with X	0.0779062924998968	1
+X join with Y	X meet Y	0.07586491688627567	1
+X meet Y	X join with Y	0.07586491688627567	1
+X join with Y	Y unit with X	0.14526425587608083	1
+X unit with Y	Y join with X	0.14526425587608083	1
+X join with Y	X unit with Y	0.170409267199751	1
+X unit with Y	X join with Y	0.170409267199751	1
+X kill Y	Y kill by X	0.24447065073753785	1
+X kill by Y	Y kill X	0.24447065073753785	1
+X produc Y	Y kill X	0.053149929122325336	0
+X kill Y	Y produc X	0.053149929122325336	0
+X produc by Y	X kill Y	0.05361737143974412	0
+X kill Y	X produc by Y	0.05361737143974412	0
+X kill Y	X reduc Y	0.03512717710820746	1
+X reduc Y	X kill Y	0.03512717710820746	1
+X respond to Y	Y kill X	0.04539811636066202	1
+X kill Y	Y respond to X	0.04539811636066202	1
+X kill Y	X us against Y	0.05263916913678694	1
+X us against Y	X kill Y	0.05263916913678694	1
+X know as Y	X resembl Y	0.15244819358740497	0
+X resembl Y	X know as Y	0.15244819358740497	0
+X manifest by Y	X lead to Y	0.12823408337598297	1
+X lead to Y	X manifest by Y	0.12823408337598297	1
+X occur after Y	Y lead to X	0.14684868214302643	1
+X lead to Y	Y occur after X	0.14684868214302643	1
+X lead to Y	Y occur from X	0.12229640305724779	1
+X occur from Y	Y lead to X	0.12229640305724779	1
+X occur with Y	Y lead to X	0.19142535675601155	1
+X lead to Y	Y occur with X	0.19142535675601155	1
+X lead to Y	Y preced by X	0.13458552100485904	1
+X preced by Y	Y lead to X	0.13458552100485904	1
+X precipit Y	X lead to Y	0.13535511271539807	1
+X lead to Y	X precipit Y	0.13535511271539807	1
+X predispos to Y	X lead to Y	0.11863905204563172	1
+X lead to Y	X predispos to Y	0.11863905204563172	1
+X lead to Y	X present as Y	0.07698571654218563	1
+X present as Y	X lead to Y	0.07698571654218563	1
+X lead to Y	Y prevent by X	0.15502744831234982	1
+X prevent by Y	Y lead to X	0.15502744831234982	1
+X produc Y	X lead to Y	0.18150606772635847	1
+X lead to Y	X produc Y	0.18150606772635847	1
+X lead to Y	Y produc by X	0.1577300712407835	1
+X produc by Y	Y lead to X	0.1577300712407835	1
+X lead to Y	X progress to Y	0.0917791337137175	1
+X progress to Y	X lead to Y	0.0917791337137175	1
+X lead to Y	Y relat to X	0.13995841395296754	1
+X relat to Y	Y lead to X	0.13995841395296754	1
+X lead to Y	Y result from X	0.3047137453749334	1
+X result from Y	Y lead to X	0.3047137453749334	1
+X lead to Y	X result in Y	0.38437490010056025	1
+X result in Y	X lead to Y	0.38437490010056025	1
+X suggest Y	Y lead to X	0.13225861351148652	1
+X lead to Y	Y suggest X	0.13225861351148652	1
+X lead to Y	X suggest Y	0.14710191428350217	1
+X suggest Y	X lead to Y	0.14710191428350217	1
+X lead to Y	X turn into Y	0.10161120387204378	1
+X turn into Y	X lead to Y	0.10161120387204378	1
+X licens for Y	X recommend for Y	0.05152850483068596	1
+X recommend for Y	X licens for Y	0.05152850483068596	1
+X licens for Y	X us for Y	0.02433494730233624	1
+X us for Y	X licens for Y	0.02433494730233624	1
+X licens for Y	X us in Y	0.015685417021153607	1
+X us in Y	X licens for Y	0.015685417021153607	1
+X manufactur Y	X make Y	0.027182936779231046	1
+X make Y	X manufactur Y	0.027182936779231046	1
+X produc Y	X make Y	0.07275968388448012	1
+X make Y	X produc Y	0.07275968388448012	1
+X make Y	Y produc by X	0.04320802563069636	1
+X produc by Y	Y make X	0.04320802563069636	1
+X produc in Y	Y make X	0.034830583108803	1
+X make Y	Y produc in X	0.034830583108803	1
+X releas Y	X make Y	0.04138705426471865	1
+X make Y	X releas Y	0.04138705426471865	1
+X produc Y	Y make by X	0.08645155369763247	1
+X make by Y	Y produc X	0.08645155369763247	1
+X make of Y	X make from Y	0.25131443103570145	1
+X make from Y	X make of Y	0.25131443103570145	1
+X make from Y	X prepar from Y	0.2390026148932669	1
+X prepar from Y	X make from Y	0.2390026148932669	1
+X us as Y	Y make from X	0.1619953918811252	1
+X make from Y	Y us as X	0.1619953918811252	1
+X manag with Y	Y mask X	0.06394658584633425	1
+X mask Y	Y manag with X	0.06394658584633425	1
+X need for Y	Y manag with X	0.10534782942753622	1
+X manag with Y	Y need for X	0.10534782942753622	1
+X manag with Y	Y prescrib for X	0.11667666259161423	1
+X prescrib for Y	Y manag with X	0.11667666259161423	1
+X manag with Y	Y reduc X	0.07196945588825267	1
+X reduc Y	Y manag with X	0.07196945588825267	1
+X manag with Y	Y reliev X	0.10676630232167318	1
+X reliev Y	Y manag with X	0.10676630232167318	1
+X manag with Y	X reliev by Y	0.10229403604979193	1
+X reliev by Y	X manag with Y	0.10229403604979193	1
+X reliev with Y	X manag with Y	0.07444271881420826	1
+X manag with Y	X reliev with Y	0.07444271881420826	1
+X requir for Y	Y manag with X	0.08506920243431587	1
+X manag with Y	Y requir for X	0.08506920243431587	1
+X manag with Y	X respond to Y	0.12372812585956976	1
+X respond to Y	X manag with Y	0.12372812585956976	1
+X manag with Y	X treat by Y	0.11687564284011065	1
+X treat by Y	X manag with Y	0.11687564284011065	1
+X manag with Y	X treat with Y	0.11087898615463275	1
+X treat with Y	X manag with Y	0.11087898615463275	1
+X us for Y	Y manag with X	0.0599213617916288	1
+X manag with Y	Y us for X	0.0599213617916288	1
+X produc Y	X manifest as Y	0.0548644483642449	1
+X manifest as Y	X produc Y	0.0548644483642449	1
+X result from Y	Y manifest as X	0.1456096511750119	1
+X manifest as Y	Y result from X	0.1456096511750119	1
+X manifest by Y	X present with Y	0.12330070656354268	1
+X present with Y	X manifest by Y	0.12330070656354268	1
+X manifest by Y	X produc Y	0.09252193980435036	1
+X produc Y	X manifest by Y	0.09252193980435036	1
+X manifest by Y	Y result from X	0.208671276015704	1
+X result from Y	Y manifest by X	0.208671276015704	1
+X manifest by Y	X result in Y	0.18869465278920292	1
+X result in Y	X manifest by Y	0.18869465278920292	1
+X manifest by Y	Y see in X	0.08424325358354821	1
+X see in Y	Y manifest by X	0.08424325358354821	1
+X suggest Y	Y manifest by X	0.1265355577659934	1
+X manifest by Y	Y suggest X	0.1265355577659934	1
+X manufactur Y	X produc Y	0.056958186329493274	1
+X produc Y	X manufactur Y	0.056958186329493274	1
+X produc by Y	Y manufactur X	0.07901644734554959	1
+X manufactur Y	Y produc by X	0.07901644734554959	1
+X manufactur Y	X releas Y	0.0737821101140395	1
+X releas Y	X manufactur Y	0.0737821101140395	1
+X reduc Y	X mask Y	0.06366303316946431	1
+X mask Y	X reduc Y	0.06366303316946431	1
+X reliev Y	X mask Y	0.06215218732256011	1
+X mask Y	X reliev Y	0.06215218732256011	1
+X mask Y	Y reliev by X	0.07881521380311902	1
+X reliev by Y	Y mask X	0.07881521380311902	1
+X reliev with Y	Y mask X	0.06746730766254723	1
+X mask Y	Y reliev with X	0.06746730766254723	1
+X mask Y	Y respond to X	0.06442036685831526	1
+X respond to Y	Y mask X	0.06442036685831526	1
+X treat by Y	Y mask X	0.037587472053563074	1
+X mask Y	Y treat by X	0.037587472053563074	1
+X treat with Y	Y mask X	0.034876703430506605	1
+X mask Y	Y treat with X	0.034876703430506605	1
+X mask Y	X us for Y	0.02561841069622798	1
+X us for Y	X mask Y	0.02561841069622798	1
+X mean Y	X refer to Y	0.13387108261435174	1
+X refer to Y	X mean Y	0.13387108261435174	1
+X result from Y	X mean Y	0.13206967109930898	1
+X mean Y	X result from Y	0.13206967109930898	1
+X meet Y	Y meet X	0.1758368883572051	1
+X unit with Y	Y meet X	0.043554002474138175	1
+X meet Y	Y unit with X	0.043554002474138175	1
+X unit with Y	X meet Y	0.044013726827746985	1
+X meet Y	X unit with Y	0.044013726827746985	1
+X metabol in Y	X metabol by Y	0.2838795272570663	1
+X metabol by Y	X metabol in Y	0.2838795272570663	1
+X metabol to Y	X reduc to Y	0.04564824389672839	1
+X reduc to Y	X metabol to Y	0.04564824389672839	1
+X mistak for Y	Y mistak for X	0.24991120844119719	1
+X need for Y	X order for Y	0.09990778420291159	1
+X order for Y	X need for Y	0.09990778420291159	1
+X need for Y	X prescrib for Y	0.124145579492066	1
+X prescrib for Y	X need for Y	0.124145579492066	1
+X reduc Y	X need for Y	0.08219366813826186	1
+X need for Y	X reduc Y	0.08219366813826186	1
+X need for Y	X reliev Y	0.07477719708737623	1
+X reliev Y	X need for Y	0.07477719708737623	1
+X reliev by Y	Y need for X	0.0659416925423392	1
+X need for Y	Y reliev by X	0.0659416925423392	1
+X need for Y	Y requir X	0.18691461357267752	1
+X requir Y	Y need for X	0.18691461357267752	1
+X requir for Y	X need for Y	0.25218837138651096	1
+X need for Y	X requir for Y	0.25218837138651096	1
+X respond to Y	Y need for X	0.0699914956199554	1
+X need for Y	Y respond to X	0.0699914956199554	1
+X treat by Y	Y need for X	0.06942275073403738	1
+X need for Y	Y treat by X	0.06942275073403738	1
+X need for Y	Y treat with X	0.0567957458915821	1
+X treat with Y	Y need for X	0.0567957458915821	1
+X need for Y	X us for Y	0.1413277588020804	1
+X us for Y	X need for Y	0.1413277588020804	1
+X us in Y	X need for Y	0.08934180086812223	1
+X need for Y	X us in Y	0.08934180086812223	1
+X observ in Y	X occur in Y	0.2323684089198693	1
+X occur in Y	X observ in Y	0.2323684089198693	1
+X occur in Y	X obtain from Y	0.09405317453326771	1
+X obtain from Y	X occur in Y	0.09405317453326771	1
+X obtain from Y	Y produc X	0.10687464295715206	1
+X produc Y	Y obtain from X	0.10687464295715206	1
+X obtain from Y	X produc by Y	0.12987642656332435	1
+X produc by Y	X obtain from Y	0.12987642656332435	1
+X obtain from Y	Y provid X	0.0951130721323902	1
+X provid Y	Y obtain from X	0.0951130721323902	1
+X obtain with Y	Y offer X	0.051281923303080276	1
+X offer Y	Y obtain with X	0.051281923303080276	1
+X prescrib for Y	Y obtain with X	0.059740302582022446	1
+X obtain with Y	Y prescrib for X	0.059740302582022446	1
+X produc Y	Y obtain with X	0.08766427540026517	1
+X obtain with Y	Y produc X	0.08766427540026517	1
+X provid Y	Y obtain with X	0.08266576178778183	1
+X obtain with Y	Y provid X	0.08266576178778183	1
+X obtain with Y	Y us for X	0.13326496009871858	1
+X us for Y	Y obtain with X	0.13326496009871858	1
+X produc Y	Y occur after X	0.10835054171509911	1
+X occur after Y	Y produc X	0.10835054171509911	1
+X occur after Y	X result from Y	0.25060465573418833	1
+X result from Y	X occur after Y	0.25060465573418833	1
+X occur after Y	Y result in X	0.27487364529775427	1
+X result in Y	Y occur after X	0.27487364529775427	1
+X occur during Y	X occur in Y	0.13516286990432902	1
+X occur in Y	X occur during Y	0.13516286990432902	1
+X occur from Y	Y produc X	0.09430044352480647	1
+X produc Y	Y occur from X	0.09430044352480647	1
+X result from Y	X occur from Y	0.27782395501182566	1
+X occur from Y	X result from Y	0.27782395501182566	1
+X result in Y	Y occur from X	0.22123153072822105	1
+X occur from Y	Y result in X	0.22123153072822105	1
+X occur in Y	Y occur with X	0.1435898468651363	1
+X occur with Y	Y occur in X	0.1435898468651363	1
+X occur with Y	X occur in Y	0.17609495223809285	1
+X occur in Y	X occur with Y	0.17609495223809285	1
+X occur in Y	Y preced by X	0.09450877674861144	1
+X preced by Y	Y occur in X	0.09450877674861144	1
+X occur in Y	Y present as X	0.07180004721814938	1
+X present as Y	Y occur in X	0.07180004721814938	1
+X occur in Y	X present with Y	0.0792738863951356	1
+X present with Y	X occur in Y	0.0792738863951356	1
+X occur in Y	Y produc X	0.17055145811723646	1
+X produc Y	Y occur in X	0.17055145811723646	1
+X see in Y	X occur in Y	0.21916344896382017	1
+X occur in Y	X see in Y	0.21916344896382017	1
+X occur in Y	Y show X	0.12972975690841596	1
+X show Y	Y occur in X	0.12972975690841596	1
+X occur in Y	Y suffer from X	0.13225869031695525	1
+X suffer from Y	Y occur in X	0.13225869031695525	1
+X suggest Y	Y occur in X	0.08854915103078838	1
+X occur in Y	Y suggest X	0.08854915103078838	1
+X occur in Y	X suggest Y	0.08919458742844268	1
+X suggest Y	X occur in Y	0.08919458742844268	1
+X occur in Y	Y transmit X	0.049786810053847844	1
+X transmit Y	Y occur in X	0.049786810053847844	1
+X present with Y	Y occur with X	0.1484319680715409	1
+X occur with Y	Y present with X	0.1484319680715409	1
+X occur with Y	X present with Y	0.1454830411662049	1
+X present with Y	X occur with Y	0.1454830411662049	1
+X produc Y	Y occur with X	0.1693351095596583	1
+X occur with Y	Y produc X	0.1693351095596583	1
+X occur with Y	X produc Y	0.1413050420348881	1
+X produc Y	X occur with Y	0.1413050420348881	1
+X occur with Y	Y result in X	0.2994146353419904	1
+X result in Y	Y occur with X	0.2994146353419904	1
+X suggest Y	Y occur with X	0.1314049992038395	1
+X occur with Y	Y suggest X	0.1314049992038395	1
+X produc Y	X offer Y	0.05304259010560676	1
+X offer Y	X produc Y	0.05304259010560676	1
+X offer Y	X provid Y	0.21351775055915237	1
+X provid Y	X offer Y	0.21351775055915237	1
+X provid by Y	Y offer X	0.13628646646691672	1
+X offer Y	Y provid by X	0.13628646646691672	1
+X offer Y	X us for Y	0.09081350557851785	1
+X us for Y	X offer Y	0.09081350557851785	1
+X prescrib for Y	X order for Y	0.11626603261383546	1
+X order for Y	X prescrib for Y	0.11626603261383546	1
+X order for Y	X reduc Y	0.034083590373710594	1
+X reduc Y	X order for Y	0.034083590373710594	1
+X order for Y	X reliev Y	0.06649419709268628	1
+X reliev Y	X order for Y	0.06649419709268628	1
+X order for Y	Y reliev by X	0.06968207591927673	1
+X reliev by Y	Y order for X	0.06968207591927673	1
+X requir for Y	X order for Y	0.06347701276608556	1
+X order for Y	X requir for Y	0.06347701276608556	1
+X order for Y	Y treat by X	0.045606522222601815	1
+X treat by Y	Y order for X	0.045606522222601815	1
+X treat with Y	Y order for X	0.02985163018250857	1
+X order for Y	Y treat with X	0.02985163018250857	1
+X us for Y	X order for Y	0.04045217353820347	1
+X order for Y	X us for Y	0.04045217353820347	1
+X overcom by Y	Y reliev X	0.08830762345185145	1
+X reliev Y	Y overcom by X	0.08830762345185145	1
+X overcom by Y	X reliev by Y	0.11428441132918891	1
+X reliev by Y	X overcom by Y	0.11428441132918891	1
+X overcom by Y	X treat by Y	0.06280847712017468	1
+X treat by Y	X overcom by Y	0.06280847712017468	1
+X treat with Y	X overcom by Y	0.051700147148361374	1
+X overcom by Y	X treat with Y	0.051700147148361374	1
+X penetr Y	Y penetr by X	0.2078261250192054	1
+X penetr by Y	Y penetr X	0.2078261250192054	1
+X produc Y	X preced by Y	0.08985708242009323	1
+X preced by Y	X produc Y	0.08985708242009323	1
+X precipit Y	X trigger Y	0.1932733402022126	1
+X trigger Y	X precipit Y	0.1932733402022126	1
+X prepar from Y	Y us as X	0.12532885226965773	1
+X us as Y	Y prepar from X	0.12532885226965773	1
+X prevent Y	X prescrib for Y	0.08039003325652976	1
+X prescrib for Y	X prevent Y	0.08039003325652976	1
+X prescrib for Y	X provid Y	0.037037566360053495	1
+X provid Y	X prescrib for Y	0.037037566360053495	1
+X prescrib for Y	X provid from Y	0.059299559671124255	1
+X provid from Y	X prescrib for Y	0.059299559671124255	1
+X recommend for Y	X prescrib for Y	0.1872767988634523	1
+X prescrib for Y	X recommend for Y	0.1872767988634523	1
+X reduc Y	X prescrib for Y	0.06943099043297438	1
+X prescrib for Y	X reduc Y	0.06943099043297438	1
+X reliev Y	X prescrib for Y	0.11936452613078984	1
+X prescrib for Y	X reliev Y	0.11936452613078984	1
+X reliev by Y	Y prescrib for X	0.11869559444447277	1
+X prescrib for Y	Y reliev by X	0.11869559444447277	1
+X prescrib for Y	Y reliev with X	0.10874259991934514	1
+X reliev with Y	Y prescrib for X	0.10874259991934514	1
+X requir Y	Y prescrib for X	0.07781372285829902	1
+X prescrib for Y	Y requir X	0.07781372285829902	1
+X requir for Y	X prescrib for Y	0.10351136609128739	1
+X prescrib for Y	X requir for Y	0.10351136609128739	1
+X respond to Y	Y prescrib for X	0.12181400421729731	1
+X prescrib for Y	Y respond to X	0.12181400421729731	1
+X take for Y	X prescrib for Y	0.05514703855583464	1
+X prescrib for Y	X take for Y	0.05514703855583464	1
+X treat by Y	Y prescrib for X	0.0839720854772709	1
+X prescrib for Y	Y treat by X	0.0839720854772709	1
+X treat with Y	Y prescrib for X	0.08992651696547833	1
+X prescrib for Y	Y treat with X	0.08992651696547833	1
+X prescrib for Y	X us for Y	0.07182600037014558	1
+X us for Y	X prescrib for Y	0.07182600037014558	1
+X prescrib for Y	X us in Y	0.05652486538031724	1
+X us in Y	X prescrib for Y	0.05652486538031724	1
+X present as Y	X present with Y	0.14541239787745405	1
+X present with Y	X present as Y	0.14541239787745405	1
+X present as Y	X produc Y	0.07099878140534216	1
+X produc Y	X present as Y	0.07099878140534216	1
+X result from Y	Y present as X	0.1112651217056769	1
+X present as Y	Y result from X	0.1112651217056769	1
+X result in Y	X present as Y	0.09473199265817661	1
+X present as Y	X result in Y	0.09473199265817661	1
+X suggest Y	Y present as X	0.09770376411908056	1
+X present with Y	X produc Y	0.10197367414011069	1
+X produc Y	X present with Y	0.10197367414011069	1
+X present with Y	X result in Y	0.1211696222088894	1
+X result in Y	X present with Y	0.1211696222088894	1
+X present with Y	Y see in X	0.11334257416571687	1
+X see in Y	Y present with X	0.11334257416571687	1
+X suggest Y	Y present with X	0.11557269289173448	1
+X present with Y	Y suggest X	0.11557269289173448	1
+X prevent by Y	Y prevent X	0.2549251750793341	1
+X prevent Y	Y prevent by X	0.2549251750793341	1
+X prevent Y	X produc Y	0.16210738322946927	0
+X produc Y	X prevent Y	0.16210738322946927	0
+X protect against Y	X prevent Y	0.15929002917849786	1
+X prevent Y	X protect against Y	0.15929002917849786	1
+X prevent Y	X protect from Y	0.17490010651496285	1
+X protect from Y	X prevent Y	0.17490010651496285	1
+X reduc Y	X prevent Y	0.19109314916664102	1
+X prevent Y	X reduc Y	0.19109314916664102	1
+X reliev Y	X prevent Y	0.14429432411226956	1
+X prevent Y	X reliev Y	0.14429432411226956	1
+X requir Y	Y prevent X	0.16529645958524103	1
+X prevent Y	Y requir X	0.16529645958524103	1
+X prevent Y	Y respond to X	0.1041675001288188	1
+X respond to Y	Y prevent X	0.1041675001288188	1
+X prevent Y	X treat Y	0.07889707981804876	1
+X treat Y	X prevent Y	0.07889707981804876	1
+X prevent Y	X us against Y	0.06357701448109096	1
+X us against Y	X prevent Y	0.06357701448109096	1
+X wipe Y	X prevent Y	0.034503589557650226	1
+X prevent Y	X wipe Y	0.034503589557650226	1
+X prevent by Y	Y protect against X	0.16919755228183417	1
+X protect against Y	Y prevent by X	0.16919755228183417	1
+X prevent by Y	X treat by Y	0.12746453357408927	1
+X treat by Y	X prevent by Y	0.12746453357408927	1
+X prevent by Y	X treat with Y	0.11510448983987963	1
+X treat with Y	X prevent by Y	0.11510448983987963	1
+X produc by Y	Y produc X	0.3090732778985427	1
+X produc Y	Y produc by X	0.3090732778985427	1
+X produc Y	Y produc in X	0.17958827756382423	1
+X produc in Y	Y produc X	0.17958827756382423	1
+X promot Y	X produc Y	0.10396742271350518	1
+X produc Y	X promot Y	0.10396742271350518	1
+X provid Y	X produc Y	0.06128528235481544	1
+X produc Y	X provid Y	0.06128528235481544	1
+X produc Y	Y relat to X	0.09337843890772526	1
+X relat to Y	Y produc X	0.09337843890772526	1
+X produc Y	X releas Y	0.1185847637370573	1
+X releas Y	X produc Y	0.1185847637370573	1
+X result from Y	Y produc X	0.2136204522653629	1
+X produc Y	Y result from X	0.2136204522653629	1
+X result in Y	X produc Y	0.20691219132292332	1
+X produc Y	X result in Y	0.20691219132292332	1
+X produc Y	X secret Y	0.11078284304429967	1
+X secret Y	X produc Y	0.11078284304429967	1
+X produc Y	Y secret by X	0.07298251911081824	1
+X secret by Y	Y produc X	0.07298251911081824	1
+X produc Y	Y see in X	0.1246225994253896	1
+X see in Y	Y produc X	0.1246225994253896	1
+X stimul Y	X produc Y	0.10574163414289095	1
+X produc Y	X stimul Y	0.10574163414289095	1
+X produc Y	Y suggest X	0.10512381695868764	1
+X suggest Y	Y produc X	0.10512381695868764	1
+X produc Y	X suggest Y	0.0915379027262531	1
+X suggest Y	X produc Y	0.0915379027262531	1
+X treat by Y	Y produc X	0.10015700552325012	0
+X produc Y	Y treat by X	0.10015700552325012	0
+X treat with Y	X produc Y	0.10836976625304949	0
+X produc Y	X treat with Y	0.10836976625304949	0
+X produc Y	Y us in X	0.09797916873623883	0
+X us in Y	Y produc X	0.09797916873623883	0
+X produc in Y	X produc by Y	0.21402133116961075	1
+X produc by Y	X produc in Y	0.21402133116961075	1
+X releas Y	Y produc by X	0.14180361709664058	1
+X produc by Y	Y releas X	0.14180361709664058	1
+X result from Y	X produc by Y	0.24469251369870215	1
+X produc by Y	X result from Y	0.24469251369870215	1
+X produc by Y	Y secret X	0.1588970593061397	1
+X secret Y	Y produc by X	0.1588970593061397	1
+X secret by Y	X produc by Y	0.13360835898052492	1
+X produc by Y	X secret by Y	0.13360835898052492	1
+X stimul Y	X promot Y	0.25236161363888376	1
+X promot Y	X stimul Y	0.25236161363888376	1
+X protect from Y	X protect against Y	0.31856531093293017	1
+X protect against Y	X protect from Y	0.31856531093293017	1
+X reduc Y	X protect from Y	0.10701868963977772	1
+X protect from Y	X reduc Y	0.10701868963977772	1
+X provid by Y	Y provid X	0.23813597810933138	1
+X provid Y	Y provid by X	0.23813597810933138	1
+X provid Y	X recommend for Y	0.09178473865907266	1
+X recommend for Y	X provid Y	0.09178473865907266	1
+X us for Y	X provid Y	0.14510513846231815	1
+X provid Y	X us for Y	0.14510513846231815	1
+X provid by Y	Y recommend for X	0.0863739027955251	1
+X recommend for Y	Y provid by X	0.0863739027955251	1
+X us for Y	Y provid by X	0.1117617489009942	1
+X provid by Y	Y us for X	0.1117617489009942	1
+X provid from Y	X reduc Y	0.04487931028288944	1
+X reduc Y	X provid from Y	0.04487931028288944	1
+X reliev Y	X provid from Y	0.054499353624932384	1
+X provid from Y	X reliev Y	0.054499353624932384	1
+X provid from Y	Y treat with X	0.014386349225455054	1
+X treat with Y	Y provid from X	0.014386349225455054	1
+X us for Y	X provid from Y	0.037299514367967426	1
+X provid from Y	X us for Y	0.037299514367967426	1
+X requir for Y	X recommend for Y	0.1649582164612757	1
+X recommend for Y	X requir for Y	0.1649582164612757	1
+X recommend for Y	Y treat with X	0.1202193842616481	1
+X treat with Y	Y recommend for X	0.1202193842616481	1
+X us Y	Y recommend for X	0.047935149092385096	1
+X recommend for Y	Y us X	0.047935149092385096	1
+X us for Y	X recommend for Y	0.1637465272928435	1
+X recommend for Y	X us for Y	0.1637465272928435	1
+X us in Y	X recommend for Y	0.12179372729309756	1
+X recommend for Y	X us in Y	0.12179372729309756	1
+X reduc Y	X reliev Y	0.12714519797197865	1
+X reliev Y	X reduc Y	0.12714519797197865	1
+X reduc Y	Y reliev by X	0.10943570771166052	1
+X reliev by Y	Y reduc X	0.10943570771166052	1
+X reduc Y	Y reliev with X	0.03792913197294275	1
+X reliev with Y	Y reduc X	0.03792913197294275	1
+X respond to Y	Y reduc X	0.08789746558406628	1
+X reduc Y	Y respond to X	0.08789746558406628	1
+X reduc Y	X suppress Y	0.13544844103760018	1
+X suppress Y	X reduc Y	0.13544844103760018	1
+X take for Y	X reduc Y	0.04855838211194308	1
+X reduc Y	X take for Y	0.04855838211194308	1
+X treat with Y	Y reduc X	0.14674356418627557	1
+X reduc Y	Y treat with X	0.14674356418627557	1
+X reduc Y	X us for Y	0.10350518024692008	1
+X us for Y	X reduc Y	0.10350518024692008	1
+X us in Y	X reduc Y	0.06993356800526009	1
+X reduc Y	X us in Y	0.06993356800526009	1
+X relat to Y	X result from Y	0.17547004003545577	1
+X result from Y	X relat to Y	0.17547004003545577	1
+X relat to Y	Y result in X	0.16942991655048997	1
+X result in Y	Y relat to X	0.16942991655048997	1
+X relat to Y	X suggest Y	0.1182671304483589	1
+X suggest Y	X relat to Y	0.1182671304483589	1
+X releas into Y	X secret into Y	0.3347066476282165	1
+X secret into Y	X releas into Y	0.3347066476282165	1
+X reliev by Y	Y reliev X	0.32623036542313394	1
+X reliev Y	Y reliev by X	0.32623036542313394	1
+X reliev Y	Y reliev with X	0.08751587983532645	1
+X reliev with Y	Y reliev X	0.08751587983532645	1
+X reliev Y	Y requir X	0.08739767381509987	1
+X requir Y	Y reliev X	0.08739767381509987	1
+X requir for Y	X reliev Y	0.07056725737905467	1
+X reliev Y	X requir for Y	0.07056725737905467	1
+X respond to Y	Y reliev X	0.11562177493590069	1
+X reliev Y	Y respond to X	0.11562177493590069	1
+X take for Y	X reliev Y	0.06130861044242135	1
+X reliev Y	X take for Y	0.06130861044242135	1
+X reliev Y	Y treat by X	0.12566143631932714	1
+X treat by Y	Y reliev X	0.12566143631932714	1
+X reliev Y	Y treat with X	0.1241622017075268	1
+X treat with Y	Y reliev X	0.1241622017075268	1
+X reliev Y	X us for Y	0.06331827343290546	1
+X us for Y	X reliev Y	0.06331827343290546	1
+X reliev by Y	X reliev with Y	0.1248201589380979	1
+X reliev with Y	X reliev by Y	0.1248201589380979	1
+X reliev by Y	X requir Y	0.09510670412948444	1
+X requir Y	X reliev by Y	0.09510670412948444	1
+X requir for Y	Y reliev by X	0.06724162705582981	1
+X reliev by Y	Y requir for X	0.06724162705582981	1
+X reliev by Y	X respond to Y	0.11175038838701898	1
+X respond to Y	X reliev by Y	0.11175038838701898	1
+X reliev by Y	Y take for X	0.0461964384858814	1
+X take for Y	Y reliev by X	0.0461964384858814	1
+X reliev by Y	X treat by Y	0.150799923829193	1
+X treat by Y	X reliev by Y	0.150799923829193	1
+X reliev by Y	X treat with Y	0.11695401243363068	1
+X treat with Y	X reliev by Y	0.11695401243363068	1
+X us for Y	Y reliev by X	0.06487464715539076	1
+X reliev by Y	Y us for X	0.06487464715539076	1
+X respond to Y	X reliev with Y	0.04628554573233099	1
+X reliev with Y	X respond to Y	0.04628554573233099	1
+X reliev with Y	Y take for X	0.017293017789826993	1
+X take for Y	Y reliev with X	0.017293017789826993	1
+X treat with Y	X reliev with Y	0.03701095645712308	1
+X reliev with Y	X treat with Y	0.03701095645712308	1
+X reliev with Y	Y us for X	0.024316715092040347	1
+X us for Y	Y reliev with X	0.024316715092040347	1
+X replac Y	X substitut for Y	0.19461968331817459	1
+X substitut for Y	X replac Y	0.19461968331817459	1
+X requir Y	Y requir for X	0.2676509836321762	1
+X requir for Y	Y requir X	0.2676509836321762	1
+X reserv for Y	Y requir X	0.1075578878616866	1
+X requir Y	Y reserv for X	0.1075578878616866	1
+X respond to Y	X requir Y	0.114013277150928	1
+X requir Y	X respond to Y	0.114013277150928	1
+X requir Y	Y treat X	0.051502637336059594	1
+X treat Y	Y requir X	0.051502637336059594	1
+X requir Y	X treat by Y	0.16500791918608515	1
+X treat by Y	X requir Y	0.16500791918608515	1
+X requir Y	X treat with Y	0.15319435317134597	1
+X treat with Y	X requir Y	0.15319435317134597	1
+X requir Y	Y us for X	0.16604154301585716	1
+X us for Y	Y requir X	0.16604154301585716	1
+X us in Y	Y requir X	0.1325817653145784	1
+X requir Y	Y us in X	0.1325817653145784	1
+X requir for Y	Y respond to X	0.07445782722164038	1
+X respond to Y	Y requir for X	0.07445782722164038	1
+X treat by Y	Y requir for X	0.08574145325255707	1
+X requir for Y	Y treat by X	0.08574145325255707	1
+X requir for Y	Y treat with X	0.08355419608124694	1
+X treat with Y	Y requir for X	0.08355419608124694	1
+X us for Y	X requir for Y	0.17861529605666412	1
+X requir for Y	X us for Y	0.17861529605666412	1
+X requir for Y	X us in Y	0.10727561465089269	1
+X us in Y	X requir for Y	0.10727561465089269	1
+X resembl Y	X simul Y	0.10187581469827053	1
+X simul Y	X resembl Y	0.10187581469827053	1
+X reserv for Y	Y treat by X	0.10891626996251788	1
+X treat by Y	Y reserv for X	0.10891626996251788	1
+X reserv for Y	Y treat with X	0.11521310228294551	1
+X treat with Y	Y reserv for X	0.11521310228294551	1
+X us for Y	X reserv for Y	0.09206741368215036	1
+X reserv for Y	X us for Y	0.09206741368215036	1
+X treat Y	Y respond to X	0.05939835672020155	1
+X respond to Y	Y treat X	0.05939835672020155	1
+X us for Y	Y respond to X	0.07437902045629477	1
+X respond to Y	Y us for X	0.07437902045629477	1
+X respond to Y	Y us in X	0.06930182187182886	1
+X us in Y	Y respond to X	0.06930182187182886	1
+X respond with Y	X treat with Y	0.054331590749139416	1
+X result from Y	Y result in X	0.4416857653609706	1
+X result in Y	Y result from X	0.4416857653609706	1
+X result from Y	X see in Y	0.1322887935905029	1
+X see in Y	X result from Y	0.1322887935905029	1
+X suggest Y	Y result from X	0.14824351628340923	1
+X result from Y	Y suggest X	0.14824351628340923	1
+X suggest Y	X result from Y	0.17453219791701	1
+X result from Y	X suggest Y	0.17453219791701	1
+X result in Y	Y suggest X	0.15105223211951319	1
+X suggest Y	Y result in X	0.15105223211951319	1
+X suggest Y	X result in Y	0.14194597669086534	1
+X result in Y	X suggest Y	0.14194597669086534	1
+X secret by Y	Y secret X	0.49516636116954993	1
+X secret Y	Y secret by X	0.49516636116954993	1
+X suggest Y	X see in Y	0.11153677349207561	1
+X see in Y	X suggest Y	0.11153677349207561	1
+X transmit Y	Y spread by X	0.1381774706749351	1
+X spread by Y	Y transmit X	0.1381774706749351	1
+X transmit by Y	X spread by Y	0.2671237222503483	1
+X spread by Y	X transmit by Y	0.2671237222503483	1
+X transmit through Y	X spread by Y	0.18018656895549237	1
+X spread by Y	X transmit through Y	0.18018656895549237	1
+X spread through Y	X transmit by Y	0.12197578029972239	1
+X transmit by Y	X spread through Y	0.12197578029972239	1
+X start with Y	Y suggest X	0.06164954857712228	1
+X suggest Y	Y start with X	0.06164954857712228	1
+X substitut for Y	Y substitut for X	0.30971978678832945	1
+X treat with Y	Y suppress X	0.08796448003422098	1
+X suppress Y	Y treat with X	0.08796448003422098	1
+X treat with Y	X take Y	0.05805406437238013	1
+X take Y	X treat with Y	0.05805406437238013	1
+X us in Y	Y take X	0.045728366003459024	1
+X take Y	Y us in X	0.045728366003459024	1
+X treat with Y	Y take for X	0.04950239434052888	1
+X take for Y	Y treat with X	0.04950239434052888	1
+X us for Y	X take for Y	0.07896266128189976	1
+X take for Y	X us for Y	0.07896266128189976	1
+X transmit Y	Y transmit by X	0.31395595551056366	1
+X transmit by Y	Y transmit X	0.31395595551056366	1
+X transmit Y	Y transmit through X	0.27094127792538325	1
+X transmit through Y	Y transmit X	0.27094127792538325	1
+X transmit through Y	X transmit by Y	0.3017711521865678	1
+X transmit by Y	X transmit through Y	0.3017711521865678	1
+X transmit through Y	X transmit via Y	0.26100997377442386	1
+X transmit via Y	X transmit through Y	0.26100997377442386	1
+X treat Y	Y treat by X	0.13084473922008985	1
+X treat by Y	Y treat X	0.13084473922008985	1
+X treat Y	Y treat with X	0.07905044601651692	1
+X treat with Y	Y treat X	0.07905044601651692	1
+X treat Y	X us for Y	0.05335000324660526	1
+X us for Y	X treat Y	0.05335000324660526	1
+X treat with Y	X treat by Y	0.23092471770401324	1
+X treat by Y	X treat with Y	0.23092471770401324	1
+X unit with Y	Y unit with X	0.2928369649843488	1
+X us Y	Y us for X	0.13772518601462974	1
+X us for Y	Y us X	0.13772518601462974	1
+X us Y	Y us in X	0.16239414152583248	1
+X us in Y	Y us X	0.16239414152583248	1
+X us as Y	Y us as X	0.1672706445362269	1
+X us as Y	X us for Y	0.2916328449439303	1
+X us for Y	X us as Y	0.2916328449439303	1
+X us in Y	X us as Y	0.2377847029578397	1
+X us as Y	X us in Y	0.2377847029578397	1
+X us for Y	X us during Y	0.11072284020916301	1
+X us during Y	X us for Y	0.11072284020916301	1
+X us during Y	X us in Y	0.09287708008043197	1
+X us in Y	X us during Y	0.09287708008043197	1
+X us in Y	X us for Y	0.3246141133049065	1
+X us for Y	X us in Y	0.3246141133049065	1

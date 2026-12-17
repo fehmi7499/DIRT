@@ -1,0 +1,26 @@
+[
+ {
+  "Name": "copy-biarcs-10",
+  "ActionOnFailure": "TERMINATE_CLUSTER",
+  "Type": "CUSTOM_JAR",
+  "Jar": "command-runner.jar",
+  "Args": [
+   "bash",
+   "-c",
+   "for i in 00 01 02 03 04 05 06 07 08 09; do (curl -sf http://commondatastorage.googleapis.com/books/syntactic-ngrams/eng/biarcs.$i-of-99.gz | aws s3 cp - s3://fehmi-dsp-2026/dirt/biarcs/biarcs.$i-of-99.gz --expected-size 900000000) & done; wait; aws s3 ls s3://fehmi-dsp-2026/dirt/biarcs/"
+  ]
+ },
+ {
+  "Name": "DIRT-small-10",
+  "ActionOnFailure": "TERMINATE_CLUSTER",
+  "Type": "CUSTOM_JAR",
+  "Jar": "s3://fehmi-dsp-2026/dirt/jars/dsp2-1.0.0.jar",
+  "Args": [
+   "s3://fehmi-dsp-2026/dirt/biarcs/biarcs.00-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.01-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.02-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.03-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.04-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.05-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.06-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.07-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.08-of-99.gz,s3://fehmi-dsp-2026/dirt/biarcs/biarcs.09-of-99.gz",
+   "s3://fehmi-dsp-2026/dirt/out-small/",
+   "s3://fehmi-dsp-2026/dirt/test/positive-preds.txt",
+   "s3://fehmi-dsp-2026/dirt/test/negative-preds.txt",
+   "8"
+  ]
+ }
+]
